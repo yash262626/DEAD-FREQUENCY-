@@ -3,87 +3,87 @@
  "capsules": [
   {
    "bone": "pelvis",
-   "radius_cm": 11.79,
+   "radius_cm": 12.86,
    "length_cm": 12.19
   },
   {
    "bone": "spine_01",
-   "radius_cm": 11.68,
+   "radius_cm": 12.35,
    "length_cm": 12.0
   },
   {
    "bone": "spine_03",
-   "radius_cm": 15.56,
+   "radius_cm": 16.5,
    "length_cm": 13.42
   },
   {
    "bone": "spine_05",
-   "radius_cm": 6.44,
+   "radius_cm": 6.54,
    "length_cm": 5.76
   },
   {
    "bone": "neck_01",
-   "radius_cm": 5.98,
+   "radius_cm": 6.01,
    "length_cm": 9.1
   },
   {
    "bone": "neck_02",
-   "radius_cm": 5.34,
+   "radius_cm": 5.37,
    "length_cm": 11.88
   },
   {
    "bone": "head",
-   "radius_cm": 5.84,
+   "radius_cm": 5.85,
    "length_cm": 8.08
   },
   {
    "bone": "thigh_l",
-   "radius_cm": 7.41,
+   "radius_cm": 7.55,
    "length_cm": 54.03
   },
   {
    "bone": "calf_l",
-   "radius_cm": 4.84,
+   "radius_cm": 4.66,
    "length_cm": 52.59
   },
   {
    "bone": "foot_l",
-   "radius_cm": 4.59,
+   "radius_cm": 4.54,
    "length_cm": 18.63
   },
   {
    "bone": "thigh_r",
-   "radius_cm": 7.54,
+   "radius_cm": 7.38,
    "length_cm": 54.03
   },
   {
    "bone": "calf_r",
-   "radius_cm": 4.84,
+   "radius_cm": 4.92,
    "length_cm": 52.59
   },
   {
    "bone": "foot_r",
-   "radius_cm": 4.18,
+   "radius_cm": 4.81,
    "length_cm": 18.63
   },
   {
    "bone": "upperarm_l",
-   "radius_cm": 5.32,
+   "radius_cm": 4.62,
    "length_cm": 41.0
   },
   {
    "bone": "lowerarm_l",
-   "radius_cm": 2.83,
+   "radius_cm": 2.98,
    "length_cm": 39.0
   },
   {
    "bone": "hand_l",
-   "radius_cm": 1.96,
+   "radius_cm": 2.46,
    "length_cm": 10.0
   },
   {
    "bone": "upperarm_r",
-   "radius_cm": 4.89,
+   "radius_cm": 5.05,
    "length_cm": 41.0
   },
   {
@@ -93,7 +93,7 @@
   },
   {
    "bone": "hand_r",
-   "radius_cm": 1.97,
+   "radius_cm": 2.47,
    "length_cm": 10.0
   },
   {

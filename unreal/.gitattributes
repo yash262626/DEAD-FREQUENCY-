@@ -9,6 +9,9 @@
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 # source art: textures and renders that are large binaries
-DeadFrequency/SourceArt/**/Textures/*.png filter=lfs diff=lfs merge=lfs -text
+DeadFrequency/SourceArt/**/Textures/**/*.png filter=lfs diff=lfs merge=lfs -text
+DeadFrequency/SourceArt/**/Textures/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+DeadFrequency/SourceArt/**/Renders/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+DeadFrequency/SourceArt/**/Renders/**/*.png filter=lfs diff=lfs merge=lfs -text
 DeadFrequency/SourceArt/**/*.exr filter=lfs diff=lfs merge=lfs -text
 DeadFrequency/SourceArt/**/*.mp4 filter=lfs diff=lfs merge=lfs -text

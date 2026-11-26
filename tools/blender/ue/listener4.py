@@ -277,6 +277,7 @@ def stage_assemble():
     """One file with the game meshes (UV-mapped, two texture sets) and every bake source."""
     bpy.ops.wm.open_mainfile(filepath=os.path.join(WORK, "body_uv.blend"))
     body = bpy.data.objects["Listener_Body"]
+    U.shade_smooth(body)
     claws, _ = link_npz("Listener_Claws", os.path.join(WORK, "claws_lo.npz"))
     select_only(claws)
     bpy.ops.object.mode_set(mode="EDIT")
@@ -759,9 +760,9 @@ def stage_anim_sheets(names="Idle,Walk,Stalk,Run,Crawl,Listen,Attack,Drag", per=
     bpy.ops.wm.open_mainfile(filepath=os.path.join(WORK, "listener_anim.blend"))
     sc = bpy.context.scene
     arm = bpy.data.objects["Armature"]
-    for o in sc.objects:
+    for o in list(sc.objects):                       # bake sources are heavy and evaluated every frame: drop them
         if o.name.startswith("hi_") or o.name.endswith("_quads"):
-            o.hide_render = True
+            bpy.data.objects.remove(o, do_unlink=True)
     clay = U.principled("Clay", (0.66, 0.63, 0.6), rough=0.55)
     for n in ("Listener_Body", "Listener_Head"):
         ob = bpy.data.objects[n]
@@ -791,8 +792,9 @@ def stage_anim_sheets(names="Idle,Walk,Stalk,Run,Crawl,Listen,Attack,Drag", per=
             sc.display.shading.light = "STUDIO"
             sc.display.shading.color_type = "SINGLE"
             sc.display.shading.single_color = (0.7, 0.66, 0.62)
-            sc.display.shading.show_shadows = True
-            sc.render.resolution_x, sc.render.resolution_y = 640, 720
+            sc.display.shading.show_shadows = False
+            sc.display.shading.show_cavity = False
+            sc.render.resolution_x, sc.render.resolution_y = 540, 608
             sc.frame_start, sc.frame_end = 0, nf - 1
             reps = 3 if act.get("df_loop") else 1
             vdir = os.path.join(WORK, "vid_" + name)
@@ -811,6 +813,17 @@ def stage_anim_sheets(names="Idle,Walk,Stalk,Run,Crawl,Listen,Attack,Drag", per=
                 os.remove(os.path.join(vdir, f))
             os.rmdir(vdir)
         log("sheets for", name)
+    sheets = [os.path.join(WORK, "sheet_anim_%s.jpg" % n) for n in names.split(",")]
+    from PIL import Image
+    ims = [Image.open(p) for p in sheets if os.path.exists(p)]
+    if ims:
+        w = max(i.size[0] for i in ims)
+        out = Image.new("RGB", (w, sum(i.size[1] for i in ims)), (10, 10, 12))
+        y = 0
+        for im in ims:
+            out.paste(im, (0, y))
+            y += im.size[1]
+        out.save(os.path.join(WORK, "sheet_anim_all.jpg"), quality=88)
 
 
 # ------------------------------------------------------------------------------------------------ LODs, collision, export
@@ -961,6 +974,41 @@ def stage_validate():
         json.dump(report, fp, indent=1)
 
 
+def stage_handtest():
+    """Close-ups of the left hand: relaxed, fist, spread claw (textured), to check finger deformation."""
+    import anim as A
+    import listener_anim as LA
+    bpy.ops.wm.open_mainfile(filepath=os.path.join(WORK, "listener_rigged.blend"))
+    sc = bpy.context.scene
+    for o in list(sc.objects):
+        if o.name.startswith("hi_") or o.name.endswith("_quads"):
+            bpy.data.objects.remove(o, do_unlink=True)
+    body = bpy.data.objects["Listener_Body"]
+    body.data.materials.clear()
+    body.data.materials.append(ld_material("LD_Skin", "Listener_Body", sss_scale=0.35, sss_amount=0.35))
+    body.data.materials.append(ld_material("LD_Claw", "Listener_Body", sss_amount=0.0, coat=0.15))
+    arm = bpy.data.objects["Armature"]
+    rig = A.Rig(arm)
+    c = LA.Ctx(rig)
+    horror_lights((60, -20, 100), scale=0.4)
+    U.eevee((1200, 900), samples=48)
+    sc.view_settings.exposure = -0.3
+    outs = []
+    for label, curl, spread in (("relaxed", 0.35, 0.0), ("fist", 1.0, 0.0), ("spread claw", -0.25, 1.3)):
+        P = LA.base_pose(rig)
+        LA.relax_hand(P, c, "l", curl, spread=spread)
+        apply_pose(arm, P)
+        hand = np.array(arm.matrix_world @ arm.pose.bones["hand_l"].head)
+        a = np.array(arm.matrix_world.to_3x3() @ arm.pose.bones["hand_l"].vector).ravel()
+        tgt = hand + a / np.linalg.norm(a) * 9.0
+        cam = U.camera("cam_h", tuple(tgt + np.array([-38.0, -42.0, 18.0])), tuple(tgt), lens=60)
+        p = os.path.join(WORK, "hand_%s.png" % label.replace(" ", "_"))
+        U.render(p, cam)
+        bpy.data.objects.remove(cam, do_unlink=True)
+        outs.append(p)
+    U.contact_sheet(outs, os.path.join(WORK, "sheet_hands.jpg"), 3, thumb=(800, 600), labels=["relaxed", "fist", "spread claw"])
+
+
 def _rgb(nodes, c):
     n = nodes.new("ShaderNodeRGB")
     n.outputs[0].default_value = (*c, 1.0)
@@ -1047,6 +1095,7 @@ def stage_rig(src="listener_bake.blend"):
         if sel:
             (body.vertex_groups.get(n) or body.vertex_groups.new(name=n)).add(sel, 1.0, "REPLACE")
     del claw_poly
+    finger_weights(body, arm, claw_verts)
     # tidy: smooth a little, at most 4 influences, normalised
     select_only(body)
     bpy.ops.object.mode_set(mode="WEIGHT_PAINT")
@@ -1081,6 +1130,62 @@ def stage_rig(src="listener_bake.blend"):
             max(len(v.groups) for v in ob.data.vertices)))
     log("bones %d (deform %d)" % (len(arm.data.bones), sum(b.use_deform for b in arm.data.bones)))
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(WORK, "listener_rigged.blend"), compress=True)
+
+
+def finger_weights(body, arm, skip):
+    """Hands: each vertex follows only its own digit (bone heat bleeds between close fingers, which then fuse
+    when they curl). Nearest digit by segment distance; within it the two nearest bones blend; palm -> hand."""
+    V = U.get_verts(body)
+    part = np.empty(len(V), np.int32)
+    body.data.attributes["part"].data.foreach_get("value", part)
+    for s, pid in (("l", 3), ("r", 4)):
+        idx = np.nonzero((part == pid) & ~skip)[0]
+        if not len(idx):
+            continue
+        P = V[idx]
+        digits = {"palm": ["hand_" + s]}
+        for f in ("index", "middle", "ring", "pinky"):
+            digits[f] = ["%s_metacarpal_%s" % (f, s)] + ["%s_%02d_%s" % (f, k, s) for k in range(1, 5)]
+        digits["thumb"] = ["thumb_%02d_%s" % (k, s) for k in range(1, 4)]
+        names = [n for d in digits.values() for n in d]
+        D = {}
+        for n in names:
+            b = arm.data.bones[n]
+            h, t = np.array(b.head_local), np.array(b.tail_local)
+            ab = t - h
+            tt = np.clip(((P - h) @ ab) / (ab @ ab), 0, 1)
+            D[n] = np.linalg.norm(P - (h + tt[:, None] * ab), axis=1)
+        best_d = {k: np.min([D[n] for n in v], axis=0) for k, v in digits.items()}
+        keys = list(digits)
+        # the palm owns what is no closer to a finger bone than 1.5 cm beyond the palm's own distance
+        dig = np.argmin(np.stack([best_d[k] - (1.5 if k == "palm" else 0.0) for k in keys]), axis=0)
+        W = {n: np.zeros(len(idx)) for n in names}
+        for di, k in enumerate(keys):
+            sel = dig == di
+            if not sel.any():
+                continue
+            bones = digits[k] + (["hand_" + s] if k != "palm" else [])
+            Dm = np.stack([D[n][sel] for n in bones])
+            order = np.argsort(Dm, axis=0)[:2]
+            d0 = np.take_along_axis(Dm, order[:1], 0)[0]
+            d1 = np.take_along_axis(Dm, order[1:2], 0)[0] if len(bones) > 1 else d0 + 1.0
+            w0 = 1.0 / (d0 + 0.3) ** 3
+            w1 = 1.0 / (d1 + 0.3) ** 3
+            tot = w0 + w1
+            for j, (o, w) in enumerate(((order[0], w0 / tot), (order[1] if len(bones) > 1 else order[0], w1 / tot))):
+                for bi, n in enumerate(bones):
+                    m = o == bi
+                    W[n][np.nonzero(sel)[0][m]] += w[m]
+        gidx = {g.name: g for g in body.vertex_groups}
+        for g in body.vertex_groups:                                      # clear old weights on these vertices
+            g.remove(idx.tolist())
+        for n, w in W.items():
+            g = gidx.get(n) or body.vertex_groups.new(name=n)
+            keep = w > 0.01
+            for val in np.unique(np.round(w[keep], 2)):
+                sel = idx[keep][np.abs(np.round(w[keep], 2) - val) < 1e-9]
+                g.add(sel.tolist(), float(val), "REPLACE")
+        log("hand %s: %d vertices re-weighted per digit" % (s, len(idx)))
 
 
 def apply_pose(arm, P):
@@ -1187,6 +1292,7 @@ def stage_retopo(faces="36000", voxel="0.55"):
             bpy.ops.object.modifier_apply(modifier=mod.name)
     clean_mesh(lo)
     refine_extremities(lo, hi)
+    U.shade_smooth(lo)                               # organic game mesh: smooth shading everywhere (bake relies on it)
     stats(lo)
     hi.hide_render = True
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(WORK, "body_retopo.blend"), compress=True)

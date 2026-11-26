@@ -108,8 +108,8 @@ def spine():
             c = SPINE[name]
             t = (c[2] - 124.0) / 66.0
             pts.append(c + V(s * (3.5 - 0.4 * t), 2.6 + 0.4 * t, 0))
-            rad.append(2.6 * (1 - t) + 1.25 * t)
-        chain(pts, rad, k=1.6)
+            rad.append(2.2 * (1 - t) + 1.15 * t)
+        chain(pts, rad, k=2.4)
     # neck: masses along the cervical axis; "fwd" is the throat side
     ax = unit(HEAD_BASE - SPINE["C7"])
     fwd = unit(np.cross(ax, V(1, 0, 0)))
@@ -347,7 +347,7 @@ def pelvis():
         rc(V(s * 9.4, 2.6, 146.0), V(s * 10.6, 3.0, 127.0), 3.4, 3.8, k=3.0)    # flanks: obliques and quadratus
         ell(V(s * 8.6, -2.2, 126.5), V(4.4, 3.4, 6.4), k=3.2)                    # lower flank around the hip bone
         ell(V(s * 11.2, 1.8, 113.0), V(5.0, 6.0, 8.6), k=3.2)                   # gluteus medius / hip
-        ell(V(s * 7.8, 7.4, 114.5), V(6.5, 4.2, 8.0), rot_xyz(0, 0, s * 8), k=2.6)     # gluteal, wasted
+        ell(V(s * 7.8, 6.8, 114.5), V(6.8, 3.4, 8.6), rot_xyz(0, 0, s * 8), k=3.6)     # gluteal, wasted
         with layer("B"):
             asis, top, psis = V(s * 10.6, -4.6, 124.6), V(s * 13.1, 1.6, 130.4), V(s * 4.6, 9.2, 127.2)
             chain([asis, top + V(0, -1.6, 0.2), top, psis], [0.55, 0.55, 0.55, 0.5], k=1.4)   # iliac crest
@@ -366,13 +366,13 @@ def leg(s):
     ell(hip, V(2.4, 2.4, 2.4), k=1.2)
     rc(hip, knee, 1.6, 1.4, k=1.4)                                                  # femur
     rc(V(s * 11.4, -2.4, 108.0), V(s * 11.2, -3.2, 66.0), 6.2, 3.4, k=2.8)          # quadriceps
-    rc(V(s * 10.8, 3.4, 108.0), V(s * 11.0, 2.0, 67.0), 5.4, 2.7, k=2.8)            # hamstrings
+    rc(V(s * 10.8, 3.0, 108.0), V(s * 11.0, 1.8, 67.0), 4.8, 2.5, k=3.6)            # hamstrings
     rc(V(s * 7.0, 0.5, 110.0), V(s * 9.6, -0.4, 72.0), 4.8, 2.0, k=2.8)             # adductors
     ell(knee + V(0, -0.6, 1.5), V(4.3, 4.1, 6.0), k=2.6)                            # the knee as one mass
     rc(knee + V(0, -0.6, -2.0), ankle + V(0, -0.8, 2.0), 2.0, 1.25, k=1.6)          # tibia
     rc(knee + V(s * 1.6, -0.6, -4.0), ankle + V(s * 1.0, -0.8, 10.0), 2.9, 1.25, k=2.4)  # tibialis / peroneal mass
-    ell(V(s * 9.9, 3.4, 49.5), V(3.7, 4.3, 11.0), k=2.6)                           # gastrocnemius heads
-    ell(V(s * 12.5, 3.6, 50.5), V(3.4, 4.0, 10.4), k=2.6)
+    ell(V(s * 9.9, 3.3, 49.5), V(3.6, 4.1, 11.0), k=3.2)                           # gastrocnemius heads
+    ell(V(s * 12.5, 3.5, 50.5), V(3.3, 3.8, 10.4), k=3.2)
     rc(V(s * 11.0, 3.4, 47.0), V(s * 11.5, 5.0, 22.0), 3.8, 1.5, k=2.4)             # soleus
     rc(V(s * 11.4, 5.6, 27.0), V(s * 11.6, 6.9, 6.0), 1.05, 0.85, k=1.0)            # achilles
     for x in (9.0, 13.0):

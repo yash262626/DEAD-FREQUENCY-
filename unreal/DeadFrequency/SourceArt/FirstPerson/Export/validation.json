@@ -1,0 +1,170 @@
+[
+ {
+  "file": "A_FP_Idle.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 120,
+  "curves": 429
+ },
+ {
+  "file": "A_FP_Interact.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 27,
+  "curves": 429
+ },
+ {
+  "file": "A_FP_Radio_Lower.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 18,
+  "curves": 429
+ },
+ {
+  "file": "A_FP_Radio_Raise.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 18,
+  "curves": 429
+ },
+ {
+  "file": "A_FP_Radio_Tune.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 30,
+  "curves": 429
+ },
+ {
+  "file": "A_FP_Sprint.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 20,
+  "curves": 429
+ },
+ {
+  "file": "A_FP_Torch_Toggle.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 12,
+  "curves": 429
+ },
+ {
+  "file": "A_FP_Walk.fbx",
+  "bones": 42,
+  "action": "Armature|Scene",
+  "frames": 30,
+  "curves": 429
+ },
+ {
+  "file": "SK_FP_Arms.fbx",
+  "bones": 42,
+  "tris": 25474,
+  "verts": 12741,
+  "uv_maps": [
+   "UVMap"
+  ],
+  "materials": [
+   "M_FP_Arms"
+  ],
+  "size_cm": [
+   54.2,
+   56.6,
+   27.3
+  ],
+  "collision": [],
+  "max_influences": 4,
+  "badly_weighted_verts": 0,
+  "root": [
+   "root"
+  ]
+ },
+ {
+  "file": "SK_FP_Flashlight.fbx",
+  "bones": 42,
+  "tris": 2956,
+  "verts": 1566,
+  "uv_maps": [
+   "UVMap"
+  ],
+  "materials": [
+   "M_Flashlight",
+   "M_Flashlight_Lens"
+  ],
+  "size_cm": [
+   10.5,
+   23.7,
+   22.8
+  ],
+  "collision": [],
+  "max_influences": 1,
+  "badly_weighted_verts": 0,
+  "root": [
+   "root"
+  ]
+ },
+ {
+  "file": "SK_FP_HX7.fbx",
+  "bones": 42,
+  "tris": 3428,
+  "verts": 1848,
+  "uv_maps": [
+   "UVMap"
+  ],
+  "materials": [
+   "M_HX7"
+  ],
+  "size_cm": [
+   7.8,
+   12.3,
+   46.6
+  ],
+  "collision": [],
+  "max_influences": 1,
+  "badly_weighted_verts": 0,
+  "root": [
+   "root"
+  ]
+ },
+ {
+  "file": "SM_Flashlight.fbx",
+  "bones": 0,
+  "tris": 2956,
+  "verts": 1566,
+  "uv_maps": [
+   "UVMap"
+  ],
+  "materials": [
+   "M_Flashlight",
+   "M_Flashlight_Lens"
+  ],
+  "size_cm": [
+   6.0,
+   29.1,
+   6.6
+  ],
+  "collision": [
+   "UCX_SM_Flashlight_00"
+  ]
+ },
+ {
+  "file": "SM_HX7.fbx",
+  "bones": 0,
+  "tris": 3428,
+  "verts": 1848,
+  "uv_maps": [
+   "UVMap"
+  ],
+  "materials": [
+   "M_HX7"
+  ],
+  "size_cm": [
+   13.0,
+   7.1,
+   45.1
+  ],
+  "collision": [
+   "UCX_SM_HX7_00",
+   "UCX_SM_HX7_01"
+  ]
+ }
+]

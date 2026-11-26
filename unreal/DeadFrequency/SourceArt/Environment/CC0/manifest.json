@@ -1,0 +1,162 @@
+{
+ "source": "Poly Haven",
+ "licence": "CC0 1.0",
+ "assets": [
+  {
+   "id": "ceiling_interior",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "ceiling_interior_diff_2k.jpg",
+    "ceiling_interior_nor_dx_2k.png",
+    "ceiling_interior_arm_2k.jpg",
+    "ceiling_interior_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/ceiling_interior",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "concrete_floor_worn_001",
+   "kind": "texture",
+   "res": "4k",
+   "files": [
+    "concrete_floor_worn_001_diff_4k.jpg",
+    "concrete_floor_worn_001_nor_dx_4k.png",
+    "concrete_floor_worn_001_arm_4k.jpg",
+    "concrete_floor_worn_001_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "concrete_wall_006",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "concrete_wall_006_diff_2k.jpg",
+    "concrete_wall_006_nor_dx_2k.png",
+    "concrete_wall_006_arm_2k.jpg",
+    "concrete_wall_006_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/concrete_wall_006",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "dirty_concrete",
+   "kind": "texture",
+   "res": "4k",
+   "files": [
+    "dirty_concrete_diff_4k.jpg",
+    "dirty_concrete_nor_dx_4k.png",
+    "dirty_concrete_arm_4k.jpg",
+    "dirty_concrete_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/dirty_concrete",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "green_metal_rust",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_nor_dx_2k.png",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/green_metal_rust",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "metal_grate_rusty",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "metal_grate_rusty_diff_2k.jpg",
+    "metal_grate_rusty_nor_dx_2k.png",
+    "metal_grate_rusty_arm_2k.jpg",
+    "metal_grate_rusty_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/metal_grate_rusty",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "metal_plate_02",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "metal_plate_02_diff_2k.jpg",
+    "metal_plate_02_nor_dx_2k.png",
+    "metal_plate_02_arm_2k.jpg",
+    "metal_plate_02_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/metal_plate_02",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "old_linoleum_flooring_01",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "old_linoleum_flooring_01_diff_2k.jpg",
+    "old_linoleum_flooring_01_nor_dx_2k.png",
+    "old_linoleum_flooring_01_arm_2k.jpg",
+    "old_linoleum_flooring_01_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/old_linoleum_flooring_01",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "painted_concrete_02",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "painted_concrete_02_diff_2k.jpg",
+    "painted_concrete_02_nor_dx_2k.png",
+    "painted_concrete_02_arm_2k.jpg",
+    "painted_concrete_02_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/painted_concrete_02",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "painted_metal_shutter",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "painted_metal_shutter_diff_2k.jpg",
+    "painted_metal_shutter_nor_dx_2k.png",
+    "painted_metal_shutter_arm_2k.jpg",
+    "painted_metal_shutter_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/painted_metal_shutter",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "peeling_painted_wall",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "peeling_painted_wall_diff_2k.jpg",
+    "peeling_painted_wall_nor_dx_2k.png",
+    "peeling_painted_wall_arm_2k.jpg",
+    "peeling_painted_wall_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/peeling_painted_wall",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  },
+  {
+   "id": "rusty_metal_02",
+   "kind": "texture",
+   "res": "2k",
+   "files": [
+    "rusty_metal_02_diff_2k.jpg",
+    "rusty_metal_02_nor_dx_2k.png",
+    "rusty_metal_02_arm_2k.jpg",
+    "rusty_metal_02_disp_2k.png"
+   ],
+   "url": "https://polyhaven.com/a/rusty_metal_02",
+   "processed": "normal map stored as 8-bit PNG (Unreal compresses normals to BC5); displacement at most 2k (16-bit)"
+  }
+ ]
+}

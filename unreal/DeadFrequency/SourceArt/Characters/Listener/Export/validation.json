@@ -58,8 +58,8 @@
  {
   "file": "SK_Listener.fbx",
   "bones": 100,
-  "tris": 92844,
-  "verts": 46535,
+  "tris": 89982,
+  "verts": 45108,
   "uv_maps": [
    "UVMap"
   ],
@@ -77,8 +77,8 @@
  {
   "file": "SK_Listener_LOD1.fbx",
   "bones": 100,
-  "tris": 47234,
-  "verts": 23716,
+  "tris": 45801,
+  "verts": 23004,
   "uv_maps": [
    "UVMap"
   ],
@@ -96,8 +96,8 @@
  {
   "file": "SK_Listener_LOD2.fbx",
   "bones": 100,
-  "tris": 23616,
-  "verts": 11883,
+  "tris": 22899,
+  "verts": 11529,
   "uv_maps": [
    "UVMap"
   ],
@@ -115,8 +115,8 @@
  {
   "file": "SK_Listener_LOD3.fbx",
   "bones": 100,
-  "tris": 9445,
-  "verts": 4769,
+  "tris": 9158,
+  "verts": 4630,
   "uv_maps": [
    "UVMap"
   ],
