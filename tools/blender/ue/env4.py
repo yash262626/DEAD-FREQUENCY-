@@ -46,7 +46,7 @@ MATS = {
     "metal_plate": ("M_Metal_Plate", ("tex", "metal_plate_02", "2k", None, 1.0)),
     "shutter": ("M_Metal_Shutter", ("tex", "painted_metal_shutter", "2k", (0.7, 0.72, 0.7), 1.0)),
     "ceiling": ("M_Ceiling_Tiles", ("tex", "ceiling_interior", "2k", None, 1.0)),
-    "linoleum": ("M_Linoleum", ("tex", "old_linoleum_flooring_01", "2k", (0.55, 0.52, 0.5), 1.0)),
+    "linoleum": ("M_Linoleum", ("tex", "old_linoleum_flooring_01", "2k", (0.42, 0.47, 0.44), 1.0)),
     "grate": ("M_Metal_Grate", ("tex", "metal_grate_rusty", "2k", None, 1.0)),
     "rubber": ("M_Rubber", ("flat", (0.018, 0.018, 0.02), 0.7, 0.0)),
     "plastic": ("M_Plastic_Bakelite", ("flat", (0.035, 0.026, 0.02), 0.32, 0.0)),
@@ -69,6 +69,14 @@ def material(key):
         m = K.tex_mat(name, CC0, spec[1], spec[2], tint=spec[3], rough_mult=spec[4])
         if key == "floor":
             wet_layer(m)
+        if key == "linoleum":                       # comms-room vinyl: desaturate the orange tiles to grey-green
+            nt = m.node_tree
+            mix = [n for n in nt.nodes if n.bl_idname == "ShaderNodeMix" and n.data_type == "RGBA"][0]
+            src = mix.inputs[6].links[0].from_socket
+            hsv = nt.nodes.new("ShaderNodeHueSaturation")
+            hsv.inputs["Saturation"].default_value = 0.2
+            nt.links.new(src, hsv.inputs["Color"])
+            nt.links.new(hsv.outputs["Color"], mix.inputs[6])
     elif spec[0] == "crt":
         m = crt_mat(name)
     elif spec[0] == "flat":

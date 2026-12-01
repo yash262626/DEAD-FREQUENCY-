@@ -85,7 +85,7 @@ import as linear Masks, `disp` height for optional displacement or parallax).
 | `M_Metal_Plate` | `metal_plate_02` (2K) | tread plate |
 | `M_Metal_Shutter` | `painted_metal_shutter` (2K) | duct cladding |
 | `M_Ceiling_Tiles` | `ceiling_interior` (2K) | ceiling panels |
-| `M_Linoleum` | `old_linoleum_flooring_01` (2K) | spare (not used by a piece at the moment) |
+| `M_Linoleum` | `old_linoleum_flooring_01` (2K) | comms-room floor (floor tiles re-skinned in the assembly); desaturated to about 20 % and tinted grey-green |
 | `M_Metal_Grate` | `metal_grate_rusty` (2K) | catwalk grating (masked if see-through grating is wanted) |
 | `M_Rubber`, `M_Plastic_Bakelite`, `M_Brass`, `M_Paint_Hazard`, `M_Paint_Red` | flat PBR values | small parts: seals, knobs, bezels, hazard stripes |
 | `M_Glass` | flat | translucent; wired-glass mesh is modelled in the door |
