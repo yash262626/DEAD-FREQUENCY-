@@ -1298,6 +1298,7 @@ def stage_fpview(views="corridor,room"):
     sc = bpy.context.scene
     with bpy.data.libraries.load(os.path.join(WORK, "fp_anim.blend"), link=False) as (src, dst):
         dst.objects = [n for n in src.objects if n in ("Armature", "SK_FP_Arms", "SK_FP_HX7", "SK_FP_Flashlight")]
+        dst.actions = [n for n in src.actions if n.startswith("A_FP_")]
     for o in dst.objects:
         sc.collection.objects.link(o)
     arms, hx, fl, arm = fp_scene_objects()

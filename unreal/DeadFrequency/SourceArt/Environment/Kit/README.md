@@ -8,8 +8,8 @@ Poly Haven sets (see `../CC0/manifest.json` and `../../LICENSES.md`).
 
 > **Status: checked in Blender, not yet imported into Unreal.** Every piece has been rebuilt, rendered from two
 > sides plus a wireframe (`Renders/sheet_kit_*.jpg`), exported, and re-imported to check names, collision hulls,
-> UV channels and vertex colours (`Export/validation.json`). Renders of the assembled corridor and comms room are
-> still to come (the `scene` stage). Unreal import, material instances, lighting and performance are checked on
+> UV channels and vertex colours (`Export/validation.json`). The assembled corridor and comms room are rendered in
+> `Renders/scene_*.jpg` (EEVEE, 1920 x 1080, volumetric haze). Unreal import, material instances, lighting and performance are checked on
 > the owner's PC.
 
 ## Conventions
