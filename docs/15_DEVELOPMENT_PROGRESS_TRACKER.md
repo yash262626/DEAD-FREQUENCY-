@@ -15,8 +15,9 @@ Unreal project is separate, in `unreal/DeadFrequency/`. Plan: [24](24_UNREAL_ENG
 | Story data converted (13 chapters, prologue, 4 endings, slice, items, achievements, credits, mimicry) | **Tested** — parity script: 640/640 lines, 0 missing, 0 extra; +9 mimicry lines still to add to the VO package |
 | C++ foundation: story runtime, radio, player, Listener AI, run/profile/saves, game mode, settings | **Partial** — written, **not compiled** (no Unreal machine connected) |
 | Level director, UI (HUD, subtitles, cards, menus, credits), cinematics | **Planned** — needs the editor |
-| Listener production model, skin, rig, animations | **Planned** — needs a character artist/animator decision (docs/24 §8) |
-| Environments, first-person HX-7, torch and hands | **Planned** |
+| Listener production model, skin, rig, animations | **Partial** — built in Blender (`SourceArt/Characters/Listener/`): game mesh 90k triangles + 3 LODs, 4096 px BC/N/ORM/SSS, 100-bone Unreal skeleton, 8 clips, physics capsules; FBX re-import validated; QC renders. Not imported into Unreal yet |
+| Environment kit (corridors, comms room, electrical, pipes, cables, doors, vents, maintenance, debris) | **Partial** — 36 original modular meshes with UCX collision, box + unique UVs and wear masks, 12 CC0 texture sets (`SourceArt/Environment/`); FBX re-import validated; per-piece and assembled-scene renders. Not imported into Unreal yet |
+| First-person arms, HX-7, torch, first-person animations | **Partial** — arms to the character bible (orange Northline jacket, hoodie cuffs, fingerless gloves), HX-7 and torch textured, one 42-bone skeleton with prop bones, fitted grips, 8 clips (`SourceArt/FirstPerson/`); FBX re-import validated; renders. Not imported into Unreal yet |
 | Unreal vertical slice for approval | **Blocked** — needs a Windows PC with UE 5.8 and Visual Studio 2022 connected to the sessions |
 | Performance on RTX 3060-class hardware | **Awaiting hardware** — nothing measured |
 

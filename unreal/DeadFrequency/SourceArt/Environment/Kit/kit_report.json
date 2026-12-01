@@ -467,11 +467,11 @@
  },
  "SM_Door_Steel": {
   "category": "Doors",
-  "triangles": 1568,
+  "triangles": 1780,
   "size_cm": [
    136.6,
    13.0,
-   221.4
+   225.0
   ],
   "materials": [
    "M_Metal_PaintedGreen",

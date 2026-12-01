@@ -8,8 +8,9 @@ Poly Haven sets (see `../CC0/manifest.json` and `../../LICENSES.md`).
 
 > **Status: checked in Blender, not yet imported into Unreal.** Every piece has been rebuilt, rendered from two
 > sides plus a wireframe (`Renders/sheet_kit_*.jpg`), exported, and re-imported to check names, collision hulls,
-> UV channels and vertex colours (`Export/validation.json`). The assembled corridor and comms room are rendered in
-> `Renders/scene_*.png`. Unreal import, material instances, lighting and performance are checked on the owner's PC.
+> UV channels and vertex colours (`Export/validation.json`). Renders of the assembled corridor and comms room are
+> still to come (the `scene` stage). Unreal import, material instances, lighting and performance are checked on
+> the owner's PC.
 
 ## Conventions
 - **Units and grid:** centimetres, Z up, 100 cm grid. Walls are 400 or 200 long, 320 high, with the room-side
@@ -54,7 +55,7 @@ Poly Haven sets (see `../CC0/manifest.json` and `../../LICENSES.md`).
 | `SM_Lamp_Fluorescent` | Lighting | 128 × 18.5 × 35.6 | 2032 | Metal_PaintedGreen, Lamp_Emissive, Metal_Rust | 1 |
 | `SM_Lamp_Emergency_Red` | Lighting | 14 × 14.3 × 14 | 1416 | Metal_PaintedGreen, Lamp_Red, Metal_Rust | 1 |
 | `SM_DoorFrame_140x230` | Doors | 156 × 34 × 238 | 648 | Metal_PaintedGreen, Metal_Rust, Paint_Hazard | 3 |
-| `SM_Door_Steel` | Doors | 136.6 × 13 × 221.4 | 1568 | Metal_PaintedGreen, Metal_Rust, Glass, Rubber, Paint_Hazard | 1 |
+| `SM_Door_Steel` | Doors | 136.6 × 13 × 225 | 1780 | Metal_PaintedGreen, Metal_Rust, Glass, Rubber, Paint_Hazard | 1 |
 | `SM_Vent_Grille_60x40` | Vents | 60 × 5.2 × 40 | 568 | Metal_PaintedGreen, Metal_Rust | 1 |
 | `SM_Duct_200` | Vents | 200 × 58 × 37 | 652 | Metal_Shutter, Metal_Rust, Metal_PaintedGreen | 1 |
 | `SM_Catwalk_200` | Maintenance | 200 × 91 × 26 | 808 | Metal_Grate, Metal_Rust, Metal_PaintedGreen, Paint_Hazard | 1 |
@@ -67,7 +68,7 @@ Poly Haven sets (see `../CC0/manifest.json` and `../../LICENSES.md`).
 | `SM_Debris_Chunks` | Debris | 61.7 × 50.6 × 20.8 | 132 | Concrete_Dirty, Metal_Rust | 1 |
 | `SM_Debris_Pile` | Debris | 124 × 89.3 × 32 | 1312 | Concrete_Dirty, Metal_Rust, Concrete_Floor | 1 |
 
-79963 triangles across the 36 pieces.
+80175 triangles across the 36 pieces.
 
 ## Materials
 Each slot name is the Unreal material (instance) to create. Textured slots use the CC0 set named here, from

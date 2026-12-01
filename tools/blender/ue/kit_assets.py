@@ -441,9 +441,9 @@ def door_leaf(bm):
     W, H, T = 135.0, 225.0, 5.0
     wx, wz, ww, wh = W * 0.62, 165.0, 28.0, 38.0                                          # vision panel
     bm_box(bm, (W, T, H), (W / 2, 0, H / 2 + 1.0), bevel=0.8, mat=0)
-    for z0, z1 in ((20.0, 95.0), (125.0, 210.0)):                                         # pressed panels
-        bm_box(bm, (W - 28.0, 0.8, z1 - z0), (W / 2, -T / 2 - 0.3, (z0 + z1) / 2), bevel=0.4, mat=0)
-    cut_box(bm, (ww, T + 6.0, wh), (wx, 0, wz))                                           # the opening, through
+    cut_box(bm, (ww, T + 6.0, wh), (wx, 0, wz))                    # the opening, through the plain leaf only
+    for y in (-T / 2 - 0.3, T / 2 + 0.3):                                                 # pressed panel, both faces
+        bm_box(bm, (W - 28.0, 0.8, 75.0), (W / 2, y, 57.5), bevel=0.4, mat=0)
     for s_ in (-1, 1):                                                                    # frame bars, both faces
         for y in (-T / 2 - 0.5, T / 2 + 0.5):
             bm_box(bm, (ww + 6.0, 1.0, 3.0), (wx, y, wz + s_ * (wh / 2 + 1.5)), bevel=0.3, mat=0)

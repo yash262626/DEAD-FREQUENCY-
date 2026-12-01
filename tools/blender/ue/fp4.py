@@ -630,11 +630,11 @@ def grip_frames(J, adj=None):
     Mh[:3, 0], Mh[:3, 1], Mh[:3, 2] = a, -n, t
     Mh[:3, 3] = wr + 5.0 * a + (4.6 + adj["HX7"]) * n - 5.0 * t
     wr, a, t, n = hand_frame(J, "r")
-    b = _unit(math.cos(math.radians(30)) * a + math.sin(math.radians(30)) * t)
+    b = _unit(math.cos(math.radians(65)) * a + math.sin(math.radians(65)) * t)       # across the finger bases
     z = -_unit(n - (n @ b) * b)
     Mt = np.eye(4)
     Mt[:3, 0], Mt[:3, 1], Mt[:3, 2] = np.cross(b, z), b, z
-    Mt[:3, 3] = wr + 5.0 * a + (4.3 + adj["Torch"]) * n - b * 15.3
+    Mt[:3, 3] = wr + 10.6 * a + 0.8 * t + (3.3 + adj["Torch"]) * n - b * 15.3
     for M in (Mh, Mt):
         assert np.linalg.det(M[:3, :3]) > 0.99
     return {"HX7": Mh, "Torch": Mt}
@@ -764,23 +764,27 @@ def palm_normal(P, rig, s):
     return sign * P.world("hand_" + s)[:3, 0]
 
 
-def apply_curl(P, rig, s, f, c, extra_deg=0.0):
-    """Flex one digit toward the palm: c in 'grip units' (1 = 55 deg at the middle joint)."""
+JOINT_MAX = {"finger": (90.0, 100.0, 80.0), "thumb": (55.0, 70.0, 80.0)}
+JOINT_REST = {"finger": (55.0, 65.0, 35.0), "thumb": (15.0, 25.0, 20.0)}       # loose curl if nothing is touched
+
+
+def apply_curl(P, rig, s, f, angles, extra_deg=0.0):
+    """Flex one digit toward the palm: angles (deg) for its three joints, proximal first."""
     import anim as A
     n_palm = palm_normal(P, rig, s)
-    ws = ((1, 0.8), (2, 1.0), (3, 0.8)) if f != "thumb" else ((1, 0.35), (2, 0.8), (3, 0.9))
-    for k, w in ws:
+    w_extra = (0.4, 0.8, 1.0)
+    for k in (1, 2, 3):
         nm = "%s_%02d_%s" % (f, k, s)
         W = P.world(nm)
         ax = np.cross(W[:3, 1], n_palm)
         ax /= max(np.linalg.norm(ax), 1e-6)
-        P.set_world_rot(nm, A.axis_angle(ax, math.radians(c * 55.0 * w + extra_deg * w)) @ W[:3, :3])
+        P.set_world_rot(nm, A.axis_angle(ax, math.radians(angles[k - 1] + extra_deg * w_extra[k - 1])) @ W[:3, :3])
 
 
-def digit_points(P, rig, s, f):
+def digit_points(P, rig, s, f, first=1):
     R = THUMB_R if f == "thumb" else FINGER_R
     pts, rad = [], []
-    for k in (1, 2, 3):
+    for k in range(first, 4):
         nm = "%s_%02d_%s" % (f, k, s)
         W = P.world(nm)
         Ln = float(np.linalg.norm(rig.tail(nm) - rig.head(nm)))
@@ -791,22 +795,54 @@ def digit_points(P, rig, s, f):
 
 
 def fit_grip(rig, kind, M, s):
-    """Per digit, the most closed curl that does not push into the prop (rest pose; props ride the hands)."""
+    """Close each digit round the prop like a grasping hand: every joint flexes a little per step; when a segment
+    touches the prop, the joints up to that segment stop and the ones beyond it keep wrapping. A digit that touches
+    nothing ends in a loose curl. Starts from a slightly open hand so nothing begins inside the prop."""
     import anim as A
     fit = {}
+    speed = (1.0, 1.15, 0.85)
     for f in FP_FINGERS + ("thumb",):
-        prev, found, pen = -1.0, None, 0.0
-        for c in np.arange(-1.0, 1.61, 0.05):
+        kind_ = "thumb" if f == "thumb" else "finger"
+        mx = JOINT_MAX[kind_]
+
+        def pens(ang):
             P = A.Pose(rig)
             P.solve()
-            apply_curl(P, rig, s, f, c)
+            apply_curl(P, rig, s, f, ang)
             pts, rad = digit_points(P, rig, s, f)
-            pen = float(np.max(rad - prop_sdf(kind, to_local(M, pts))))
-            if pen > 0.12:
-                found = prev
+            d = rad - prop_sdf(kind, to_local(M, pts))
+            return [float(d[i * 6:(i + 1) * 6].max()) for i in range(3)]
+        ang = [-15.0, -10.0, 0.0]
+        for _ in range(12):                                   # open further if the start already intersects
+            if max(pens(ang)) <= 0.1:
                 break
-            prev = float(c)
-        fit[f] = round(found if found is not None else 0.95, 3)
+            ang = [a_ - 3.0 for a_ in ang]
+        frozen = [False, False, False]
+        touched = False
+        for step in range(80):
+            moved = False
+            for k in range(3):
+                if frozen[k]:
+                    continue
+                trial = list(ang)
+                trial[k] += 2.0 * speed[k]
+                if trial[k] > mx[k]:
+                    frozen[k] = True
+                    continue
+                pe = pens(trial)
+                hit = [jj for jj in range(k, 3) if pe[jj] > 0.1]
+                if hit:
+                    touched = True
+                    for q in range(hit[0] + 1):
+                        frozen[q] = True
+                else:
+                    ang = trial
+                    moved = True
+            if not moved:
+                break
+        if not touched:                                           # nothing to hold: a relaxed curl, thumb tucked
+            ang = [0.7 * m_ for m_ in mx] if kind_ == "thumb" else list(JOINT_REST[kind_])
+        fit[f] = [round(a_, 1) for a_ in ang]
     return fit
 
 
@@ -819,7 +855,10 @@ def fp_setup(rig, J, rest, G):
     n0 = rig.rest[rig.index["hand_r"]][:3, 0]
     n0 = n0 if np.dot(n0, [1, 0, 0]) > 0 else -n0
     b0 = G["Torch"][:3, 1]
-    best = min(np.arange(-90, 31, 1.0), key=lambda d: abs((A.axis_angle(n0, math.radians(d)) @ b0)[2] + 0.04))
+    def _cost(d):
+        bb = A.axis_angle(n0, math.radians(d)) @ b0
+        return abs(bb[2] + 0.04) + (10.0 if bb[1] > -0.3 else 0.0)          # level, and pointing forward
+    best = min(np.arange(-120, 121, 1.0), key=_cost)
     Rn = A.axis_angle(n0, math.radians(best))
     b1 = Rn @ b0
     lens_t = np.array([-11.0, -57.0, -20.0])
@@ -859,7 +898,7 @@ def fp_pose(rig, J, rest, t, clip, f, nf, fit, S):
     tgt = {"l": S["radio_low_hand"] + breathe + drift, "r": S["torch_hand"] + breathe * 0.8 + drift * 0.7}
     rot = {"l": S["R_radio_low"], "r": S["R_torch"]}
     extra = {"l": {}, "r": {}}
-    curl = {s: dict(fit[s]) for s in "lr"}
+    curl = {s: {f_: list(v) for f_, v in fit[s].items()} for s in "lr"}
     knob = 0.0
     if clip == "Walk":
         w = 2 * math.pi * ph
@@ -887,14 +926,14 @@ def fp_pose(rig, J, rest, t, clip, f, nf, fit, S):
         reach = A.keys(u, [(0.0, 0.0), (0.4, 1.0), (0.6, 1.0), (1.0, 0.0)])
         tgt["r"] = tgt["r"] + np.array([3.0, -20.0, 7.0]) * reach
         open_ = A.keys(u, [(0.0, 0.0), (0.3, 1.0), (0.65, 1.0), (0.9, 0.0), (1.0, 0.0)])
-        curl["r"]["index"] = curl["r"]["index"] * (1 - open_) - 0.25 * open_
+        curl["r"]["index"] = [a_ * (1 - open_) - 8.0 * open_ for a_ in curl["r"]["index"]]
         tgt["l"] = tgt["l"] + np.array([0, 0, -1.5]) * reach
     for s, sx in (("l", 1), ("r", -1)):
         sh = P.world("upperarm_" + s)[:3, 3]
         pole = sh + np.array([sx * 25.0, 5.0, -35.0])
         P.ik("upperarm_" + s, "lowerarm_" + s, tgt[s], pole, z_to_pole=False, end="hand_" + s, end_rot=rot[s])
         for fgr in FP_FINGERS + ("thumb",):
-            apply_curl(P, rig, s, fgr, curl[s][fgr] + 0.03, extra[s].get(fgr, 0.0))
+            apply_curl(P, rig, s, fgr, [a_ + 1.5 for a_ in curl[s][fgr]], extra[s].get(fgr, 0.0))
     if knob:
         W = P.world("prop_l_knob")
         P.set_world_rot("prop_l_knob", A.axis_angle(W[:3, 1], math.radians(knob)) @ W[:3, :3])
@@ -1127,7 +1166,7 @@ def stage_sheets(which="props,arms,anims"):
         sc.eevee.bloom_intensity = 0.02
         sc.view_settings.exposure = -0.2
         outs, labels = [], []
-        for ob, center, dist in ((hx, (0, 0, 9.5), 48.0), (fl, (0, 14.0, 0), 52.0)):
+        for ob, center, dist in ((hx, (0, 0, 11.0), 40.0), (fl, (0, 14.0, 0), 40.0)):
             for o in sc.objects:
                 o.hide_render = o is not ob
             U.studio(tuple(center), radius=70.0, key=0.5)
@@ -1135,7 +1174,7 @@ def stage_sheets(which="props,arms,anims"):
                                                         ("top", -20, 62)], "prop_" + ob.name)
             outs += o_
             labels += [ob.name + " " + x for x in l_]
-            w = L.wire_overlay(ob, thickness=0.02)
+            w = L.wire_overlay(ob, thickness=0.035)
             keep = list(ob.data.materials)
             ob.data.materials.clear()
             ob.data.materials.append(U.principled("Clay", (0.62, 0.6, 0.58), rough=0.6))
@@ -1159,20 +1198,22 @@ def stage_sheets(which="props,arms,anims"):
         sc.view_settings.exposure = 0.0
         sc.world = sc.world or bpy.data.worlds.new("W")
         sc.world.use_nodes = True
-        sc.world.node_tree.nodes["Background"].inputs[0].default_value = (0.012, 0.013, 0.016, 1)
-        U.area_light("key", (60, 20, 60), (0, -40, -20), 2.2e4, size=80.0, color=(0.9, 0.95, 1.0))
-        U.area_light("rim", (-70, -110, 10), (0, -40, -20), 1.4e4, size=60.0, color=(1.0, 0.8, 0.65))
-        U.floor(-150.0, color=(0.03, 0.03, 0.032))
-        torch_light(arm, power=4.0e4)
+        sc.world.node_tree.nodes["Background"].inputs[0].default_value = (0.035, 0.037, 0.042, 1)
+        U.area_light("key", (55, 25, 55), (0, -40, -20), 3.2e5, size=90.0, color=(0.92, 0.95, 1.0))
+        U.area_light("fill", (-60, 30, 20), (0, -40, -20), 1.1e5, size=120.0, color=(0.8, 0.85, 1.0))
+        U.area_light("rim", (-70, -110, 10), (0, -40, -20), 2.0e5, size=70.0, color=(1.0, 0.8, 0.65))
+        U.floor(-150.0, color=(0.05, 0.05, 0.052))
+        torch_light(arm, power=6.0e4)
+        sc.view_settings.exposure = 0.4
         eye = U.camera("cam_eye", (0, 0, 0), (0, -100, 0), lens=18.0)
         eye.data.clip_start = 1.0
         if "arms" in which:
             outs, labels = [], []
             shots = [("A_FP_Idle", 0, "eye", "player view, idle"), ("A_FP_Radio_Tune", 0, "eye", "player view, radio raised"),
-                     ("A_FP_Idle", 0, ((70, -10, 10), (5, -45, -22), 30.0), "outside, left"),
-                     ("A_FP_Idle", 0, ((-70, -15, 5), (-8, -48, -22), 30.0), "outside, right"),
-                     ("A_FP_Radio_Tune", 0, ((40, -75, 0), (8, -40, -12), 45.0), "radio hand, front"),
-                     ("A_FP_Idle", 0, ((-45, -80, -5), (-10, -52, -22), 45.0), "torch hand, front")]
+                     ("A_FP_Idle", 0, ((62, -20, 2), (4, -46, -24), 32.0), "outside, left"),
+                     ("A_FP_Idle", 0, ((-62, -25, 0), (-8, -50, -22), 32.0), "outside, right"),
+                     ("A_FP_Radio_Tune", 0, ((34, -78, 2), (6, -38, -10), 42.0), "radio hand, front"),
+                     ("A_FP_Idle", 0, ((-38, -88, -8), (-10, -54, -21), 42.0), "torch hand, front")]
             for act, fr, cam_, label in shots:
                 set_frame(arm, act, fr)
                 if cam_ == "eye":
