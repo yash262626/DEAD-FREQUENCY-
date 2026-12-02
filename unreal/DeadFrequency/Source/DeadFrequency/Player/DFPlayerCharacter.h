@@ -7,6 +7,9 @@
 
 class UCameraComponent;
 class USpotLightComponent;
+class USkeletalMeshComponent;
+class USkeletalMesh;
+class UAnimSequence;
 class UDFRadioComponent;
 class UInputAction;
 class UInputMappingContext;
@@ -50,6 +53,17 @@ public:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Player") TObjectPtr<UCameraComponent> Camera;
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Player") TObjectPtr<USpotLightComponent> Torch;
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Player") TObjectPtr<UDFRadioComponent> Radio;
+
+	/** First person: Daniel's arms on the camera, and the HX-7 and the torch, which share the arms skeleton and
+	 *  follow it (Leader Pose). The assets come from Tools/build_slice.py; without them the game still runs. */
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Player|First Person") TObjectPtr<USkeletalMeshComponent> FPArms;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Player|First Person") TObjectPtr<USkeletalMeshComponent> FPRadio;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Player|First Person") TObjectPtr<USkeletalMeshComponent> FPTorch;
+	UPROPERTY(EditDefaultsOnly, Category = "Player|First Person") TSoftObjectPtr<USkeletalMesh> ArmsMesh;
+	UPROPERTY(EditDefaultsOnly, Category = "Player|First Person") TSoftObjectPtr<USkeletalMesh> RadioMesh;
+	UPROPERTY(EditDefaultsOnly, Category = "Player|First Person") TSoftObjectPtr<USkeletalMesh> TorchMesh;
+	/** Folder of the A_FP_<Clip> animations. */
+	UPROPERTY(EditDefaultsOnly, Category = "Player|First Person") FString FPAnimFolder = TEXT("/Game/DeadFrequency/FirstPerson/Animations");
 
 	UPROPERTY(BlueprintReadOnly, Category = "Player") float Health = 100.f;
 	UPROPERTY(BlueprintReadOnly, Category = "Player") float Stamina = 100.f;
@@ -96,11 +110,20 @@ private:
 	void TuneReleased(const FInputActionValue& Value);
 
 	void UpdateInteraction();
+	void SetupFirstPerson();
+	void UpdateFirstPerson(float DeltaSeconds);
+	/** Loop clip (Idle, Walk, Sprint, Radio_Tune) or one-shot (Radio_Raise, Radio_Lower, Torch_Toggle, Interact). */
+	void PlayFP(FName Clip, bool bLoop, float Rate = 1.f);
+	void PlayFPOnce(FName Clip);
 	void Footsteps(float DeltaSeconds);
 	void ReportNoise(float LoudMetres, FName Kind);
 
 	UPROPERTY() TObjectPtr<UInputMappingContext> Mapping;
 	UPROPERTY() TMap<FName, TObjectPtr<UInputAction>> Actions;
+	UPROPERTY() TMap<FName, TObjectPtr<UAnimSequence>> FPClips;
+	FName FPCurrent;
+	float FPOneShotLeft = 0.f;
+	bool bFPRadioUp = false;
 
 	TWeakObjectPtr<AActor> FocusActor;
 	TWeakObjectPtr<AActor> HidingSpot;

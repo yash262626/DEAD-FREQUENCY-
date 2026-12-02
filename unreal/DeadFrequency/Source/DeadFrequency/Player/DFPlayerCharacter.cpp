@@ -3,7 +3,10 @@
 #include "AI/DFListenerController.h"
 #include "EngineUtils.h"
 
+#include "Animation/AnimSequence.h"
 #include "Camera/CameraComponent.h"
+#include "Components/SkeletalMeshComponent.h"
+#include "Engine/SkeletalMesh.h"
 #include "Components/CapsuleComponent.h"
 #include "Components/SpotLightComponent.h"
 #include "DeadFrequency.h"
@@ -56,6 +59,26 @@ ADFPlayerCharacter::ADFPlayerCharacter()
 
 	Radio = CreateDefaultSubobject<UDFRadioComponent>(TEXT("Radio"));
 
+	// first-person rig: authored with the eye at the origin looking along Blender -Y, which imports as +Y, so the
+	// arms are yawed -90 degrees onto the camera's +X
+	auto MakeFP = [this](const TCHAR* Name, USceneComponent* Parent) -> USkeletalMeshComponent*
+	{
+		USkeletalMeshComponent* C = CreateDefaultSubobject<USkeletalMeshComponent>(Name);
+		C->SetupAttachment(Parent);
+		C->SetOnlyOwnerSee(true);
+		C->SetCastShadow(false);
+		C->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+		C->bReceivesDecals = false;
+		return C;
+	};
+	FPArms = MakeFP(TEXT("FPArms"), Camera);
+	FPArms->SetRelativeRotation(FRotator(0.f, -90.f, 0.f));
+	FPRadio = MakeFP(TEXT("FPRadio"), FPArms);
+	FPTorch = MakeFP(TEXT("FPTorch"), FPArms);
+	ArmsMesh = TSoftObjectPtr<USkeletalMesh>(FSoftObjectPath(TEXT("/Game/DeadFrequency/FirstPerson/SK_FP_Arms.SK_FP_Arms")));
+	RadioMesh = TSoftObjectPtr<USkeletalMesh>(FSoftObjectPath(TEXT("/Game/DeadFrequency/FirstPerson/SK_FP_HX7.SK_FP_HX7")));
+	TorchMesh = TSoftObjectPtr<USkeletalMesh>(FSoftObjectPath(TEXT("/Game/DeadFrequency/FirstPerson/SK_FP_Flashlight.SK_FP_Flashlight")));
+
 	bUseControllerRotationYaw = true;
 }
 
@@ -64,6 +87,7 @@ void ADFPlayerCharacter::BeginPlay()
 	Super::BeginPlay();
 	BuildInput();
 	ApplySettings();
+	SetupFirstPerson();
 	SettingsHandle = UDFGameUserSettings::OnApplied.AddUObject(this, &ADFPlayerCharacter::ApplySettings);
 }
 
@@ -269,6 +293,10 @@ void ADFPlayerCharacter::InteractPressed(const FInputActionValue& Value)
 	if (AActor* Target = FocusActor.Get())
 	{
 		IDFInteractable::Execute_Interact(Target, this);
+		if (!bFPRadioUp)
+		{
+			PlayFPOnce(TEXT("Interact"));
+		}
 	}
 }
 
@@ -285,6 +313,10 @@ void ADFPlayerCharacter::TorchPressed(const FInputActionValue& Value)
 		return;                                          // "Flashlight cell is dead."
 	}
 	bTorchOn = !bTorchOn;
+	if (!bFPRadioUp)
+	{
+		PlayFPOnce(TEXT("Torch_Toggle"));
+	}
 	if (TorchClickSound)
 	{
 		UGameplayStatics::PlaySoundAtLocation(this, TorchClickSound, GetActorLocation());
@@ -396,6 +428,126 @@ void ADFPlayerCharacter::Tick(float DeltaSeconds)
 
 	Footsteps(DeltaSeconds);
 	UpdateInteraction();
+	UpdateFirstPerson(DeltaSeconds);
+}
+
+// ------------------------------------------------------------------------------------------------ first person
+
+void ADFPlayerCharacter::SetupFirstPerson()
+{
+	if (USkeletalMesh* M = ArmsMesh.LoadSynchronous())
+	{
+		FPArms->SetSkeletalMeshAsset(M);
+	}
+	if (USkeletalMesh* M = RadioMesh.LoadSynchronous())
+	{
+		FPRadio->SetSkeletalMeshAsset(M);
+	}
+	if (USkeletalMesh* M = TorchMesh.LoadSynchronous())
+	{
+		FPTorch->SetSkeletalMeshAsset(M);
+	}
+	if (!FPArms->GetSkeletalMeshAsset())
+	{
+		UE_LOG(LogTemp, Warning, TEXT("First-person arms not found (%s): run Tools/build_slice.py"), *ArmsMesh.ToString());
+		return;
+	}
+	FPRadio->SetLeaderPoseComponent(FPArms);
+	FPTorch->SetLeaderPoseComponent(FPArms);
+	static const TCHAR* Names[] = { TEXT("Idle"), TEXT("Walk"), TEXT("Sprint"), TEXT("Radio_Raise"), TEXT("Radio_Tune"),
+		TEXT("Radio_Lower"), TEXT("Torch_Toggle"), TEXT("Interact") };
+	for (const TCHAR* Name : Names)
+	{
+		const FSoftObjectPath Path(FString::Printf(TEXT("%s/A_FP_%s.A_FP_%s"), *FPAnimFolder, Name, Name));
+		if (UAnimSequence* Anim = Cast<UAnimSequence>(Path.TryLoad()))
+		{
+			FPClips.Add(FName(Name), Anim);
+		}
+	}
+	FPArms->SetAnimationMode(EAnimationMode::AnimationSingleNode);
+	PlayFP(TEXT("Idle"), true);
+}
+
+void ADFPlayerCharacter::PlayFP(FName Clip, bool bLoop, float Rate)
+{
+	if (Clip == FPCurrent && bLoop)
+	{
+		FPArms->SetPlayRate(Rate);
+		return;
+	}
+	const TObjectPtr<UAnimSequence>* Anim = FPClips.Find(Clip);
+	if (!Anim || !*Anim)
+	{
+		return;
+	}
+	FPArms->PlayAnimation(*Anim, bLoop);
+	FPArms->SetPlayRate(Rate);
+	FPCurrent = Clip;
+}
+
+void ADFPlayerCharacter::PlayFPOnce(FName Clip)
+{
+	const TObjectPtr<UAnimSequence>* Anim = FPClips.Find(Clip);
+	if (!Anim || !*Anim)
+	{
+		return;
+	}
+	PlayFP(Clip, false);
+	FPOneShotLeft = (*Anim)->GetPlayLength();
+}
+
+void ADFPlayerCharacter::UpdateFirstPerson(float DeltaSeconds)
+{
+	if (!FPArms->GetSkeletalMeshAsset())
+	{
+		return;
+	}
+	FPRadio->SetVisibility(Radio && Radio->bHasRadio);
+	FPTorch->SetVisibility(bHasTorch);
+
+	// the receiver comes up to the eye while it is on
+	const bool bWantUp = Radio && Radio->bOn;
+	if (bWantUp != bFPRadioUp)
+	{
+		bFPRadioUp = bWantUp;
+		PlayFPOnce(bWantUp ? FName(TEXT("Radio_Raise")) : FName(TEXT("Radio_Lower")));
+	}
+	if (FPOneShotLeft > 0.f)
+	{
+		FPOneShotLeft -= DeltaSeconds;
+	}
+	if (FPOneShotLeft <= 0.f)
+	{
+		const float Speed = GetVelocity().Size2D();
+		if (bFPRadioUp)
+		{
+			PlayFP(TEXT("Radio_Tune"), true);
+		}
+		else if (Speed > 380.f)
+		{
+			PlayFP(TEXT("Sprint"), true, FMath::Clamp(Speed / SprintSpeed, 0.7f, 1.3f));
+		}
+		else if (Speed > 30.f)
+		{
+			PlayFP(TEXT("Walk"), true, FMath::Clamp(Speed / WalkSpeed, 0.5f, 1.4f));
+		}
+		else
+		{
+			PlayFP(TEXT("Idle"), true);
+		}
+	}
+
+	// the beam leaves the torch model's lens, along its barrel (bones prop_r at the tail, prop_r_beam at the lens)
+	if (bHasTorch && FPArms->GetBoneIndex(TEXT("prop_r_beam")) != INDEX_NONE)
+	{
+		const FVector Lens = FPArms->GetBoneLocation(TEXT("prop_r_beam"));
+		const FVector Tail = FPArms->GetBoneLocation(TEXT("prop_r"));
+		const FVector Dir = (Lens - Tail).GetSafeNormal();
+		if (!Dir.IsNearlyZero())
+		{
+			Torch->SetWorldLocationAndRotation(Lens + Dir * 2.f, Dir.Rotation());
+		}
+	}
 }
 
 void ADFPlayerCharacter::Footsteps(float DeltaSeconds)

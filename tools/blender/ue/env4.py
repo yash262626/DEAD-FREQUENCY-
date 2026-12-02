@@ -551,6 +551,69 @@ def stage_scene(views="corridor,corridor_back,room,doorway"):
     bpy.ops.wm.save_as_mainfile(filepath=os.path.join(KIT, "Kit_Assembly.blend"), compress=True, relative_remap=True)
 
 
+def stage_layout():
+    """Slice layout for Unreal: every placed piece, light, material and gameplay marker, in Blender space (cm).
+    Unreal space (after the FBX axis conversion) is (x, -y, z) with yaw negated; build_slice.py converts."""
+    bpy.ops.wm.open_mainfile(filepath=os.path.join(KIT, "Kit.blend"))
+    sc = bpy.context.scene
+    coll = build_scene()
+    scene_lights()
+    pieces = []
+    for ob in coll.objects:
+        if ob.type != "MESH":
+            continue
+        piece = ob.name.split(".")[0]
+        src = bpy.data.objects.get(piece)
+        override = {}
+        if src is not None and ob.data is not src.data:
+            for a, b in zip(src.data.materials, ob.data.materials):
+                if a and b and a.name != b.name:
+                    override[a.name] = b.name
+        pieces.append({"piece": piece, "loc": [round(v, 3) for v in ob.location],
+                       "yaw": round(math.degrees(ob.rotation_euler.z), 3), "materials": override})
+    lights = []
+    for ob in sc.objects:
+        if ob.type != "LIGHT":
+            continue
+        ld = ob.data
+        d = {"name": ob.name, "type": ld.type, "loc": [round(v, 3) for v in ob.location],
+             "rot_deg": [round(math.degrees(v), 3) for v in ob.rotation_euler],
+             "blender_watts": round(ld.energy / 1.0e4, 3), "color": [round(c, 4) for c in ld.color]}
+        if ld.type == "AREA":
+            d["size"] = [ld.size, ld.size_y if ld.shape in ("RECTANGLE", "ELLIPSE") else ld.size]
+        else:
+            d["radius"] = ld.shadow_soft_size
+        lights.append(d)
+    mats = {}
+    for key, (name, spec) in MATS.items():
+        if spec[0] == "tex":
+            mats[name] = {"kind": "tex", "set": spec[1], "res": spec[2], "tint": list(spec[3]) if spec[3] else None,
+                          "rough_mult": spec[4]}
+        elif spec[0] == "flat":
+            mats[name] = {"kind": "flat", "color": list(spec[1]), "rough": spec[2], "metal": spec[3]}
+        elif spec[0] == "emit":
+            mats[name] = {"kind": "emit", "color": list(spec[1]), "emit": list(spec[2]), "strength": spec[3]}
+        else:
+            mats[name] = {"kind": spec[0]}
+    mats["M_Linoleum"]["desaturate"] = 0.2
+    mats["M_Glass"]["translucent"] = True
+    markers = {
+        "player_start": {"loc": [1150.0, -20.0, 0.0], "yaw": 180.0},
+        "listener_spawn": {"loc": [620.0, 560.0, 0.0], "yaw": -90.0},
+        "patrol": [[1000.0, 0.0, 0.0], [600.0, 0.0, 0.0], [150.0, 0.0, 0.0], [600.0, 300.0, 0.0], [450.0, 560.0, 0.0],
+                   [760.0, 640.0, 0.0]],
+        "nav_bounds": {"min": [-60.0, -160.0, -20.0], "max": [1260.0, 800.0, 330.0]},
+        "fog": {"density": 0.035, "height_falloff": 0.2, "albedo": [0.8, 0.82, 0.85], "scattering": 0.35},
+    }
+    out = os.path.join(ROOT, "unreal", "DeadFrequency", "Content", "Data", "Slice")
+    os.makedirs(out, exist_ok=True)
+    data = {"units": "cm, Blender space (Unreal = x, -y, z; yaw negated)", "pieces": pieces, "lights": lights,
+            "materials": mats, "markers": markers}
+    with open(os.path.join(out, "slice_layout.json"), "w") as f:
+        json.dump(data, f, indent=1)
+    log("layout: %d pieces, %d lights, %d materials" % (len(pieces), len(lights), len(mats)))
+
+
 if __name__ == "__main__":
     argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
     globals()["stage_" + (argv[0] if argv else "build")](*argv[1:])

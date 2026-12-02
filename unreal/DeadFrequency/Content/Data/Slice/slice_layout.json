@@ -1,0 +1,1267 @@
+{
+ "units": "cm, Blender space (Unreal = x, -y, z; yaw negated)",
+ "pieces": [
+  {
+   "piece": "SM_Floor_400",
+   "loc": [
+    0.0,
+    -200.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Ceiling_400",
+   "loc": [
+    0.0,
+    -200.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Floor_Drain_400",
+   "loc": [
+    400.0,
+    -200.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Ceiling_400",
+   "loc": [
+    400.0,
+    -200.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Floor_400",
+   "loc": [
+    800.0,
+    -200.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Ceiling_400",
+   "loc": [
+    800.0,
+    -200.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_400",
+   "loc": [
+    0.0,
+    150.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_Doorway_400",
+   "loc": [
+    400.0,
+    150.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_Damaged_400",
+   "loc": [
+    800.0,
+    150.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_400",
+   "loc": [
+    400.0,
+    -150.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_400",
+   "loc": [
+    800.0,
+    -150.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_400",
+   "loc": [
+    1200.0,
+    -150.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pillar_40",
+   "loc": [
+    400.0,
+    -128.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pillar_40",
+   "loc": [
+    800.0,
+    -128.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Straight_400",
+   "loc": [
+    0.0,
+    -125.0,
+    268.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bundle_400",
+   "loc": [
+    0.0,
+    150.0,
+    292.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CableTray_400",
+   "loc": [
+    0.0,
+    -55.0,
+    300.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Straight_400",
+   "loc": [
+    400.0,
+    -125.0,
+    268.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bundle_400",
+   "loc": [
+    400.0,
+    150.0,
+    292.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CableTray_400",
+   "loc": [
+    400.0,
+    -55.0,
+    300.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Straight_400",
+   "loc": [
+    800.0,
+    -125.0,
+    268.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bundle_400",
+   "loc": [
+    800.0,
+    150.0,
+    292.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CableTray_400",
+   "loc": [
+    800.0,
+    -55.0,
+    300.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bracket",
+   "loc": [
+    100.0,
+    -150.0,
+    268.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bracket",
+   "loc": [
+    300.0,
+    -150.0,
+    268.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bracket",
+   "loc": [
+    500.0,
+    -150.0,
+    268.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bracket",
+   "loc": [
+    700.0,
+    -150.0,
+    268.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bracket",
+   "loc": [
+    900.0,
+    -150.0,
+    268.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Bracket",
+   "loc": [
+    1100.0,
+    -150.0,
+    268.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Pipe_Valve",
+   "loc": [
+    1040.0,
+    -125.0,
+    268.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Duct_200",
+   "loc": [
+    0.0,
+    85.0,
+    318.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Duct_200",
+   "loc": [
+    200.0,
+    85.0,
+    318.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Duct_200",
+   "loc": [
+    400.0,
+    85.0,
+    318.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Duct_200",
+   "loc": [
+    600.0,
+    85.0,
+    318.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Duct_200",
+   "loc": [
+    800.0,
+    85.0,
+    318.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Duct_200",
+   "loc": [
+    1000.0,
+    85.0,
+    318.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Cable_Hanging_400",
+   "loc": [
+    400.0,
+    -95.0,
+    288.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Lamp_Fluorescent",
+   "loc": [
+    200.0,
+    -20.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Lamp_Fluorescent",
+   "loc": [
+    600.0,
+    -20.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Lamp_Fluorescent",
+   "loc": [
+    1000.0,
+    -20.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Lamp_Emergency_Red",
+   "loc": [
+    960.0,
+    150.0,
+    245.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Lamp_Bulkhead",
+   "loc": [
+    180.0,
+    150.0,
+    225.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_BreakerPanel",
+   "loc": [
+    300.0,
+    -150.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_JunctionBox",
+   "loc": [
+    160.0,
+    -150.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_IsolatorSwitch",
+   "loc": [
+    470.0,
+    -150.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Vent_Grille_60x40",
+   "loc": [
+    700.0,
+    -150.0,
+    250.0
+   ],
+   "yaw": 180.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_DoorFrame_140x230",
+   "loc": [
+    600.0,
+    150.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Door_Steel",
+   "loc": [
+    532.0,
+    150.0,
+    0.0
+   ],
+   "yaw": 72.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Debris_Pile",
+   "loc": [
+    965.0,
+    150.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Debris_Chunks",
+   "loc": [
+    880.0,
+    40.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Debris_Chunks",
+   "loc": [
+    300.0,
+    -40.0,
+    0.0
+   ],
+   "yaw": 140.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Floor_400",
+   "loc": [
+    300.0,
+    180.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "M_Concrete_Floor": "M_Linoleum"
+   }
+  },
+  {
+   "piece": "SM_Floor_400",
+   "loc": [
+    500.0,
+    180.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "M_Concrete_Floor": "M_Linoleum"
+   }
+  },
+  {
+   "piece": "SM_Floor_400",
+   "loc": [
+    300.0,
+    380.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "M_Concrete_Floor": "M_Linoleum"
+   }
+  },
+  {
+   "piece": "SM_Floor_400",
+   "loc": [
+    500.0,
+    380.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {
+    "M_Concrete_Floor": "M_Linoleum"
+   }
+  },
+  {
+   "piece": "SM_Ceiling_400",
+   "loc": [
+    300.0,
+    180.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Ceiling_400",
+   "loc": [
+    300.0,
+    380.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Ceiling_400",
+   "loc": [
+    500.0,
+    180.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Ceiling_400",
+   "loc": [
+    500.0,
+    380.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_400",
+   "loc": [
+    300.0,
+    780.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_200",
+   "loc": [
+    700.0,
+    780.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_400",
+   "loc": [
+    300.0,
+    180.0,
+    0.0
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_200",
+   "loc": [
+    300.0,
+    580.0,
+    0.0
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_400",
+   "loc": [
+    900.0,
+    580.0,
+    0.0
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Wall_200",
+   "loc": [
+    900.0,
+    780.0,
+    0.0
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Console_Operator_200",
+   "loc": [
+    430.0,
+    735.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CRT_Monitor",
+   "loc": [
+    370.0,
+    750.0,
+    130.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CRT_Monitor",
+   "loc": [
+    430.0,
+    750.0,
+    130.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CRT_Monitor",
+   "loc": [
+    490.0,
+    750.0,
+    130.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Console_Operator_200",
+   "loc": [
+    650.0,
+    735.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CRT_Monitor",
+   "loc": [
+    590.0,
+    750.0,
+    130.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CRT_Monitor",
+   "loc": [
+    650.0,
+    750.0,
+    130.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_CRT_Monitor",
+   "loc": [
+    710.0,
+    750.0,
+    130.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_RadioRack",
+   "loc": [
+    858.0,
+    300.0,
+    0.0
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_RadioRack",
+   "loc": [
+    858.0,
+    370.0,
+    0.0
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_RadioRack",
+   "loc": [
+    858.0,
+    440.0,
+    0.0
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_RadioRack",
+   "loc": [
+    858.0,
+    520.0,
+    0.0
+   ],
+   "yaw": -90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Receiver_Main",
+   "loc": [
+    380.0,
+    400.0,
+    75.0
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Console_Operator_200",
+   "loc": [
+    380.0,
+    420.0,
+    0.0
+   ],
+   "yaw": 90.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Lamp_Fluorescent",
+   "loc": [
+    450.0,
+    420.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Lamp_Fluorescent",
+   "loc": [
+    750.0,
+    420.0,
+    320.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  },
+  {
+   "piece": "SM_Cable_Hanging_400",
+   "loc": [
+    420.0,
+    640.0,
+    300.0
+   ],
+   "yaw": 0.0,
+   "materials": {}
+  }
+ ],
+ "lights": [
+  {
+   "name": "Fluo0",
+   "type": "AREA",
+   "loc": [
+    200.0,
+    -20.0,
+    285.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 55.0,
+   "color": [
+    1.0,
+    0.93,
+    0.8
+   ],
+   "size": [
+    120.0,
+    14.0
+   ]
+  },
+  {
+   "name": "Fluo1",
+   "type": "AREA",
+   "loc": [
+    600.0,
+    -20.0,
+    285.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 22.0,
+   "color": [
+    1.0,
+    0.93,
+    0.8
+   ],
+   "size": [
+    120.0,
+    14.0
+   ]
+  },
+  {
+   "name": "Fluo2",
+   "type": "AREA",
+   "loc": [
+    1000.0,
+    -20.0,
+    285.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 55.0,
+   "color": [
+    1.0,
+    0.93,
+    0.8
+   ],
+   "size": [
+    120.0,
+    14.0
+   ]
+  },
+  {
+   "name": "RedLamp",
+   "type": "POINT",
+   "loc": [
+    960.0,
+    138.0,
+    245.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 25.0,
+   "color": [
+    1.0,
+    0.08,
+    0.04
+   ],
+   "radius": 6.0
+  },
+  {
+   "name": "Bulkhead",
+   "type": "POINT",
+   "loc": [
+    180.0,
+    138.0,
+    225.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 10.0,
+   "color": [
+    1.0,
+    0.82,
+    0.6
+   ],
+   "radius": 6.0
+  },
+  {
+   "name": "RoomFluo0",
+   "type": "AREA",
+   "loc": [
+    450.0,
+    420.0,
+    285.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 40.0,
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "size": [
+    120.0,
+    14.0
+   ]
+  },
+  {
+   "name": "RoomFluo1",
+   "type": "AREA",
+   "loc": [
+    750.0,
+    420.0,
+    285.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 40.0,
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "size": [
+    120.0,
+    14.0
+   ]
+  },
+  {
+   "name": "Screens",
+   "type": "POINT",
+   "loc": [
+    540.0,
+    690.0,
+    150.0
+   ],
+   "rot_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "blender_watts": 6.0,
+   "color": [
+    0.4,
+    0.9,
+    0.6
+   ],
+   "radius": 30.0
+  }
+ ],
+ "materials": {
+  "M_Concrete_Dirty": {
+   "kind": "tex",
+   "set": "dirty_concrete",
+   "res": "4k",
+   "tint": null,
+   "rough_mult": 1.0
+  },
+  "M_Paint_Wall": {
+   "kind": "tex",
+   "set": "painted_concrete_02",
+   "res": "2k",
+   "tint": [
+    0.56,
+    0.66,
+    0.6
+   ],
+   "rough_mult": 1.0
+  },
+  "M_Concrete_Floor": {
+   "kind": "tex",
+   "set": "concrete_floor_worn_001",
+   "res": "4k",
+   "tint": null,
+   "rough_mult": 0.85
+  },
+  "M_Metal_PaintedGreen": {
+   "kind": "tex",
+   "set": "green_metal_rust",
+   "res": "2k",
+   "tint": null,
+   "rough_mult": 1.0
+  },
+  "M_Metal_Rust": {
+   "kind": "tex",
+   "set": "rusty_metal_02",
+   "res": "2k",
+   "tint": null,
+   "rough_mult": 1.0
+  },
+  "M_Metal_Plate": {
+   "kind": "tex",
+   "set": "metal_plate_02",
+   "res": "2k",
+   "tint": null,
+   "rough_mult": 1.0
+  },
+  "M_Metal_Shutter": {
+   "kind": "tex",
+   "set": "painted_metal_shutter",
+   "res": "2k",
+   "tint": [
+    0.7,
+    0.72,
+    0.7
+   ],
+   "rough_mult": 1.0
+  },
+  "M_Ceiling_Tiles": {
+   "kind": "tex",
+   "set": "ceiling_interior",
+   "res": "2k",
+   "tint": null,
+   "rough_mult": 1.0
+  },
+  "M_Linoleum": {
+   "kind": "tex",
+   "set": "old_linoleum_flooring_01",
+   "res": "2k",
+   "tint": [
+    0.42,
+    0.47,
+    0.44
+   ],
+   "rough_mult": 1.0,
+   "desaturate": 0.2
+  },
+  "M_Metal_Grate": {
+   "kind": "tex",
+   "set": "metal_grate_rusty",
+   "res": "2k",
+   "tint": null,
+   "rough_mult": 1.0
+  },
+  "M_Rubber": {
+   "kind": "flat",
+   "color": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "rough": 0.7,
+   "metal": 0.0
+  },
+  "M_Plastic_Bakelite": {
+   "kind": "flat",
+   "color": [
+    0.035,
+    0.026,
+    0.02
+   ],
+   "rough": 0.32,
+   "metal": 0.0
+  },
+  "M_Brass": {
+   "kind": "flat",
+   "color": [
+    0.55,
+    0.42,
+    0.2
+   ],
+   "rough": 0.38,
+   "metal": 1.0
+  },
+  "M_Glass": {
+   "kind": "flat",
+   "color": [
+    0.03,
+    0.035,
+    0.035
+   ],
+   "rough": 0.06,
+   "metal": 0.0,
+   "translucent": true
+  },
+  "M_Screen_CRT": {
+   "kind": "crt"
+  },
+  "M_Lamp_Emissive": {
+   "kind": "emit",
+   "color": [
+    0.9,
+    0.92,
+    0.85
+   ],
+   "emit": [
+    1.0,
+    0.95,
+    0.85
+   ],
+   "strength": 12.0
+  },
+  "M_Lamp_Red": {
+   "kind": "emit",
+   "color": [
+    0.6,
+    0.05,
+    0.03
+   ],
+   "emit": [
+    1.0,
+    0.08,
+    0.04
+   ],
+   "strength": 40.0
+  },
+  "M_Paint_Hazard": {
+   "kind": "flat",
+   "color": [
+    0.62,
+    0.45,
+    0.04
+   ],
+   "rough": 0.62,
+   "metal": 0.0
+  },
+  "M_Paint_Red": {
+   "kind": "flat",
+   "color": [
+    0.42,
+    0.04,
+    0.03
+   ],
+   "rough": 0.5,
+   "metal": 0.0
+  }
+ },
+ "markers": {
+  "player_start": {
+   "loc": [
+    1150.0,
+    -20.0,
+    0.0
+   ],
+   "yaw": 180.0
+  },
+  "listener_spawn": {
+   "loc": [
+    620.0,
+    560.0,
+    0.0
+   ],
+   "yaw": -90.0
+  },
+  "patrol": [
+   [
+    1000.0,
+    0.0,
+    0.0
+   ],
+   [
+    600.0,
+    0.0,
+    0.0
+   ],
+   [
+    150.0,
+    0.0,
+    0.0
+   ],
+   [
+    600.0,
+    300.0,
+    0.0
+   ],
+   [
+    450.0,
+    560.0,
+    0.0
+   ],
+   [
+    760.0,
+    640.0,
+    0.0
+   ]
+  ],
+  "nav_bounds": {
+   "min": [
+    -60.0,
+    -160.0,
+    -20.0
+   ],
+   "max": [
+    1260.0,
+    800.0,
+    330.0
+   ]
+  },
+  "fog": {
+   "density": 0.035,
+   "height_falloff": 0.2,
+   "albedo": [
+    0.8,
+    0.82,
+    0.85
+   ],
+   "scattering": 0.35
+  }
+ }
+}

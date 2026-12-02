@@ -26,7 +26,25 @@ playable reference and backup; nothing here changes it. Plan and architecture: [
 - **Visual Studio 2022** with the *Game development with C++* workload (MSVC v143, a Windows 10/11 SDK).
 - **Git LFS** (`git lfs install`) before committing any `.uasset`/`.umap`, unless the project moves to Perforce.
 
-## First build
+## Build the vertical slice in one click (`BUILD_SLICE.bat`)
+Double-click `BUILD_SLICE.bat` next to the `.uproject`. It finds Unreal Engine 5.8 (or `UE_ROOT`), then:
+1. **Compiles** the C++ editor target with UnrealBuildTool (`Saved/BuildLogs/1_compile.log`).
+2. **Builds the content** by opening the editor with `Tools/build_slice.py`, which imports everything in
+   `SourceArt/` (the Listener with LOD1-3 and eight clips; Daniel's first-person arms, the HX-7 and the torch on one
+   skeleton with eight clips; the 36 kit meshes with UCX collision; all textures with the right compression),
+   creates the master materials (`M_DF_PBR`, `M_DF_Skin`, `M_DF_Flat`, `M_DF_Glass`) and an instance per slot, and
+   assembles `/Game/DeadFrequency/Maps/L_slice` from `Content/Data/Slice/slice_layout.json`: the corridor and the
+   comms room, eight lights, volumetric fog, exposure, the player start, the Listener and its patrol points, the
+   89.1 and 101.3 MHz transmitters and the navigation bounds. The editor closes itself; the builder writes
+   `Saved/DF_BuildSlice.log` (`Saved/BuildLogs/2_content.log` is the editor's own log). The first run compiles
+   shaders and can take 30-60 minutes.
+3. **Packages** Win64 Development with RunUAT (`Saved/BuildLogs/3_package.log`) into
+   `Packaged/Windows/DeadFrequency.exe`, which opens straight into the slice.
+
+None of this has run yet: there is no Unreal machine in the development environment. Expect the first run to stop
+somewhere; the log it names says where.
+
+## First build (by hand)
 1. Right-click `DeadFrequency.uproject` → *Generate Visual Studio project files*.
 2. Open `DeadFrequency.sln`, choose **Development Editor | Win64**, build the `DeadFrequency` project.
 3. Fix whatever the compiler reports (first compile of hand-written code), then open the project in the editor.
