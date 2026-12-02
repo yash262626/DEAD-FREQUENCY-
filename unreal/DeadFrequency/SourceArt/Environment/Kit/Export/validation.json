@@ -1,0 +1,614 @@
+[
+ {
+  "file": "SM_BreakerPanel.fbx",
+  "meshes": [
+   "SM_BreakerPanel"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 852,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.3
+ },
+ {
+  "file": "SM_CRT_Monitor.fbx",
+  "meshes": [
+   "SM_CRT_Monitor"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 948,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.36
+ },
+ {
+  "file": "SM_CableTray_400.fbx",
+  "meshes": [
+   "SM_CableTray_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 6432,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.001
+ },
+ {
+  "file": "SM_Cable_Hanging_400.fbx",
+  "meshes": [
+   "SM_Cable_Hanging_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 3136,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.06
+ },
+ {
+  "file": "SM_Catwalk_200.fbx",
+  "meshes": [
+   "SM_Catwalk_200"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 808,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.0
+ },
+ {
+  "file": "SM_Ceiling_400.fbx",
+  "meshes": [
+   "SM_Ceiling_400"
+  ],
+  "collision_hulls": 2,
+  "ucx_named_ok": true,
+  "tris": 832,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.0
+ },
+ {
+  "file": "SM_Console_Operator_200.fbx",
+  "meshes": [
+   "SM_Console_Operator_200"
+  ],
+  "collision_hulls": 2,
+  "ucx_named_ok": true,
+  "tris": 9960,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.04
+ },
+ {
+  "file": "SM_Debris_Chunks.fbx",
+  "meshes": [
+   "SM_Debris_Chunks"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 132,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.617
+ },
+ {
+  "file": "SM_Debris_Pile.fbx",
+  "meshes": [
+   "SM_Debris_Pile"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1312,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 1.24
+ },
+ {
+  "file": "SM_DoorFrame_140x230.fbx",
+  "meshes": [
+   "SM_DoorFrame_140x230"
+  ],
+  "collision_hulls": 3,
+  "ucx_named_ok": true,
+  "tris": 648,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.38
+ },
+ {
+  "file": "SM_Door_Steel.fbx",
+  "meshes": [
+   "SM_Door_Steel"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1780,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.25
+ },
+ {
+  "file": "SM_Duct_200.fbx",
+  "meshes": [
+   "SM_Duct_200"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 652,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.0
+ },
+ {
+  "file": "SM_Floor_400.fbx",
+  "meshes": [
+   "SM_Floor_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 444,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.0
+ },
+ {
+  "file": "SM_Floor_Drain_400.fbx",
+  "meshes": [
+   "SM_Floor_Drain_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 2244,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.0
+ },
+ {
+  "file": "SM_IsolatorSwitch.fbx",
+  "meshes": [
+   "SM_IsolatorSwitch"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 420,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 1.84
+ },
+ {
+  "file": "SM_JunctionBox.fbx",
+  "meshes": [
+   "SM_JunctionBox"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 384,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 1.76
+ },
+ {
+  "file": "SM_Ladder_300.fbx",
+  "meshes": [
+   "SM_Ladder_300"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1304,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 3.0
+ },
+ {
+  "file": "SM_Lamp_Bulkhead.fbx",
+  "meshes": [
+   "SM_Lamp_Bulkhead"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 996,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.22
+ },
+ {
+  "file": "SM_Lamp_Emergency_Red.fbx",
+  "meshes": [
+   "SM_Lamp_Emergency_Red"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1416,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.143
+ },
+ {
+  "file": "SM_Lamp_Fluorescent.fbx",
+  "meshes": [
+   "SM_Lamp_Fluorescent"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 2032,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 1.28
+ },
+ {
+  "file": "SM_Pillar_40.fbx",
+  "meshes": [
+   "SM_Pillar_40"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 864,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 3.2
+ },
+ {
+  "file": "SM_Pipe_Bracket.fbx",
+  "meshes": [
+   "SM_Pipe_Bracket"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1040,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.344
+ },
+ {
+  "file": "SM_Pipe_Bundle_400.fbx",
+  "meshes": [
+   "SM_Pipe_Bundle_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 2364,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.0
+ },
+ {
+  "file": "SM_Pipe_Elbow90.fbx",
+  "meshes": [
+   "SM_Pipe_Elbow90"
+  ],
+  "collision_hulls": 2,
+  "ucx_named_ok": true,
+  "tris": 2252,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.527
+ },
+ {
+  "file": "SM_Pipe_Straight_200.fbx",
+  "meshes": [
+   "SM_Pipe_Straight_200"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1412,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.015
+ },
+ {
+  "file": "SM_Pipe_Straight_400.fbx",
+  "meshes": [
+   "SM_Pipe_Straight_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1520,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.015
+ },
+ {
+  "file": "SM_Pipe_Valve.fbx",
+  "meshes": [
+   "SM_Pipe_Valve"
+  ],
+  "collision_hulls": 2,
+  "ucx_named_ok": true,
+  "tris": 4264,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.815
+ },
+ {
+  "file": "SM_RadioRack.fbx",
+  "meshes": [
+   "SM_RadioRack"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 13672,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.075
+ },
+ {
+  "file": "SM_Railing_200.fbx",
+  "meshes": [
+   "SM_Railing_200"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 616,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.06
+ },
+ {
+  "file": "SM_Receiver_Main.fbx",
+  "meshes": [
+   "SM_Receiver_Main"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 2980,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.66
+ },
+ {
+  "file": "SM_Transformer.fbx",
+  "meshes": [
+   "SM_Transformer"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1536,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 2.06
+ },
+ {
+  "file": "SM_Vent_Grille_60x40.fbx",
+  "meshes": [
+   "SM_Vent_Grille_60x40"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 568,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 0.6
+ },
+ {
+  "file": "SM_Wall_200.fbx",
+  "meshes": [
+   "SM_Wall_200"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 970,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 3.2
+ },
+ {
+  "file": "SM_Wall_400.fbx",
+  "meshes": [
+   "SM_Wall_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 1402,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.0
+ },
+ {
+  "file": "SM_Wall_Damaged_400.fbx",
+  "meshes": [
+   "SM_Wall_Damaged_400"
+  ],
+  "collision_hulls": 1,
+  "ucx_named_ok": true,
+  "tris": 6907,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.0
+ },
+ {
+  "file": "SM_Wall_Doorway_400.fbx",
+  "meshes": [
+   "SM_Wall_Doorway_400"
+  ],
+  "collision_hulls": 3,
+  "ucx_named_ok": true,
+  "tris": 1076,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ],
+  "vertex_colors": [
+   "Wear"
+  ],
+  "largest_dimension_m": 4.0
+ }
+]

@@ -1,0 +1,709 @@
+{
+ "SM_Wall_400": {
+  "category": "Architecture",
+  "triangles": 1402,
+  "size_cm": [
+   400.0,
+   33.0,
+   320.0
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Paint_Wall",
+   "M_Metal_Rust",
+   "M_Rubber",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Wall_200": {
+  "category": "Architecture",
+  "triangles": 970,
+  "size_cm": [
+   200.0,
+   33.0,
+   320.0
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Paint_Wall",
+   "M_Metal_Rust",
+   "M_Rubber",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Wall_Doorway_400": {
+  "category": "Architecture",
+  "triangles": 1076,
+  "size_cm": [
+   400.0,
+   33.0,
+   320.0
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Paint_Wall",
+   "M_Metal_Rust",
+   "M_Rubber",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 3,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Wall_Damaged_400": {
+  "category": "Architecture",
+  "triangles": 6907,
+  "size_cm": [
+   400.0,
+   62.4,
+   321.0
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Paint_Wall",
+   "M_Metal_Rust",
+   "M_Rubber",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Pillar_40": {
+  "category": "Architecture",
+  "triangles": 864,
+  "size_cm": [
+   44.6,
+   44.6,
+   320.0
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Paint_Wall",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Floor_400": {
+  "category": "Architecture",
+  "triangles": 444,
+  "size_cm": [
+   400.0,
+   400.0,
+   20.0
+  ],
+  "materials": [
+   "M_Concrete_Floor",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Floor_Drain_400": {
+  "category": "Architecture",
+  "triangles": 2244,
+  "size_cm": [
+   400.0,
+   400.0,
+   20.0
+  ],
+  "materials": [
+   "M_Concrete_Floor",
+   "M_Metal_Rust",
+   "M_Metal_Grate"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Ceiling_400": {
+  "category": "Architecture",
+  "triangles": 832,
+  "size_cm": [
+   400.0,
+   400.0,
+   63.0
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Metal_Rust",
+   "M_Ceiling_Tiles"
+  ],
+  "collision_hulls": 2,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Pipe_Straight_200": {
+  "category": "Pipes",
+  "triangles": 1412,
+  "size_cm": [
+   201.5,
+   24.0,
+   24.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Pipe_Straight_400": {
+  "category": "Pipes",
+  "triangles": 1520,
+  "size_cm": [
+   401.5,
+   24.0,
+   24.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Pipe_Elbow90": {
+  "category": "Pipes",
+  "triangles": 2252,
+  "size_cm": [
+   52.8,
+   24.0,
+   52.8
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 2,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Pipe_Valve": {
+  "category": "Pipes",
+  "triangles": 4264,
+  "size_cm": [
+   81.5,
+   34.6,
+   65.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust",
+   "M_Paint_Red",
+   "M_Brass"
+  ],
+  "collision_hulls": 2,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Pipe_Bracket": {
+  "category": "Pipes",
+  "triangles": 1040,
+  "size_cm": [
+   14.0,
+   34.4,
+   20.0
+  ],
+  "materials": [
+   "M_Metal_Rust",
+   "M_Metal_PaintedGreen"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Pipe_Bundle_400": {
+  "category": "Pipes",
+  "triangles": 2364,
+  "size_cm": [
+   400.0,
+   14.0,
+   40.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust",
+   "M_Paint_Hazard",
+   "M_Rubber"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_CableTray_400": {
+  "category": "Cables",
+  "triangles": 6432,
+  "size_cm": [
+   400.1,
+   47.4,
+   76.6
+  ],
+  "materials": [
+   "M_Metal_Plate",
+   "M_Rubber",
+   "M_Plastic_Bakelite",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Cable_Hanging_400": {
+  "category": "Cables",
+  "triangles": 3136,
+  "size_cm": [
+   406.0,
+   7.2,
+   52.5
+  ],
+  "materials": [
+   "M_Rubber",
+   "M_Plastic_Bakelite",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_BreakerPanel": {
+  "category": "Electrical",
+  "triangles": 852,
+  "size_cm": [
+   80.0,
+   31.0,
+   230.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust",
+   "M_Plastic_Bakelite",
+   "M_Paint_Hazard",
+   "M_Brass"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_JunctionBox": {
+  "category": "Electrical",
+  "triangles": 384,
+  "size_cm": [
+   32.0,
+   16.1,
+   176.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust",
+   "M_Rubber"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_IsolatorSwitch": {
+  "category": "Electrical",
+  "triangles": 420,
+  "size_cm": [
+   24.0,
+   21.5,
+   184.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Paint_Red",
+   "M_Paint_Hazard",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Transformer": {
+  "category": "Electrical",
+  "triangles": 1536,
+  "size_cm": [
+   139.2,
+   78.0,
+   206.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust",
+   "M_Paint_Hazard",
+   "M_Rubber"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Lamp_Bulkhead": {
+  "category": "Lighting",
+  "triangles": 996,
+  "size_cm": [
+   22.0,
+   11.4,
+   15.4
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Lamp_Emissive",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Lamp_Fluorescent": {
+  "category": "Lighting",
+  "triangles": 2032,
+  "size_cm": [
+   128.0,
+   18.5,
+   35.6
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Lamp_Emissive",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Lamp_Emergency_Red": {
+  "category": "Lighting",
+  "triangles": 1416,
+  "size_cm": [
+   14.0,
+   14.3,
+   14.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Lamp_Red",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_DoorFrame_140x230": {
+  "category": "Doors",
+  "triangles": 648,
+  "size_cm": [
+   156.0,
+   34.0,
+   238.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 3,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Door_Steel": {
+  "category": "Doors",
+  "triangles": 1780,
+  "size_cm": [
+   136.6,
+   13.0,
+   225.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust",
+   "M_Glass",
+   "M_Rubber",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Vent_Grille_60x40": {
+  "category": "Vents",
+  "triangles": 568,
+  "size_cm": [
+   60.0,
+   5.2,
+   40.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Duct_200": {
+  "category": "Vents",
+  "triangles": 652,
+  "size_cm": [
+   200.0,
+   58.0,
+   37.0
+  ],
+  "materials": [
+   "M_Metal_Shutter",
+   "M_Metal_Rust",
+   "M_Metal_PaintedGreen"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Catwalk_200": {
+  "category": "Maintenance",
+  "triangles": 808,
+  "size_cm": [
+   200.0,
+   91.0,
+   26.0
+  ],
+  "materials": [
+   "M_Metal_Grate",
+   "M_Metal_Rust",
+   "M_Metal_PaintedGreen",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Railing_200": {
+  "category": "Maintenance",
+  "triangles": 616,
+  "size_cm": [
+   206.0,
+   10.0,
+   107.4
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Paint_Hazard",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Ladder_300": {
+  "category": "Maintenance",
+  "triangles": 1304,
+  "size_cm": [
+   50.0,
+   19.3,
+   300.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Console_Operator_200": {
+  "category": "CommsRoom",
+  "triangles": 9960,
+  "size_cm": [
+   204.0,
+   94.0,
+   130.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Plastic_Bakelite",
+   "M_Glass",
+   "M_Brass",
+   "M_Rubber",
+   "M_Lamp_Emissive",
+   "M_Lamp_Red",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 2,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_CRT_Monitor": {
+  "category": "CommsRoom",
+  "triangles": 948,
+  "size_cm": [
+   36.0,
+   33.2,
+   36.0
+  ],
+  "materials": [
+   "M_Plastic_Bakelite",
+   "M_Screen_CRT",
+   "M_Metal_PaintedGreen",
+   "M_Glass"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_RadioRack": {
+  "category": "CommsRoom",
+  "triangles": 13672,
+  "size_cm": [
+   64.0,
+   82.4,
+   207.5
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Plastic_Bakelite",
+   "M_Glass",
+   "M_Brass",
+   "M_Lamp_Emissive",
+   "M_Screen_CRT",
+   "M_Rubber"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Receiver_Main": {
+  "category": "CommsRoom",
+  "triangles": 2980,
+  "size_cm": [
+   66.0,
+   48.5,
+   30.0
+  ],
+  "materials": [
+   "M_Metal_PaintedGreen",
+   "M_Plastic_Bakelite",
+   "M_Glass",
+   "M_Brass",
+   "M_Lamp_Emissive",
+   "M_Paint_Hazard"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Debris_Chunks": {
+  "category": "Debris",
+  "triangles": 132,
+  "size_cm": [
+   61.7,
+   50.6,
+   20.8
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Metal_Rust"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ },
+ "SM_Debris_Pile": {
+  "category": "Debris",
+  "triangles": 1312,
+  "size_cm": [
+   124.0,
+   89.3,
+   32.0
+  ],
+  "materials": [
+   "M_Concrete_Dirty",
+   "M_Metal_Rust",
+   "M_Concrete_Floor"
+  ],
+  "collision_hulls": 1,
+  "uv_channels": [
+   "UVMap",
+   "UV1"
+  ]
+ }
+}
