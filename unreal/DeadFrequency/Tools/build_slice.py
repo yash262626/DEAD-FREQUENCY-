@@ -645,6 +645,7 @@ def gameplay(layout, eas):
     ps = mk["player_start"]
     a = eas.spawn_actor_from_class(unreal.PlayerStart, ue_loc(ps["loc"], 92.0), ue_rot(ps["yaw"]))
     a.set_actor_label("PlayerStart")
+    a.set_editor_property("player_start_tag", "S")              # ADFGameMode starts the chapter at the "S" start
     lst = mk["listener_spawn"]
     cls = unreal.load_class(None, "/Script/DeadFrequency.DFListenerCharacter")
     if cls:

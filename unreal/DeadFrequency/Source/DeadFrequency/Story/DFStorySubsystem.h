@@ -63,7 +63,7 @@ public:
 	FSimpleDelegate OnFinished;
 
 private:
-	struct FFrame
+	struct FRunFrame
 	{
 		int32 Sequence = INDEX_NONE;
 		int32 Step = 0;
@@ -75,7 +75,7 @@ private:
 	TWeakObjectPtr<UDFStorySubsystem> Story;
 	FString ChapterKey;
 	FName Id;
-	TArray<FFrame> Stack;
+	TArray<FRunFrame> Stack;
 	TArray<FDFChoiceOption> PendingOptions;
 	bool bWaiting = false;
 	bool bAdvancing = false;
@@ -142,7 +142,7 @@ public:
 	/** Godot condition strings: a flag name, optionally negated with "!". */
 	bool EvalCondition(const FString& Condition) const;
 
-	UFUNCTION(BlueprintCallable, Category = "Story") void Give(FName Item, int32 Count = 1);
+	UFUNCTION(BlueprintCallable, Category = "Story") void Give(FName Item, int32 Num = 1);
 	UFUNCTION(BlueprintCallable, Category = "Story") bool Take(FName Item);
 	UFUNCTION(BlueprintPure, Category = "Story") int32 Count(FName Item) const;
 

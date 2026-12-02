@@ -76,7 +76,7 @@ private:
 	/** Gathers patrol points and hiding places and applies the New Game+ memory (once, on the first order). */
 	void Begin();
 	void Go(EDFListenerState NewState);
-	void MoveTo(const FVector& Where);
+	void MoveToPoint(const FVector& Where);
 	bool CanSee() const;
 	bool Observed() const;
 	void NextPatrol();

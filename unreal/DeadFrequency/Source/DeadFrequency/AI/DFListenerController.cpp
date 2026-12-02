@@ -127,7 +127,7 @@ FVector ADFListenerController::RandomFloorNear(const FVector& Origin, float Radi
 	return Origin;
 }
 
-void ADFListenerController::MoveTo(const FVector& Where)
+void ADFListenerController::MoveToPoint(const FVector& Where)
 {
 	const EPathFollowingRequestResult::Type Result = MoveToLocation(Where, 40.f, true, true, true, true);
 	if (Result == EPathFollowingRequestResult::RequestSuccessful)
@@ -320,7 +320,7 @@ void ADFListenerController::Command(FName Mode, FVector Location)
 	else if (Mode == TEXT("retreat")) Go(EDFListenerState::Retreat);
 	else if (Mode == TEXT("ambush")) Go(EDFListenerState::Ambush);
 	else if (Mode == TEXT("watch")) { bPassive = true; Go(EDFListenerState::Dormant); }
-	else if (Mode == TEXT("goto")) { bPassive = true; Target = Location; State = EDFListenerState::Investigate; StateTime = 0.f; MoveTo(Location); }
+	else if (Mode == TEXT("goto")) { bPassive = true; Target = Location; State = EDFListenerState::Investigate; StateTime = 0.f; MoveToPoint(Location); }
 	else UE_LOG(LogDeadFrequency, Warning, TEXT("Listener: unknown command %s"), *Mode.ToString());
 }
 
@@ -339,7 +339,7 @@ void ADFListenerController::Go(EDFListenerState NewState)
 		NextPatrol();
 		break;
 	case EDFListenerState::Investigate:
-		MoveTo(Target);
+		MoveToPoint(Target);
 		break;
 	case EDFListenerState::Search:
 		SearchLeft = 3 + Rng.RandRange(0, 1);
@@ -366,7 +366,7 @@ void ADFListenerController::Go(EDFListenerState NewState)
 				Far = Point;
 			}
 		}
-		if (Far) MoveTo(Far->GetActorLocation());
+		if (Far) MoveToPoint(Far->GetActorLocation());
 		Alert = 0.f;
 		break;
 	}
@@ -379,7 +379,7 @@ void ADFListenerController::Go(EDFListenerState NewState)
 			Vel.Z = 0.f;
 			const FVector Dir = Vel.Size() > 50.f ? Vel.GetSafeNormal() : P->GetActorForwardVector();
 			Target = RandomFloorNear(P->GetActorLocation() + Dir * 12.f * DF_METRES, 4.f * DF_METRES);
-			MoveTo(Target);
+			MoveToPoint(Target);
 		}
 		break;
 	}
@@ -402,7 +402,7 @@ void ADFListenerController::NextPatrol()
 	if (PatrolPoints.Num() == 0)
 	{
 		Target = RandomFloorNear(Me->GetActorLocation(), 10.f * DF_METRES);
-		MoveTo(Target);
+		MoveToPoint(Target);
 		return;
 	}
 	// weighted toward places where it has heard the player before
@@ -429,7 +429,7 @@ void ADFListenerController::NextPatrol()
 			break;
 		}
 	}
-	MoveTo(Target);
+	MoveToPoint(Target);
 }
 
 void ADFListenerController::NextSearch()
@@ -456,7 +456,7 @@ void ADFListenerController::NextSearch()
 	{
 		Target = RandomFloorNear(LastKnown, 6.f * DF_METRES);
 	}
-	MoveTo(Target);
+	MoveToPoint(Target);
 }
 
 void ADFListenerController::TryMimic(float Distance)
@@ -631,7 +631,7 @@ void ADFListenerController::Tick(float DeltaSeconds)
 			if (Repath <= 0.f)
 			{
 				Repath = 1.f;
-				if (Dist > 6.f * DF_METRES) MoveTo(LastKnown);
+				if (Dist > 6.f * DF_METRES) MoveToPoint(LastKnown);
 				else StopMovement();
 			}
 			TryMimic(Dist);
@@ -646,7 +646,7 @@ void ADFListenerController::Tick(float DeltaSeconds)
 		if (Repath <= 0.f)
 		{
 			Repath = 0.35f;
-			MoveTo(bSees ? PlayerPos : LastKnown);
+			MoveToPoint(bSees ? PlayerPos : LastKnown);
 		}
 		if (Dist < 1.25f * DF_METRES && !P->IsInHiding() && LineOfSightTo(P))
 		{

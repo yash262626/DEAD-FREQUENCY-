@@ -109,7 +109,7 @@ void UDFSequenceRunner::Advance()
 			UE_LOG(LogDeadFrequency, Error, TEXT("Story: runaway sequence in %s"), *ChapterKey);
 			break;
 		}
-		FFrame& Top = Stack.Last();
+		FRunFrame& Top = Stack.Last();
 		const FDFStorySequence* Seq = S->GetSequence(ChapterKey, Top.Sequence);
 		if (!Seq || !Seq->Steps.IsValidIndex(Top.Step))
 		{

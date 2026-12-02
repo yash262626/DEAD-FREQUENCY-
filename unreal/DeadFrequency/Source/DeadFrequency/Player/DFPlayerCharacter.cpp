@@ -30,11 +30,11 @@ ADFPlayerCharacter::ADFPlayerCharacter()
 	PrimaryActorTick.bCanEverTick = true;
 
 	GetCapsuleComponent()->InitCapsuleSize(34.f, 88.f);
-	UCharacterMovementComponent* Move = GetCharacterMovement();
-	Move->MaxWalkSpeed = WalkSpeed;
-	Move->MaxWalkSpeedCrouched = CrouchSpeed;
-	Move->NavAgentProps.bCanCrouch = true;
-	Move->BrakingDecelerationWalking = 1600.f;
+	UCharacterMovementComponent* MoveComp = GetCharacterMovement();
+	MoveComp->MaxWalkSpeed = WalkSpeed;
+	MoveComp->MaxWalkSpeedCrouched = CrouchSpeed;
+	MoveComp->NavAgentProps.bCanCrouch = true;
+	MoveComp->BrakingDecelerationWalking = 1600.f;
 	BaseEyeHeight = EyeHeight - 88.f;
 	CrouchedEyeHeight = (EyeHeight - 88.f) * 0.55f;
 
@@ -68,7 +68,7 @@ ADFPlayerCharacter::ADFPlayerCharacter()
 		C->SetOnlyOwnerSee(true);
 		C->SetCastShadow(false);
 		C->SetCollisionEnabled(ECollisionEnabled::NoCollision);
-		C->bReceivesDecals = false;
+		C->SetReceivesDecals(false);
 		return C;
 	};
 	FPArms = MakeFP(TEXT("FPArms"), Camera);
@@ -148,29 +148,29 @@ void ADFPlayerCharacter::BuildInput()
 		return M;
 	};
 
-	UInputAction* Move = MakeAction(TEXT("IA_Move"), EInputActionValueType::Axis2D);
-	Map(Move, EKeys::W, false, true);
-	Map(Move, EKeys::S, true, true);
-	Map(Move, EKeys::A, true);
-	Map(Move, EKeys::D);
-	Map(Move, EKeys::Gamepad_Left2D);
+	UInputAction* MoveAction = MakeAction(TEXT("IA_Move"), EInputActionValueType::Axis2D);
+	Map(MoveAction, EKeys::W, false, true);
+	Map(MoveAction, EKeys::S, true, true);
+	Map(MoveAction, EKeys::A, true);
+	Map(MoveAction, EKeys::D);
+	Map(MoveAction, EKeys::Gamepad_Left2D);
 
-	UInputAction* Look = MakeAction(TEXT("IA_Look"), EInputActionValueType::Axis2D);
-	FEnhancedActionKeyMapping& Mouse = Mapping->MapKey(Look, EKeys::Mouse2D);
+	UInputAction* LookAction = MakeAction(TEXT("IA_Look"), EInputActionValueType::Axis2D);
+	FEnhancedActionKeyMapping& Mouse = Mapping->MapKey(LookAction, EKeys::Mouse2D);
 	UInputModifierNegate* NegateY = NewObject<UInputModifierNegate>(this);
 	NegateY->bX = false;
 	NegateY->bZ = false;
 	Mouse.Modifiers.Add(NegateY);
-	Map(Look, EKeys::Gamepad_Right2D);
+	Map(LookAction, EKeys::Gamepad_Right2D);
 
-	UInputAction* Sprint = MakeAction(TEXT("IA_Sprint"), EInputActionValueType::Boolean);
-	Map(Sprint, EKeys::LeftShift);
-	Map(Sprint, EKeys::Gamepad_LeftThumbstick);
+	UInputAction* SprintAction = MakeAction(TEXT("IA_Sprint"), EInputActionValueType::Boolean);
+	Map(SprintAction, EKeys::LeftShift);
+	Map(SprintAction, EKeys::Gamepad_LeftThumbstick);
 
-	UInputAction* Crouch = MakeAction(TEXT("IA_Crouch"), EInputActionValueType::Boolean);
-	Map(Crouch, EKeys::LeftControl);
-	Map(Crouch, EKeys::C);
-	Map(Crouch, EKeys::Gamepad_FaceButton_Right);
+	UInputAction* CrouchAction = MakeAction(TEXT("IA_Crouch"), EInputActionValueType::Boolean);
+	Map(CrouchAction, EKeys::LeftControl);
+	Map(CrouchAction, EKeys::C);
+	Map(CrouchAction, EKeys::Gamepad_FaceButton_Right);
 
 	UInputAction* LeanAction = MakeAction(TEXT("IA_Lean"), EInputActionValueType::Axis1D);
 	Map(LeanAction, EKeys::Q, true);
@@ -178,10 +178,10 @@ void ADFPlayerCharacter::BuildInput()
 	Map(LeanAction, EKeys::Gamepad_LeftShoulder, true);
 	Map(LeanAction, EKeys::Gamepad_RightShoulder);
 
-	UInputAction* Interact = MakeAction(TEXT("IA_Interact"), EInputActionValueType::Boolean);
-	Map(Interact, EKeys::F);
-	Map(Interact, EKeys::LeftMouseButton);
-	Map(Interact, EKeys::Gamepad_FaceButton_Bottom);
+	UInputAction* InteractAction = MakeAction(TEXT("IA_Interact"), EInputActionValueType::Boolean);
+	Map(InteractAction, EKeys::F);
+	Map(InteractAction, EKeys::LeftMouseButton);
+	Map(InteractAction, EKeys::Gamepad_FaceButton_Bottom);
 
 	UInputAction* TorchAction = MakeAction(TEXT("IA_Torch"), EInputActionValueType::Boolean);
 	Map(TorchAction, EKeys::T);
@@ -193,8 +193,8 @@ void ADFPlayerCharacter::BuildInput()
 	Map(RadioAction, EKeys::RightMouseButton);
 	Map(RadioAction, EKeys::Gamepad_FaceButton_Left);
 
-	UInputAction* Wheel = MakeAction(TEXT("IA_TuneWheel"), EInputActionValueType::Axis1D);
-	Map(Wheel, EKeys::MouseWheelAxis);
+	UInputAction* WheelAction = MakeAction(TEXT("IA_TuneWheel"), EInputActionValueType::Axis1D);
+	Map(WheelAction, EKeys::MouseWheelAxis);
 
 	UInputAction* TuneKeys = MakeAction(TEXT("IA_Tune"), EInputActionValueType::Axis1D);
 	Map(TuneKeys, EKeys::Right);

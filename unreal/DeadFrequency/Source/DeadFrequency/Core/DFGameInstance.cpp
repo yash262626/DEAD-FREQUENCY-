@@ -23,8 +23,8 @@ namespace DFSave
 	void Seal(TArray<uint8>& Bytes)
 	{
 		const uint32 Crc = FCrc::MemCrc32(Bytes.GetData(), Bytes.Num());
-		Bytes.Append(reinterpret_cast<const uint8*>(&Crc), sizeof(Crc));
-		Bytes.Append(reinterpret_cast<const uint8*>(&Magic), sizeof(Magic));
+		Bytes.Append(reinterpret_cast<const uint8*>(&Crc), (int32)sizeof(Crc));
+		Bytes.Append(reinterpret_cast<const uint8*>(&Magic), (int32)sizeof(Magic));
 	}
 
 	bool Unseal(TArray<uint8>& Bytes)
