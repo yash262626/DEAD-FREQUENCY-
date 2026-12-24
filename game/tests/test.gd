@@ -30,7 +30,7 @@ func frames(n: int):
 
 func chapters() -> Array:
 	var out = []
-	for n in range(0, 14):
+	for n in range(0, G.LAST_CHAPTER + 1):
 		if ResourceLoader.exists("res://data/ch%02d.gd" % n): out.append(n)
 	return out
 
@@ -86,6 +86,14 @@ func t_save():
 	ok(not G.flag("alpha"), "state cleared")
 	ok(G.load_game(), "load ok")
 	ok(G.flag("alpha") and G.inv.fuse == 2 and G.journal.size() == 1 and G.health == 61.0 and G.checkpoint == "o" and G.chapter == 3, "state restored")
+	# a version-1 save (before NORTHLINE, THE FORECAST DESK and UNDELIVERED) resumes the same chapter under its new number
+	var vf = File.new(); vf.open(G.SAVE, File.WRITE)
+	vf.store_string(to_json({"v": 1, "chapter": 10, "checkpoint": "V", "flags": {"started8": true, "started10": true, "c10_choice": true, "u:c10_T1": true}, "inv": {}, "journal": []})); vf.close()
+	G.new_run(1)
+	ok(G.load_game() and G.chapter == 12 and G.checkpoint == "V", "v1 save in old chapter 10 (containment) resumes as chapter 12")
+	ok(G.flag("started9") and G.flag("started12") and not G.flag("started8") and not G.flag("started10"), "v1 'started' flags follow the renumbering")
+	ok(G.flag("c10_choice") and G.flag("u:c10_T1") and Story.chapter(12).key == 10, "story flags and entity ids are unchanged (the chapter keeps key 10)")
+	ok(G.save_game() and G.load_game() and G.chapter == 12, "a migrated save is written back as version 2 and reloads unchanged")
 	# local play-time log: survives save/load, records time, deaths, completion and the ending per run
 	G.new_run(1); G.stats_begin("new"); G.chapter = 3
 	G.stats_tick(12.5); G.stats_event("death"); G.stats_event("done")
@@ -109,11 +117,11 @@ func t_save():
 	ok(not G.load_game() and G.load_error != "", "two damaged saves: refuses to load and reports it")
 	ok(G.save_game() and G.load_game() and G.load_error == "", "a fresh save after damage loads cleanly")
 	# ending logic
-	G.new_run(13); ok(G.ending_id() == "C", "default ending C")
+	G.new_run(G.LAST_CHAPTER); ok(G.ending_id() == "C", "default ending C")
 	G.set_flag("final_open"); ok(G.ending_id() == "B", "open → B")
-	G.new_run(13); G.set_flag("final_silence"); G.set_flag("shutdown_key"); ok(G.ending_id() == "A", "silence+key → A")
-	G.new_run(13); G.set_flag("final_silence"); ok(G.ending_id() == "C", "silence without key → C")
-	G.new_run(13)
+	G.new_run(G.LAST_CHAPTER); G.set_flag("final_silence"); G.set_flag("shutdown_key"); ok(G.ending_id() == "A", "silence+key → A")
+	G.new_run(G.LAST_CHAPTER); G.set_flag("final_silence"); ok(G.ending_id() == "C", "silence without key → C")
+	G.new_run(G.LAST_CHAPTER)
 	for f in ["final_send", "trust_mira", "hale_truth", "shutdown_key", "tape_ev1", "tape_ev2", "tape_ev3", "tape_ev4", "tape_ev5"]: G.set_flag(f)
 	ok(G.ending_id() == "D", "full knowledge → D")
 	G.set_flag("tape_ev5", false); ok(G.ending_id() == "C", "missing tape → not D")
@@ -299,7 +307,7 @@ func _uids(d: Dictionary) -> Array:
 			if ch in ["#", " ", "."]: continue
 			if LevelScript.legend_of(d, ch) == null: continue
 			counts[ch] = counts.get(ch, 0) + 1
-			out.append("c%d_%s%d" % [d.n, ch, counts[ch]])
+			out.append("c%d_%s%d" % [d.key, ch, counts[ch]])
 	return out
 
 func _all_data() -> Array:
@@ -314,10 +322,10 @@ func t_flags():
 	for f in AUTO_FLAGS: sets[f] = true
 	for d in _all_data():
 		var where = "ch%02d" % d.n
-		sets["power%d" % d.n] = true
+		sets["power%d" % d.key] = true
 		for u in _uids(d):
 			sets["u:" + u] = true; sets["o:" + u] = true; sets["e:" + u] = true
-		for n in range(0, 15): sets["started%d" % n] = true
+		for n in range(0, G.LAST_CHAPTER + 2): sets["started%d" % n] = true
 		for g in d.get("groups", {}): sets["solved_" + g] = true
 		for ch in d.leg:
 			var l = d.leg[ch]
@@ -455,7 +463,7 @@ func _play_chapter(n: int):
 func t_play():
 	G.test_god = true
 	var from = int(OS.get_environment("DF_FROM")) if OS.has_environment("DF_FROM") else 1
-	var to = int(OS.get_environment("DF_TO")) if OS.has_environment("DF_TO") else 13
+	var to = int(OS.get_environment("DF_TO")) if OS.has_environment("DF_TO") else G.LAST_CHAPTER
 	G.new_run(from); G.has_radio = from > 1
 	G.flags["_test_choice"] = int(OS.get_environment("DF_CHOICE")) if OS.has_environment("DF_CHOICE") else 0
 	main.start_chapter(from)
@@ -469,7 +477,7 @@ func t_play():
 			yield(get_tree(), "idle_frame"); G.skip = true
 			if main.level and is_instance_valid(main.level) and main.level.player and main.level.data.n != n: break
 		print("  ch%02d played in %.1fs, flags=%d, journal=%d" % [n, (OS.get_ticks_msec() - t0) / 1000.0, G.flags.size(), G.journal.size()])
-	if to == 13:
+	if to == G.LAST_CHAPTER:
 		var reached = false
 		for i in 4000:
 			yield(get_tree(), "physics_frame"); G.skip = true
@@ -490,11 +498,11 @@ func t_endings():
 		["D", 2, ["trust_mira", "hale_truth", "shutdown_key", "tape_ev1", "tape_ev2", "tape_ev3", "tape_ev4", "tape_ev5"]],
 	]
 	for c in cases:
-		G.new_run(13); G.has_radio = true
+		G.new_run(G.LAST_CHAPTER); G.has_radio = true
 		for f in c[2]: G.set_flag(f)
 		G.flags["_test_choice"] = c[1]
 		G.endings = []
-		main.start_chapter(13)
+		main.start_chapter(G.LAST_CHAPTER)
 		var lv = main.level
 		for i in 600:
 			yield(get_tree(), "physics_frame"); G.skip = true
@@ -587,12 +595,12 @@ const SHOTS = [
 	["05_power", 5, "w", 90, 12, true, false, "g", 0.0],
 	["06_flood", 6, "m", 180, 0, true, true, "P", 94.6],
 	["07_signal_room", 7, "x", 0, -8, true, false, "", 0.0],
-	["08_labs", 8, "1", 90, 0, true, false, "", 101.3],
-	["09_transport", 9, "R", -90, 0, true, false, "", 0.0],
-	["10_containment", 10, "U", -90, 3, true, true, "x", 107.9],
-	["11_archive", 11, "Z", -90, 0, true, true, "P", 0.0],
-	["12_ring", 12, "f", 0, 8, true, false, "x", 0.0],
-	["13_the_door", 13, "U", 0, 14, true, false, "x", 0.0],
+	["09_labs", 9, "1", 90, 0, true, false, "", 101.3],
+	["11_transport", 11, "R", -90, 0, true, false, "", 0.0],
+	["12_containment", 12, "U", -90, 3, true, true, "x", 107.9],
+	["13_archive", 13, "Z", -90, 0, true, true, "P", 0.0],
+	["15_ring", 15, "f", 0, 8, true, false, "x", 0.0],
+	["16_the_door", 16, "U", 0, 14, true, false, "x", 0.0],
 ]
 
 func t_gallery():
@@ -955,8 +963,8 @@ func t_introtime():
 # ------------------------------------------------------------ performance sample (software renderer here; real GPUs will differ)
 func t_perf():
 	G.test_god = true
-	for n in [1, 5, 8, 11, 13]:
-		G.new_run(n); G.set_flag("started%d" % n); G.set_flag("power%d" % n)
+	for n in [1, 5, 8, 9, 10, 13, 14, 16]:
+		G.new_run(n); G.set_flag("started%d" % n); G.set_flag("power%d" % Story.chapter(n).key)
 		var t0 = OS.get_ticks_msec()
 		main.start_chapter(n)
 		var build_ms = OS.get_ticks_msec() - t0
@@ -983,7 +991,7 @@ func _receive(lv, key: String) -> bool:
 func t_ngplus():
 	G.test_god = true
 	# 1. a completed first run: hid in one locker a lot, leaned on the radio, threw bottles, escaped by sprinting, opened the Door
-	G.new_run(13)
+	G.new_run(G.LAST_CHAPTER)
 	G.flags["m_hide_c2_H1"] = 6; G.flags["m_radio"] = 300; G.flags["m_hunts"] = 4; G.flags["m_bottles"] = 5; G.flags["m_sprint_esc"] = 3
 	G.set_flag("final_open")
 	G.snapshot_memory()
@@ -1022,8 +1030,8 @@ func t_ngplus():
 	G.new_run(2); G.set_flag("started2"); main.start_chapter(2); yield(frames(8), "completed")
 	ok(main.level.ent_at("8") == null and not G.flag("ngp"), "normal runs have no 88.0 content")
 	# 5. finishing New Game+ grants its achievement and still reaches an ending
-	G.new_run_plus(); G.chapter = 13; G.set_flag("started13"); G.has_radio = true; G.flags["_test_choice"] = 1
-	main.start_chapter(13)
+	G.new_run_plus(); G.chapter = G.LAST_CHAPTER; G.set_flag("started%d" % G.LAST_CHAPTER); G.has_radio = true; G.flags["_test_choice"] = 1
+	main.start_chapter(G.LAST_CHAPTER)
 	lv = main.level
 	for i in 600:
 		yield(get_tree(), "physics_frame"); G.skip = true

@@ -4,7 +4,7 @@
 
 First-person psychological horror for Windows PC. October 17, 1998, 02:43: the HELIX-9 research facility vanishes from every network. In 2026, communications engineer Daniel Arlen is sent to restore its radio — and his hand-held receiver starts picking up the past, the future, and his own voice: *whatever happens, do not open the door.*
 
-**A game developed by YASH AIL.**
+**A game developed by YASH AIL.** · Licence: [MIT](LICENSE) (third-party assets keep their own licences — see [Licence](#licence))
 
 ![Title](docs/screenshots/00_title.png)
 
@@ -25,12 +25,23 @@ the Godot game) and core C++ that has **not been compiled yet**; nothing in it i
 Unreal Engine 5.8 builds it. The Godot 3.5 game below stays complete and playable as the backup.
 
 ## What's in this repository
-- A complete, playable campaign in **Godot 3.5**: 2-minute opening cinematic, 13 chapters with optional wings, 4 endings, New Game+ ("Second Signal"), end credits.
+- A playable campaign in **Godot 3.5**: 2-minute opening cinematic, 16 chapters with optional wings, 4 endings, New Game+ ("Second Signal"), end credits.
 - The radio system (four bands plus hidden carriers, directional antenna, battery, exposure), a sound-hunting enemy that learns (and remembers between runs), stealth, puzzles, saves, menus, settings, subtitles, controller support.
 - CC0 PBR materials (ambientCG), procedural audio with adaptive music, a voice-over recording package ready for actors.
 - 23 production documents in [`docs/`](docs/), an automated test suite that plays the whole campaign, and a built-in `--smoketest` for release builds.
 
 What is **not** done, plainly: the campaign length is a model (3.9–10.1 h main path, 5.4–14.0 h with optional content) until playtests measure it — the 10–15 hour target is not claimed; there is no recorded voice acting (placeholder radio voice + full subtitles); the campaign still has the older procedural look and the slice is not photoreal; the Windows build has passed a smoke test under Wine but has **not** been run on real Windows hardware; Steamworks is not integrated. Details: [progress tracker](docs/15_DEVELOPMENT_PROGRESS_TRACKER.md).
+
+## New in the campaign: three more chapters
+The campaign grows from 13 to 16 chapters. The new ones pick up the story's open threads:
+
+| # | Chapter | What happens |
+|---|---|---|
+| 08 | **NORTHLINE** | The uplink relay gallery. Two Kesslers on one line — only one of them is real. Ask the question the other one can't answer, then cut the path it rides out on. |
+| 10 | **THE FORECAST DESK** | The Directorate's own floor. They didn't predict the future — they filed it, and made it come true. Who named Daniel "Arlen", and why. |
+| 14 | **UNDELIVERED** | The deep lift stops at Holding, where the Directorate kept a year of letters nobody ever received. |
+
+Later chapters moved up in number (old 8–13 are now 9, 11, 12, 13, 15, 16). Saves from older builds are converted automatically and resume in the same chapter.
 
 ## Play from source
 1. Install **Godot 3.5.x** (standard build) from godotengine.org, or `sudo apt install godot3` on Ubuntu.
@@ -102,6 +113,11 @@ Requires `godot3` and `xvfb-run` (`sudo apt install godot3 xvfb`). Latest result
 |  | [Changelog](CHANGELOG.md) |
 
 Docs 04–08 are generated from the game data (`python3 tools/gen_docs.py <export.json> docs`), so they always match what ships.
+
+## Licence
+The game's own code, story, writing, documents and original art are released under the **MIT License** — see [`LICENSE`](LICENSE). Copyright (c) 2026 YASH AIL.
+
+Third-party components are **not** covered by that licence and keep their own terms: Godot Engine (MIT), Liberation fonts (SIL OFL 1.1), ambientCG and Poly Haven textures and models (CC0), and the others listed in [`docs/THIRD_PARTY_NOTICES.md`](docs/THIRD_PARTY_NOTICES.md), with full texts in [`licenses/`](licenses/) and art sources in `unreal/DeadFrequency/SourceArt/LICENSES.md`.
 
 ## Credits
 Developed by **YASH AIL** · Sound Effects by **AJAY GOHIL** · Game Design & Creative Support **ADARSH GUPTA** · Gameplay Testing & Quality Assurance **TANISH SHETTY** · Environment Design & Production Support **SHUBHAM GAONKAR**

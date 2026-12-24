@@ -4,8 +4,10 @@ extends Node
 var SAVE := "user://save.json"
 var PROFILE := "user://profile.json"
 var STATS := "user://playtest.json"
-const SAVE_VERSION := 1
-const LAST_CHAPTER := 13
+const SAVE_VERSION := 2
+const LAST_CHAPTER := 16
+# Save version 1 (builds before the campaign grew from 14 to 17 chapters) numbered the later chapters differently.
+const RENUMBER_V1 = {8: 9, 9: 11, 10: 12, 11: 13, 12: 15, 13: 16}
 const RESOLUTIONS = [Vector2(1280, 720), Vector2(1600, 900), Vector2(1920, 1080), Vector2(2560, 1440), Vector2(3840, 2160)]
 const RSCALES = [0.5, 0.67, 0.75, 0.85, 1.0, 1.25, 1.5]          # 3D render scale (UI always renders at native resolution)
 const FPS_LIMITS = [0, 30, 60, 120, 144]
@@ -145,7 +147,7 @@ func apply_settings():
 func save_profile():
 	var f = File.new()
 	if f.open(PROFILE, File.WRITE) == OK:
-		f.store_string(to_json({"settings": settings, "unlocked": unlocked, "endings": endings,
+		f.store_string(to_json({"pv": 2, "settings": settings, "unlocked": unlocked, "endings": endings,
 			"achievements": achievements, "intro_seen": intro_seen, "ng_unlocked": ng_unlocked, "memory": memory}))
 		f.close()
 
@@ -161,6 +163,7 @@ func load_profile():
 	settings.quality = int(settings.quality); settings.sub_size = int(settings.sub_size); settings.resolution = int(settings.resolution)
 	for k in ["rscale", "shadows", "reflections", "ao", "aa", "view_dist", "fps_limit", "textures"]: settings[k] = int(settings[k])
 	unlocked = int(d.get("unlocked", 1)); endings = d.get("endings", [])
+	if int(d.get("pv", 1)) < 2: unlocked = int(RENUMBER_V1.get(unlocked, unlocked))
 	achievements = d.get("achievements", []); intro_seen = d.get("intro_seen", false)
 	ng_unlocked = d.get("ng_unlocked", false)
 	memory = d.get("memory", {}) if typeof(d.get("memory", {})) == TYPE_DICTIONARY else {}
@@ -266,11 +269,25 @@ func load_game() -> bool:
 	flags = d.get("flags", {}); inv = d.get("inv", {}); journal = d.get("journal", [])
 	for k in inv: inv[k] = int(inv[k])
 	chapter = int(d.get("chapter", 1)); checkpoint = str(d.get("checkpoint", ""))
+	if int(d.get("v", 1)) < 2: _migrate_v1()
 	health = float(d.get("health", 100)); battery = float(d.get("battery", 100))
 	radio_batt = float(d.get("radio_batt", 100)); has_radio = d.get("has_radio", false)
 	has_light = d.get("has_light", true)
 	run_id = str(d.get("run", ""))
 	return true
+
+func _migrate_v1():
+	# chapter numbers moved when NORTHLINE, THE FORECAST DESK and UNDELIVERED were added; entity ids and power flags
+	# did not (they use each chapter's stable key), so only the chapter and the "started" flags change
+	chapter = int(RENUMBER_V1.get(chapter, chapter))
+	var nf = {}
+	for k in flags:
+		var ks = str(k)
+		if ks.begins_with("started") and ks.substr(7).is_valid_integer():
+			nf["started%d" % int(RENUMBER_V1.get(int(ks.substr(7)), int(ks.substr(7))))] = flags[k]
+		else:
+			nf[k] = flags[k]
+	flags = nf
 
 # ---------------------------------------------------------------- local play-time log (for playtests)
 # user://playtest.json — per run and per chapter: seconds of unpaused play, deaths, completion, ending.

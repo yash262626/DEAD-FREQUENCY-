@@ -60,7 +60,7 @@ const DATA = {
 			["radio_on", false], ["camoff"],
 			["DANIEL", "No way back up. And she's down there. So: down."],
 			["flag", "c7_uplink"], ["checkpoint", "V"],
-			["obj", "The research labs are through the door at the east end of the corridor."],
+			["obj", "The relay gallery — and the labs past it — are through the door at the east end of the corridor."],
 			["listener", "ambush"],
 			["cine", false],
 		]},
@@ -102,8 +102,8 @@ const DATA = {
 			["DANIEL", "Hale on every channel at once."],
 			["if", "c5_hale", [["DANIEL", "And the Hale I've been talking to has only ever been on the radio."]]],
 		]},
-		"M": {"t": "door", "needflag": "c7_uplink", "msg": "Research labs. Locked down until comms report in. Fine. Comms will report in.", "ev": [
-			["cine", true], ["DANIEL", "Labs. Whatever they were really doing down here, it's through this door."], ["fade", true, 1.5], ["next"],
+		"M": {"t": "door", "needflag": "c7_uplink", "msg": "Relay gallery, then the labs. Locked down until comms report in. Fine. Comms will report in.", "ev": [
+			["cine", true], ["DANIEL", "The relay gallery. Every word on the uplink goes through those racks. Including the ones that aren't Kessler's."], ["fade", true, 1.5], ["next"],
 		]},
 	},
 	"groups": {

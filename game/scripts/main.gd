@@ -71,7 +71,7 @@ func _smoketest():
 	var fps = (Engine.get_frames_drawn() - f0) * 1000.0 / max(1, OS.get_ticks_msec() - t1)
 	_smoke(fps > 1.0, "rendering: %.1f fps average over 5 s at %s, preset %d" % [fps, str(OS.window_size), int(G.settings.quality)])
 	_smoke(G.save_game() and G.load_game(), "save and load round-trip")
-	for n in [5, 12]:
+	for n in [5, 10, 15]:
 		select_chapter(n)
 		yield(_smoke_wait(2.0), "completed")
 		for i in 600:
@@ -81,7 +81,7 @@ func _smoketest():
 		yield(_smoke_wait(2.0), "completed")
 		_smoke(level != null and level.data.n == n, "chapter %d loads and runs" % n)
 		yield(_smoke_shot("chapter%02d" % n), "completed")
-	G.new_run(13); G.set_flag("final_silence"); G.set_flag("shutdown_key")
+	G.new_run(G.LAST_CHAPTER); G.set_flag("final_silence"); G.set_flag("shutdown_key")
 	play_ending()
 	for i in 6000:
 		yield(get_tree(), "idle_frame"); G.skip = true

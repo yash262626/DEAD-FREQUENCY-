@@ -18,6 +18,9 @@ const PALETTES = {
 	"transport": {"floor": Color(0.15, 0.15, 0.15), "wall": Color(0.24, 0.23, 0.22), "trim": Color(0.6, 0.5, 0.1), "ceil": Color(0.08, 0.08, 0.08), "fog": Color(0.04, 0.04, 0.04), "fog_end": 44, "amb": Color(0.45, 0.42, 0.35), "amb_e": 0.22, "light": Color(1.0, 0.85, 0.5), "h": 4.0, "tex": ["Concrete046", "Concrete049", "Concrete034", "Metal063"]},
 	"containment": {"floor": Color(0.12, 0.12, 0.13), "wall": Color(0.18, 0.18, 0.2), "trim": Color(0.5, 0.08, 0.06), "ceil": Color(0.07, 0.07, 0.08), "fog": Color(0.06, 0.02, 0.02), "fog_end": 26, "amb": Color(0.6, 0.25, 0.2), "amb_e": 0.24, "light": Color(1.0, 0.45, 0.35), "h": 3.4, "tex": ["MetalPlates006", "MetalWalkway014", "MetalPlates006", "Metal063"]},
 	"archive": {"floor": Color(0.22, 0.2, 0.17), "wall": Color(0.33, 0.3, 0.25), "trim": Color(0.2, 0.16, 0.1), "ceil": Color(0.14, 0.13, 0.11), "fog": Color(0.06, 0.055, 0.04), "fog_end": 30, "amb": Color(0.55, 0.5, 0.35), "amb_e": 0.26, "light": Color(1.0, 0.88, 0.6), "h": 4.2, "tex": ["PaintedPlaster017", "Concrete047A", "PaintedPlaster006", "Wood096"]},
+	"relay": {"floor": Color(0.17, 0.18, 0.19), "wall": Color(0.27, 0.29, 0.31), "trim": Color(0.12, 0.32, 0.26), "ceil": Color(0.09, 0.1, 0.11), "fog": Color(0.03, 0.045, 0.05), "fog_end": 32, "amb": Color(0.32, 0.5, 0.55), "amb_e": 0.24, "light": Color(0.75, 0.95, 1.0), "h": 4.2, "tex": ["Concrete034", "MetalWalkway014", "Concrete046", "MetalPlates006"]},
+	"bureau": {"floor": Color(0.22, 0.2, 0.24), "wall": Color(0.52, 0.5, 0.44), "trim": Color(0.3, 0.22, 0.15), "ceil": Color(0.45, 0.45, 0.43), "fog": Color(0.06, 0.06, 0.055), "fog_end": 34, "amb": Color(0.55, 0.55, 0.5), "amb_e": 0.27, "light": Color(0.95, 0.98, 1.0), "h": 3.0, "tex": ["PaintedPlaster017", "Fabric086", "PaintedPlaster006", "Wood096"]},
+	"holding": {"floor": Color(0.2, 0.19, 0.17), "wall": Color(0.32, 0.3, 0.27), "trim": Color(0.35, 0.25, 0.12), "ceil": Color(0.12, 0.12, 0.11), "fog": Color(0.05, 0.045, 0.035), "fog_end": 28, "amb": Color(0.6, 0.45, 0.28), "amb_e": 0.22, "light": Color(1.0, 0.78, 0.5), "h": 3.4, "tex": ["Concrete047A", "Concrete049", "Concrete046", "Metal063"]},
 	"chamber": {"floor": Color(0.1, 0.11, 0.13), "wall": Color(0.16, 0.18, 0.22), "trim": Color(0.5, 0.15, 0.1), "ceil": Color(0.05, 0.05, 0.06), "fog": Color(0.03, 0.04, 0.07), "fog_end": 60, "amb": Color(0.3, 0.4, 0.7), "amb_e": 0.38, "light": Color(0.7, 0.8, 1.0), "h": 7.0, "tex": ["MetalPlates006", "MetalWalkway014", "Concrete046", "Metal063"]},
 }
 const CMDS = ["wait", "obj", "flag", "sfx", "music", "lights", "card", "title", "fade", "cine", "cam", "camoff", "give", "take",
@@ -116,7 +119,7 @@ func random_floor_near(p: Vector3, radius: float) -> Vector3:
 # ---------------------------------------------------------------- build
 func build(d: Dictionary, main_ref, ui_ref):
 	data = d; main = main_ref; ui = ui_ref
-	_rng.seed = 9000 + int(d.n)
+	_rng.seed = 9000 + int(d.get("key", d.n))
 	pal = PALETTES[d.get("pal", "security")].duplicate()
 	if d.has("h"): pal.h = d.h
 	grid = d.map; gh = grid.size(); gw = 0
@@ -140,7 +143,7 @@ func build(d: Dictionary, main_ref, ui_ref):
 	player.translation = pos_of(sp) + Vector3(0, 0.1, 0)
 	if d.has("face"): player.rotation_degrees.y = d.face
 	radio = load("res://scripts/radio.gd").new(); add_child(radio); radio.setup(self, ui, player)
-	power_on = not d.get("dark", false) or G.flag("power%d" % d.n)
+	power_on = not d.get("dark", false) or G.flag("power%d" % d.get("key", d.n))
 	_apply_power(true)
 	G.connect("settings_changed", self, "_apply_quality")
 	_apply_quality()
@@ -319,7 +322,7 @@ func _build_geometry():
 				if not is_floor(cx, cz) or grid[cz][cx] != "." or _wall_dir(cx, cz) == Vector3(): continue
 				var roll = _rng.randf()
 				var c0 = center(cx, cz)
-				if data.get("pal", "") in ["power", "transport"] and roll < 0.025 and spots < 6:
+				if data.get("pal", "") in ["power", "transport", "relay"] and roll < 0.025 and spots < 6:
 					Fx.steam(self, c0 + _wall_dir(cx, cz) * 0.85 + Vector3(0, 0.3, 0)); spots += 1
 				elif pal.has("water") and roll < 0.05 and spots < 10:
 					Fx.drips(self, c0 + Vector3(0, pal.h - 0.05, 0), pal.h); spots += 1
@@ -507,7 +510,7 @@ func _build_entities():
 			counts[ch] = counts.get(ch, 0) + 1
 			if d.get("ngp", false) and not G.flag("ngp"): continue   # New Game+ only content
 			if d.has("only_if") and not G.flag(d.only_if): continue   # earned content (e.g. all notebook pages found)
-			var e = {"d": d, "ch": ch, "kind": d.t, "pos": c, "cell": Vector2(cx, cz), "uid": "c%d_%s%d" % [data.n, ch, counts[ch]],
+			var e = {"d": d, "ch": ch, "kind": d.t, "pos": c, "cell": Vector2(cx, cz), "uid": "c%d_%s%d" % [data.get("key", data.n), ch, counts[ch]],
 				"node": null, "body": null, "done": false, "open": false}
 			e.done = G.flag("u:" + e.uid)
 			if not by_char.has(ch): by_char[ch] = []
@@ -896,7 +899,7 @@ func _apply_power(instant := false):
 	if not instant: Snd.play("power_up" if power_on else "power_down", 0)
 
 func set_power(on: bool):
-	power_on = on; G.set_flag("power%d" % data.n, on); _apply_power()
+	power_on = on; G.set_flag("power%d" % data.get("key", data.n), on); _apply_power()
 
 # ---------------------------------------------------------------- listener control
 func spawn_listener(marker: String, mode := "patrol"):

@@ -2,7 +2,8 @@ extends Node
 # Story registry: chapters, endings, credits, items, achievements.
 
 const TITLES = ["PROLOGUE", "THE ARRIVAL", "THE SILENT WING", "WHAT REMAINS", "BELOW THE SURFACE", "THE VOICES", "NO WAY BACK",
-	"THE SIGNAL ROOM", "THE ECHO PROJECT", "DEAD LINE", "WHAT LISTENS", "EVERY VOICE EVER LOST", "02:43", "THE LAST TRANSMISSION"]
+	"THE SIGNAL ROOM", "NORTHLINE", "THE ECHO PROJECT", "THE FORECAST DESK", "DEAD LINE", "WHAT LISTENS", "EVERY VOICE EVER LOST",
+	"UNDELIVERED", "02:43", "THE LAST TRANSMISSION"]
 
 const ITEMS = {
 	"battery": "Power cell", "medkit": "Medkit", "bottle": "Glass bottle", "radio": "HX-7 field receiver",
@@ -10,6 +11,7 @@ const ITEMS = {
 	"valve": "Valve wheel", "crank": "Hand crank", "lab_key": "Research keycard", "tram_fuse": "Traction fuse",
 	"hale_badge": "Hale's security badge", "shutdown_key": "Dr. Voss's shutdown key", "archive_key": "Archive keycard",
 	"crystal": "Tuning crystal", "tape_reel": "Voiceprint reel — E. Voss", "fluid": "Hydraulic fluid",
+	"colonel_key": "The Colonel's office key",
 }
 
 const ACH = {
@@ -52,15 +54,18 @@ func chapter_title(n: int) -> String:
 func chapter(n: int) -> Dictionary:
 	var d = load("res://data/ch%02d.gd" % n).DATA.duplicate(true)
 	d["n"] = n; d["title"] = TITLES[n]
+	# "key" names the chapter in saves (entity ids, power flags) and seeds its layout. Chapters that existed before
+	# the campaign grew from 14 to 17 keep their old number as key, so saves made with older builds stay valid.
+	d["key"] = int(d.get("key", n))
 	return d
 
 const SLICE_N := 99
 func slice() -> Dictionary:
 	var d = load("res://data/slice.gd").DATA.duplicate(true)
-	d["n"] = SLICE_N; d["title"] = "THE SIGNAL ROOM"
+	d["n"] = SLICE_N; d["key"] = SLICE_N; d["title"] = "THE SIGNAL ROOM"
 	return d
 
 func ending(id: String) -> Dictionary:
 	var d = load("res://data/endings.gd").DATA[id].duplicate(true)
-	d["n"] = 14; d["title"] = "ENDING " + id
+	d["n"] = TITLES.size(); d["key"] = 14; d["title"] = "ENDING " + id
 	return d
