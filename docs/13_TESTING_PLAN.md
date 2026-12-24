@@ -7,16 +7,16 @@ Run with `tools/test.sh <suite>`. A suite fails if any check fails **or** the en
 
 | Suite | What it proves | Latest result |
 |---|---|---|
-| `validate` | Every chapter/ending: map rows equal width, start present, every map char has a legend and vice-versa, every event command known, every marker/sound/group referenced exists; exact credit names and order | 257 checks, 0 failures |
-| `flags` | Every story flag that is read anywhere is set somewhere; ending flags settable; 7 Evelyn tapes exist | 161 / 0 |
-| `layout` | No prop or blocking object cuts off any floor area (BFS with props as walls) | 18 / 0 |
-| `save` | Save → reset → load round-trip; damaged save falls back to `.bak` with a message; two damaged saves refused cleanly; ending logic for every flag combination; checkpoint respawn; power state restore; play-time log (time, deaths, completion, ending) survives save/load | 22 / 0 |
+| `validate` | Every chapter/ending: map rows equal width, start present, every map char has a legend and vice-versa, every event command known, every marker/sound/group referenced exists; exact credit names and order | 305 checks, 0 failures |
+| `flags` | Every story flag that is read anywhere is set somewhere; ending flags settable; 7 Evelyn tapes exist | 184 / 0 |
+| `layout` | No prop or blocking object cuts off any floor area (BFS with props as walls) | 21 / 0 |
+| `save` | Save → reset → load round-trip; damaged save falls back to `.bak` with a message; two damaged saves refused cleanly; ending logic for every flag combination; checkpoint respawn; power state restore; play-time log (time, deaths, completion, ending) survives save/load; a version-1 save (before the 0.15 renumbering) resumes the same chapter under its new number with its flags and entity ids intact | 26 / 0 |
 | `systems` | Walk/sprint speeds, stamina, crouch, lean, flashlight toggle/drain/auto-reload, radio toggle, 0.1 MHz tuning, battery drain, 107.9 reveal, 94.6 band, directional reception, receiver restored after scripted transmissions, lockers, doors, damage, medkit, pause, settings, journal | 29 / 0 |
 | `ai` | Dormant ignores out-of-range noise; investigate → search; no homing on a silent player; sight → hunt; loses a hidden player; catch wounds then retreats; habitual lockers searched more; learning bounded | 12 / 0 |
 | `flow` | Opening → menu; menu items and lock states; New Game writes a save; focus loss opens the pause menu (not during cinematics); pause → main menu; Continue; chapter select; death → game over → reload | 15 / 0 |
 | `endings` | Each flag combination produces the right ending (A, B, C×2, D), reaches the credits, credits contain every contributor and the final card, return to menu, completion saved | 26 / 0 |
 | `ngplus` | New Game+ unlocks after an ending and appears in the menu; habits carried at half strength; NG+-only content (dispatch slip, 88.0 transmissions) exists only in NG+ and 88.0 makes no radio noise; Listener adaptations (faster but still slower than a sprint, chase cap, lure-wise, learning cap, remembered lockers checked more but never certainly); NG+ reaches an ending and awards Second Signal | 15 / 0 |
-| `play` | **Full campaign**: chapters 1→13 on the critical path (teleporting between steps but verifying A* reachability of every step), every required transmission, every puzzle, the choices, all optional wings and Pell's calls, ending D and the credits | 225 / 0 (all 7 tapes, ending D) |
+| `play` | **Full campaign**: chapters 1→16 on the critical path (teleporting between steps but verifying A* reachability of every step), every required transmission, every puzzle, the choices, all optional wings and Pell's calls, ending D and the credits | 273 / 0 (all 7 tapes, ending D); also 273 / 0 at the High preset with the 0.15 graphics |
 | `slice` | Vertical slice: data valid, authored art scene and its environment loaded, baked lightmap present, modelled hands/torch/receiver with live display and tuning knob, no campaign save written, 101.3 forecast received and shown on the receiver display, main receiver starts the encounter, cinematic depth of field during it and released after, the live security feed renders onto a CRT, the flickering tube and ground mist are present, the new Listener arrives, beacon on, hiding under the desk lowers the view, creature animation playing, hidden player not found, slice ends and returns to the menu | 17 / 0 |
 | `texq` | Texture quality *Half*: every large texture in the slice is rebuilt at half resolution from its own mip chain, texture memory drops, the Listener's 4K skin loads at 2K | 3 / 0 |
 | `vo` | A recording named by `vo_id` is played instead of the placeholder voice and holds the subtitle for its length; unrecorded lines fall back | 4 / 0 with a fixture recording (fixture not committed) |
@@ -27,6 +27,7 @@ Run with `tools/test.sh <suite>`. A suite fails if any check fails **or** the en
 | `introtime` | Opening cinematic + title reveal real-time length: 135 s (target 120–180 s) |
 | `gallery` | Reference images in `docs/screenshots/` (chapters, menu, title, chapter card, second reveal, pause, settings, game over, credits) for visual QA |
 | `perf` | Level build time and fps per quality preset (12_TECHNICAL_DOCUMENTATION.md, Performance) |
+| `fpsprobe` | Frame rate, draw calls and vertices of one chapter after it settles (`DF_CH`, `DF_PRESET`, `DF_Q`, `DF_RES`) — a quick check before and after a visual change |
 | `export` | Story data as JSON for `tools/gen_docs.py` and `tools/time_budget.py` |
 | `licenses` | `licenses/GODOT_ENGINE_LICENSE.txt` from the engine's own copyright data |
 | `sliceshots` | In-game evidence images of the vertical slice, 14 views (`DF_RES`/`DF_SCREEN`=3840x2160 for native 4K → `docs/screenshots/slice4k/`; `DF_PRESET` 0–4; `DF_ONLY`; `DF_SETTLE`) |
@@ -34,7 +35,9 @@ Run with `tools/test.sh <suite>`. A suite fails if any check fails **or** the en
 | `sliceperf` | Frame cost of the slice per graphics preset (fps, vertices, draw calls, video memory) |
 
 ## 3. Built-in smoke test (`--smoketest`)
-Shipped inside every build. `DeadFrequency.exe --smoketest` checks: audio bank built (39 sounds) · main menu shown · new game loads chapter 1 · flashlight on · radio on and draining · rendering fps measured · save/load round-trip · chapters 5 and 12 load and run · ending A plays through to the credits · five screenshots written. It writes `smoketest.log` and `smoke_*.png` to the user data folder and exits with code 0 only if all 15 checks pass. Testers attach the log to bug reports.
+Shipped inside every build. `DeadFrequency.exe --smoketest` checks: audio bank built (39 sounds) · main menu shown · new game loads chapter 1 · flashlight on · radio on and draining · rendering above 1 fps on High · save/load round-trip · chapters 5, 10 and 15 load and run · ending A plays through to the credits · six screenshots written. It writes `smoketest.log` and `smoke_*.png` to the user data folder and exits with code 0 only if all 17 checks pass. Testers attach the log to bug reports.
+
+Latest run (0.10.0 from source, 2026-12-24, this container — software renderer, no GPU): 16 / 17. The one failure is the frame-rate floor: chapter 1 on High renders at 0.8 fps here. The build before the 0.15 graphics measured 0.96 fps on the same machine (probe `tools/test.sh fpsprobe DF_RES=1280x720 DF_PRESET=2 DF_Q=2 DF_CH=1`), so this check now fails on this machine with either build; Medium measured 2.70 → 2.57 fps. No GPU frame rate has been measured.
 
 ## 4. What the automated tests do not prove
 That it is fun or frightening; that difficulty suits humans; frame rate on real GPUs; behaviour on real Windows PCs (see §9); audio mix quality on real speakers/headphones; that a human can always physically push a crate along the intended route; campaign length (see §6).

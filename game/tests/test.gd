@@ -978,6 +978,21 @@ func t_perf():
 		var fps = (Engine.get_frames_drawn() - f0) * 1000.0 / max(1, OS.get_ticks_msec() - t1)
 		print("  ch%02d  build %4d ms   %.1f fps   (%s, quality %d)" % [n, build_ms, fps, str(OS.window_size), G.settings.quality])
 
+# ------------------------------------------------------------ quick frame-rate probe for one chapter (software renderer here)
+func t_fpsprobe():
+	G.test_god = true
+	var n = int(OS.get_environment("DF_CH")) if OS.has_environment("DF_CH") else 1
+	G.new_run(n); G.set_flag("started%d" % n); G.set_flag("power%d" % Story.chapter(n).key)
+	main.start_chapter(n)
+	main.ui.fade_rect.color.a = 0
+	main.level.player.light_on = true
+	yield(frames(20), "completed")
+	var f0 = Engine.get_frames_drawn(); var t1 = OS.get_ticks_msec()
+	for i in 40: yield(get_tree(), "idle_frame")
+	var fps = (Engine.get_frames_drawn() - f0) * 1000.0 / max(1, OS.get_ticks_msec() - t1)
+	print("  ch%02d  %.2f fps  (%s, quality %d, draw calls %d, vertices %d)" % [n, fps, str(OS.window_size), G.settings.quality,
+		Performance.get_monitor(Performance.RENDER_DRAW_CALLS_IN_FRAME), Performance.get_monitor(Performance.RENDER_VERTICES_IN_FRAME)])
+
 # ------------------------------------------------------------ New Game+ ("Second Signal")
 func _receive(lv, key: String) -> bool:
 	var e = lv.ent_at(key)

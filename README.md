@@ -43,7 +43,7 @@ The campaign grows from 13 to 16 chapters. The new ones pick up the story's open
 
 Later chapters moved up in number (old 8–13 are now 9, 11, 12, 13, 15, 16). Saves from older builds are converted automatically and resume in the same chapter.
 
-**Graphics upgrade for the whole campaign** (Medium quality and up): the slice's modelled gloves, torch and live HX-7 receiver in every chapter; modelled furniture and wall fixtures from the project's CC0 Poly Haven models in place of the old block props; reflective puddles on wet floors; light scattering in the haze; a colour grade per chapter. High and up also use the slice's 2K/4K surfaces. Low keeps the old look for slow PCs.
+**Graphics upgrade for the whole campaign** (Medium quality and up): the slice's modelled gloves, torch and live HX-7 receiver in every chapter; modelled furniture and wall fixtures from the project's CC0 Poly Haven models in place of the old block props; reflective puddles on wet floors; light scattering in the haze; a colour grade per chapter. High and up also use the slice's 2K/4K surfaces. Low keeps the old look for slow PCs. (Clutter and puddles start at High, the colour grade at Ultra.)
 
 ![Campaign before (0.14) and after (0.15), High preset — real in-game captures from a software renderer](docs/screenshots/campaign_0.15/after_0.15_high.jpg)
 

@@ -2,7 +2,9 @@
 
 Status key: **Tested** = implemented and covered by a passing automated test · **Implemented** = in the game and exercised by playthrough/visual checks, no dedicated assertion · **Partial** · **Planned** · **Blocked** (cannot be done in this environment) · **Awaiting external** (needs people, money or hardware outside this project).
 
-Latest full regression (2026-11-15, after the second reference pass): validate 257/0 · flags 161/0 · layout 18/0 · save 22/0 · systems 29/0 · ai 12/0 · flow 15/0 · endings 26/0 · ngplus 15/0 · play 225/0 · slice 17/0 · texq 3/0 — 800 checks, 0 failures · vo 4/0 (with a fixture recording) · introtime 135 s · `--smoketest` 15/15 from source (Linux) and from the exported exe under Wine 9.0.
+Latest full regression (2026-12-24, 0.10.0 — 16 chapters and the campaign graphics upgrade): validate 305/0 · flags 184/0 · layout 21/0 · save 26/0 · systems 29/0 · ai 12/0 · flow 15/0 · endings 26/0 · ngplus 15/0 · play 273/0 (again 273/0 on High) · slice 17/0 · texq 3/0 — 926 checks, 0 failures · `--smoketest` 16/17 from source (the frame-rate floor fails on this GPU-less machine with the old build too: 0.96 → 0.81 fps on High). Windows build not exported in this container (no export templates).
+
+Previous full regression (2026-11-15, after the second reference pass): validate 257/0 · flags 161/0 · layout 18/0 · save 22/0 · systems 29/0 · ai 12/0 · flow 15/0 · endings 26/0 · ngplus 15/0 · play 225/0 · slice 17/0 · texq 3/0 — 800 checks, 0 failures · vo 4/0 (with a fixture recording) · introtime 135 s · `--smoketest` 15/15 from source (Linux) and from the exported exe under Wine 9.0.
 
 ## Unreal Engine 5 migration (current brief)
 The owner chose Unreal Engine 5 as the primary engine. The Godot 3.5 game stays in `game/` as the playable backup; the

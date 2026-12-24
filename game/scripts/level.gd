@@ -196,7 +196,7 @@ func _build_env():
 		env.fog_transmit_enabled = true; env.fog_transmit_curve = 1.6
 		env.tonemap_exposure = 1.3
 		env.set("glow_levels/2", true)
-		if not data.has("art") and not data.get("exterior", false):
+		if not data.has("art") and not data.get("exterior", false) and int(G.settings.quality) >= 3:   # Ultra and Cinematic: a full-screen pass
 			var sm = Fx.grade(self).get_child(0).material
 			var f = pal.fog; var l = pal.light
 			sm.set_shader_param("vignette", 0.0); sm.set_shader_param("grain", 0.0); sm.set_shader_param("ca", 0.0009)
