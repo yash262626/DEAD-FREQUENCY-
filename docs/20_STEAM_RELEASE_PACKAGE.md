@@ -11,7 +11,7 @@ Prepared for the project owner. **Nothing has been published.** No Steam App ID 
 ## Feature list
 - A hand-tuned radio as your only tool: four bands (past, movement, forecast, hidden), secret carriers, a directional antenna, a battery — and every transmission gives away where you are.
 - The Listener: a sound-hunting creature that learns where you hide and how loud you are, and speaks in the voices of people you trust. It never cheats: it only knows what it hears and sees.
-- Thirteen chapters through a buried Cold-War-era research facility, with optional wings, hidden recordings, a secret Directorate annex and a story told across time.
+- Sixteen chapters through a buried Cold-War-era research facility, with optional wings, hidden recordings, a secret Directorate annex and a story told across time.
 - Four endings shaped by what you find, who you believe, and what you do at the Door.
 - New Game+ "Second Signal": a Listener that remembers you, new transmissions, changed encounters.
 - No combat, no microtransactions. Headphones strongly recommended.

@@ -595,10 +595,13 @@ const SHOTS = [
 	["05_power", 5, "w", 90, 12, true, false, "g", 0.0],
 	["06_flood", 6, "m", 180, 0, true, true, "P", 94.6],
 	["07_signal_room", 7, "x", 0, -8, true, false, "", 0.0],
+	["08_northline", 8, "k", -90, 0, true, false, "", 0.0],
 	["09_labs", 9, "1", 90, 0, true, false, "", 101.3],
+	["10_forecast_desk", 10, "t", -90, -4, true, false, "", 0.0],
 	["11_transport", 11, "R", -90, 0, true, false, "", 0.0],
 	["12_containment", 12, "U", -90, 3, true, true, "x", 107.9],
 	["13_archive", 13, "Z", -90, 0, true, true, "P", 0.0],
+	["14_undelivered", 14, "g", 90, -3, true, false, "", 0.0],
 	["15_ring", 15, "f", 0, 8, true, false, "x", 0.0],
 	["16_the_door", 16, "U", 0, 14, true, false, "x", 0.0],
 ]

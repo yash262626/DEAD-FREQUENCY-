@@ -18,7 +18,7 @@ No sales, awards or reception claims are made anywhere in this plan or the store
 >
 > **THE LISTENER** — It hunts by sound. It learns where you hide. It speaks in the voices of the people you trust. It cannot make words — only take them.
 >
-> **THE MYSTERY** — Thirteen chapters through a facility built to listen to time. Tapes, logs, echoes and a lullaby that was never meant to be heard over the air.
+> **THE MYSTERY** — Sixteen chapters through a facility built to listen to time. Tapes, logs, echoes and a lullaby that was never meant to be heard over the air.
 >
 > **FOUR ENDINGS** — shaped by what you discover, who you believe, and what you do at the Door.
 >

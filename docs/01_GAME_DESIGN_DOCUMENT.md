@@ -35,7 +35,7 @@ Walk/sprint/crouch/lean; stamina; flashlight with battery (it also makes you vis
 The Listener: dormant / patrol / investigate / search / stalk / hunt / ambush / retreat; hears footsteps, running, doors, objects, the radio, the flashlight click; sees only near and in light; learns hiding spots and routes; mimics voices; can be cloaked or blinded by the story. Full spec: 09_ENEMY_AI.md.
 
 ## Structure
-Prologue cinematic (2 min 15 s) → 13 chapters → one of four endings → credits. Title revealed at the end of the opening and again ~25 min in (Ch 1, "SIGNAL IDENTIFIED — STATUS: ALREADY INSIDE"). Every chapter opens with a chapter card. Chapter Selection unlocks as chapters are reached. Campaign detail: 04_CAMPAIGN.md.
+Prologue cinematic (2 min 15 s) → 16 chapters → one of four endings → credits. Title revealed at the end of the opening and again ~25 min in (Ch 1, "SIGNAL IDENTIFIED — STATUS: ALREADY INSIDE"). Every chapter opens with a chapter card. Chapter Selection unlocks as chapters are reached. Campaign detail: 04_CAMPAIGN.md.
 
 ## Endings
 Decided by the final choice *and* by what the player learned and chose earlier (keeping the bulkhead sealed, hearing Hale's last tape, collecting Evelyn's tapes, finding the shutdown key). See 05_MISSION_DESIGN.md.
@@ -65,4 +65,4 @@ Unlocked by finishing any ending. The Listener keeps the previous run's *habits*
 - The pause menu opens automatically when the window loses focus.
 
 ## Current status vs. target (honest)
-All systems, all 13 chapters with optional wings, the prologue, both title reveals, chapter cards, four endings, New Game+ and credits are implemented and pass automated tests (780 checks). Campaign length is **modelled, not measured**: 3.9–10.1 h main path, 5.4–14.0 h with all optional content (17_TIME_BUDGET.md). The **10–15 hour target is not claimed** until playtests (the game now logs play time per chapter locally for exactly this) show it. Visuals are stylised, not photoreal; there is no recorded voice acting yet; the Windows build passes its smoke test under Wine but has not been run on Windows hardware.
+All systems, all 16 chapters with optional wings, the prologue, both title reveals, chapter cards, four endings, New Game+ and credits are implemented and pass automated tests (780 checks). Campaign length is **modelled, not measured**: 3.9–10.1 h main path, 5.4–14.0 h with all optional content (17_TIME_BUDGET.md). The **10–15 hour target is not claimed** until playtests (the game now logs play time per chapter locally for exactly this) show it. Visuals are stylised, not photoreal; there is no recorded voice acting yet; the Windows build passes its smoke test under Wine but has not been run on Windows hardware.

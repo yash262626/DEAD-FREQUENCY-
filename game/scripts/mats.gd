@@ -5,6 +5,7 @@ extends Node
 
 var _tex := {}
 var _mats := {}
+var model_props := false     # set per level: grid levels from Medium up swap primitive props for modelled ones (dress.gd)
 
 func enabled() -> bool:
 	return int(G.settings.quality) >= 1
@@ -19,10 +20,13 @@ func surface(id: String, tint: Color, scale := 0.5, world := true, normal_scale 
 	var key = "%s|%s|%.2f|%s|%.2f" % [id, tint.to_html(), scale, world, normal_scale]
 	if _mats.has(key): return _mats[key]
 	var base = "res://textures/%s/" % id
+	var files = ["albedo.jpg", "normal.jpg", "orm.jpg"]
+	if id.begins_with("ph:"):        # Poly Haven CC0 surfaces shipped for the vertical slice (2K/4K, OpenGL normals, AO/rough/metal)
+		base = "res://assets/surfaces/%s/" % id.substr(3); files = ["diff.jpg", "nor_gl.jpg", "arm.jpg"]
 	var m = SpatialMaterial.new()
-	m.albedo_texture = tex(base + "albedo.jpg"); m.albedo_color = tint
-	m.normal_enabled = true; m.normal_texture = tex(base + "normal.jpg"); m.normal_scale = normal_scale
-	var orm = tex(base + "orm.jpg")
+	m.albedo_texture = tex(base + files[0]); m.albedo_color = tint
+	m.normal_enabled = true; m.normal_texture = tex(base + files[1]); m.normal_scale = normal_scale
+	var orm = tex(base + files[2])
 	m.roughness = 1.0; m.roughness_texture = orm; m.roughness_texture_channel = SpatialMaterial.TEXTURE_CHANNEL_GREEN
 	m.metallic = 1.0 if orm else 0.0; m.metallic_texture = orm; m.metallic_texture_channel = SpatialMaterial.TEXTURE_CHANNEL_BLUE
 	m.ao_enabled = true; m.ao_texture = orm; m.ao_texture_channel = SpatialMaterial.TEXTURE_CHANNEL_RED; m.ao_light_affect = 0.25

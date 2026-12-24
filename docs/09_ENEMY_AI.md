@@ -46,7 +46,7 @@ Rules: it ignores new sounds while hunting or retreating; in AMBUSH it ignores a
 - Forward cone (it can't see behind itself beyond 2 m, except while hunting).
 - Needs a clear line through the level grid (walls and closed doors block it). Never sees a hidden player.
 - Alert from sight builds over time: `dt × clamp(1.5 − d/9, 0.25, 1.4)`, ×1.6 if you are sprinting. It decays at 0.05/s.
-- Variants: **cloaked** (Ch 10, containment) — its body is only visible on 107.9 or within 2.2 m; **blind** (Ch 12 climax) — it sees only within 1.2 m and must hunt by ear.
+- Variants: **cloaked** (Ch 12, containment) — its body is only visible on 107.9 or within 2.2 m; **blind** (Ch 15 climax) — it sees only within 1.2 m and must hunt by ear.
 
 ## Learning (bounded)
 | What it learns | Effect | Bound |
@@ -60,7 +60,7 @@ Learning is stored in story flags (`m_radio`, `m_hide_*`, `m_hunts`) and persist
 
 ## Psychological deception (scripted + systemic)
 - **Systemic mimicry** while stalking: "MIRA?: Daniel? I'm right here. Just follow my voice." etc. — only voices and lines that have been heard on air.
-- **Scripted**: repeats Daniel's own words (Ch 2), Kessler on a loop (Ch 2, 7), Evelyn calling him "sweetheart" (Ch 3), a cassette left playing behind a knocking door (Ch 4), the radio "Hale" for six chapters, two Miras at the bulkhead (Ch 10), the Harrow Pass line, every voice at once (Ch 12), Evelyn's voice at the Door (Ch 13).
+- **Scripted**: repeats Daniel's own words (Ch 2), Kessler on a loop (Ch 2, 7), Evelyn calling him "sweetheart" (Ch 3), a cassette left playing behind a knocking door (Ch 4), the radio "Hale" for six chapters, two Miras at the bulkhead (Ch 12), the Harrow Pass line, every voice at once (Ch 15), Evelyn's voice at the Door (Ch 16).
 - **Environmental**: power failures (`pulse`), doors cycling, footsteps behind you, a PA that knows your name, clocks frozen at 02:43.
 
 ## Attacks and fairness

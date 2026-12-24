@@ -30,7 +30,7 @@ Unreal Engine 5.8 builds it. The Godot 3.5 game below stays complete and playabl
 - CC0 PBR materials (ambientCG), procedural audio with adaptive music, a voice-over recording package ready for actors.
 - 23 production documents in [`docs/`](docs/), an automated test suite that plays the whole campaign, and a built-in `--smoketest` for release builds.
 
-What is **not** done, plainly: the campaign length is a model (3.9–10.1 h main path, 5.4–14.0 h with optional content) until playtests measure it — the 10–15 hour target is not claimed; there is no recorded voice acting (placeholder radio voice + full subtitles); the campaign still has the older procedural look and the slice is not photoreal; the Windows build has passed a smoke test under Wine but has **not** been run on real Windows hardware; Steamworks is not integrated. Details: [progress tracker](docs/15_DEVELOPMENT_PROGRESS_TRACKER.md).
+What is **not** done, plainly: the campaign length is a model (3.9–10.1 h main path, 5.4–14.0 h with optional content) until playtests measure it — the 10–15 hour target is not claimed; there is no recorded voice acting (placeholder radio voice + full subtitles); the campaign's rooms are still built from a grid (since 0.15 they get modelled hands, furniture, fixtures, puddles and 2K/4K surfaces from Medium/High quality, but not the slice's authored art) and nothing is photoreal; the Windows build has passed a smoke test under Wine but has **not** been run on real Windows hardware; Steamworks is not integrated. Details: [progress tracker](docs/15_DEVELOPMENT_PROGRESS_TRACKER.md).
 
 ## New in the campaign: three more chapters
 The campaign grows from 13 to 16 chapters. The new ones pick up the story's open threads:
@@ -42,6 +42,12 @@ The campaign grows from 13 to 16 chapters. The new ones pick up the story's open
 | 14 | **UNDELIVERED** | The deep lift stops at Holding, where the Directorate kept a year of letters nobody ever received. Restart the lift the way Mira did in 1998, and decide whether to read Adaeze Okafor's letter on the air — where the Listener keeps every word — or carry it out by hand. The choice echoes in chapter 15 and in the epilogues. |
 
 Later chapters moved up in number (old 8–13 are now 9, 11, 12, 13, 15, 16). Saves from older builds are converted automatically and resume in the same chapter.
+
+**Graphics upgrade for the whole campaign** (Medium quality and up): the slice's modelled gloves, torch and live HX-7 receiver in every chapter; modelled furniture and wall fixtures from the project's CC0 Poly Haven models in place of the old block props; reflective puddles on wet floors; light scattering in the haze; a colour grade per chapter. High and up also use the slice's 2K/4K surfaces. Low keeps the old look for slow PCs.
+
+![Campaign before (0.14) and after (0.15), High preset — real in-game captures from a software renderer](docs/screenshots/campaign_0.15/after_0.15_high.jpg)
+
+Before/after at the High preset (same views, in-game captures from a machine without a GPU): [before](docs/screenshots/campaign_0.15/before_0.14_high.jpg) · [after](docs/screenshots/campaign_0.15/after_0.15_high.jpg).
 
 ## Play from source
 1. Install **Godot 3.5.x** (standard build) from godotengine.org, or `sudo apt install godot3` on Ubuntu.

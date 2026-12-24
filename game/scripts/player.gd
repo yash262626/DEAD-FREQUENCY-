@@ -98,8 +98,8 @@ var _lcd_bars: ColorRect
 func _build_hands():
 	hands = Spatial.new(); hands.name = "hands"; cam.add_child(hands)
 	ui.compact_radio = false
-	if level.data.get("hq", false):
-		_build_hands_hq(); return
+	if level.data.get("hq", false) or (Mats.enabled() and not level.data.get("exterior", false)):
+		_build_hands_hq(); return          # modelled gloves, torch and HX-7 everywhere from Medium up
 	hands.scale = Vector3(0.6, 0.6, 0.6)
 	var sleeve = _hm(Color(0.62, 0.24, 0.06), 0, 0.9)          # Northline orange
 	var cuff = _hm(Color(0.2, 0.2, 0.22), 0, 0.9)

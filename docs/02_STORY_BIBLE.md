@@ -25,7 +25,7 @@ Slow dread, practical protagonist, grounded technical detail (frequencies, break
 
 ## The Listener — rules (never break these)
 1. **It is made of the line.** Every voice that went out over the air and never came back. It is what is left of them, and it is hungry to be heard.
-2. **It cannot make words. It takes them.** Everything it says has already been said out loud over a radio, PA or recording somewhere. (Ch 2 teaches this; Ch 9 breaks the lullaby's safety by putting it on air.)
+2. **It cannot make words. It takes them.** Everything it says has already been said out loud over a radio, PA or recording somewhere. (Ch 2 teaches this; Ch 11 breaks the lullaby's safety by putting it on air.)
 3. **It can only wear the lonely.** Two people talking and checking each other make it thin. One person listening hard and alone is a door it can walk through. Hence Hale's rule: nobody listens alone.
 4. **It remembers forward.** Its perception is smeared across time. In 1998 it asked for "Arlen" — a name Daniel would not carry until after the incident.
 5. **It hears; it barely sees.** It turns toward sound. Its dish-face is an ear. Sight is short-range and needs light.
@@ -74,7 +74,7 @@ Every second the receiver is on, it transmits the player's position (noise radiu
 
 ## Headcount (continuity)
 - 41 staff on site at 02:00 (roster, Ch 2). **42** with Danny, "not on roster — see Hale". The PA counts 42 in 2026 because Daniel is back.
-- 23 sealed behind the bulkhead (Ch 10 log). 41 names on the memorial stone in ending D.
+- 23 sealed behind the bulkhead (Ch 12 log). 41 names on the memorial stone in ending D.
 
 ## Codes and numbers (continuity)
 | Code | Where | Source of the clue |
@@ -87,24 +87,30 @@ Every second the receiver is on, it transmits the player's position (noise radiu
 | III, I, II | Drain valves (Ch 6) | Luminous paint, visible only on 107.9 |
 | 7225 | Comms storeroom (Ch 7) | Haddad's numbers station, 99.7 |
 | N2, E3, S1 | Feed horns (Ch 7) | 89.1 echo: Haddad |
-| 6024 | Cold room (Ch 8) | 107.9 writing |
-| yard, booth, platform | Traction switches (Ch 9) | 89.1 echo: Cross and Okafor |
-| 5119 | Vault S — Hale (Ch 11, optional) | Hale's badge (Ch 10) / 107.9 writing (Ch 11) |
-| 0243 | Vault D — Evelyn (Ch 11, optional) | "It opens at the moment it all ends." |
+| 6024 | Cold room (Ch 9) | 107.9 writing |
+| yard, booth, platform | Traction switches (Ch 11) | 89.1 echo: Cross and Okafor |
+| 5119 | Vault S — Hale (Ch 13, optional) | Hale's badge (Ch 12) / 107.9 writing (Ch 13) |
+| 0243 | Vault D — Evelyn (Ch 13, optional) | "It opens at the moment it all ends." |
+| "What did you tell me the day you hired me?" | Line-tap headset (Ch 8) | 89.1 echo: Okafor to Pell ("something she has only ever said to your face"); 101.3 forecast |
+| Rack B fuses (any order) | Dish path, relay gallery (Ch 8) | Haddad's rack guide |
+| 4196 | Transit door (Ch 10) | Forecast transcript, 17 Oct 1998 — Order 14: the first four digits spoken on 101.3 after midnight |
+| brake, pin, call | Deep lift at stop B (Ch 14) | 89.1 echo: Mira, 02:49 |
 
 ## Clue tracker — mystery questions and payoffs
 | Question raised | Where | Answer | Where |
 |---|---|---|---|
-| Why does the beacon ask for Daniel by name? | Ch 1 | The Listener summoned a comms engineer — and the child who once heard it without fear | Ch 8 (Subject D), Ch 11 (Evelyn's tape) |
-| Who is "+1, not on roster"? | Ch 2 | Danny Voss, 14 months | Ch 3 file, Ch 9 |
-| Whose voice is on the annex tape "FOR DANIEL"? | Ch 1–2 | Evelyn, recorded for her son | Ch 11 |
-| Why does Daniel know the lullaby? | Ch 3–4 | Evelyn sang it to him; he "came with it" | Ch 9 |
-| Who is Mira? | Ch 4 | Evelyn's signals tech, who carried Danny up the lift and went back | Ch 9, Ch 11 (Duarte) |
-| Is Hale helping? | Ch 5–7 | The live "Hale" on 103.7 is the Listener; the real Hale died at 02:51 | Ch 10 (betrayal), Ch 11 (last tape) |
-| What happened on Harrow Pass? | Ch 1 journal, Ch 9 | The Listener used Daniel's voice | Ch 10 |
-| What is HELIX-9 for? | throughout | Project ECHO; the Aperture is a door | Ch 8 |
-| Who warned "do not open the door"? | Prologue, Ch 1 | A Daniel from a failed loop (ending C) — and the Listener repeats it | Ch 12, Ending C |
-| Why is it always 02:43? | Ch 2 onward | The site fell out of time when the Aperture opened | Ch 4, Ch 12 |
+| Why does the beacon ask for Daniel by name? | Ch 1 | The Listener summoned a comms engineer — and the child who once heard it without fear | Ch 9 (Subject D), Ch 13 (Evelyn's tape) |
+| Who is "+1, not on roster"? | Ch 2 | Danny Voss, 14 months | Ch 3 file, Ch 11 |
+| Whose voice is on the annex tape "FOR DANIEL"? | Ch 1–2 | Evelyn, recorded for her son | Ch 13 |
+| Why does Daniel know the lullaby? | Ch 3–4 | Evelyn sang it to him; he "came with it" | Ch 11 |
+| Who is Mira? | Ch 4 | Evelyn's signals tech, who carried Danny up the lift and went back | Ch 11, Ch 13 (Duarte) |
+| Is Hale helping? | Ch 5–7 | The live "Hale" on 103.7 is the Listener; the real Hale died at 02:51 | Ch 12 (betrayal), Ch 13 (last tape) |
+| What happened on Harrow Pass? | Ch 1 journal, Ch 11 | The Listener used Daniel's voice | Ch 12 |
+| What is HELIX-9 for? | throughout | Project ECHO; the Aperture is a door | Ch 9 |
+| Who warned "do not open the door"? | Prologue, Ch 1 | A Daniel from a failed loop (ending C) — and the Listener repeats it | Ch 15, Ending C |
+| Why is it always 02:43? | Ch 2 onward | The site fell out of time when the Aperture opened | Ch 4, Ch 15 |
+| Who named him Arlen? | Ch 1 (the beacon) | The Directorate's Forecast Bureau, from his own future voice on 101.3: Contingency Order 98/16 placed Subject D "with a family named Arlen" | Ch 10, Ch 13 (Duarte) |
+| What stayed in Kessler's radio? | Ch 7 | It rode the dish path out; Daniel cut that path. The buried hardline carries only Kessler — who no longer listens alone | Ch 8 |
 
 ## The four endings (meaning)
 - **A — Silence.** Daniel collapses the Aperture. Everything in the line stops — the Listener and every voice that remained, Mira included, mid-sentence. He survives, alone, and never turns on a radio again. Safety bought with loss.
@@ -113,16 +119,16 @@ Every second the receiver is on, it transmits the player's position (noise radiu
 - **D — The Last Transmission.** Daniel doesn't open it or merely close it — he answers it, with the real voices he has gathered and with Mira on the line, not alone. Evelyn hears her son, and they close the Door from both sides. Mira stays with Evelyn. At dawn, on the truck radio, faint: "Signal, Danny." — "Answer."
 
 ## Later additions to canon
-### The Directorate Annex (Ch 8, optional)
+### The Directorate Annex (Ch 9, optional)
 A hidden wing under the research labs, run by the Directorate itself — **Project Long Ear**: "a listener who requires no equipment". It held a soundproofed cell prepared for Subject D (a cot, the carrier piped in 24 hours, "no toys — toys are noise"). Transfer was scheduled for **06:00 on 17 October 1998**. The liaison's name is cut off on the terminal: *P. K—*. The annex power protocol is initialled *P.K., liaison*. The Directorate's own numbers station broadcasts the access code on 93.3 ("Long Ear. Five. Two. Seven. Zero.").
 
-### Mira's notebook (Ch 3, 5, 7, 9, 11; final page at the Door)
+### Mira's notebook (Ch 3, 5, 7, 11, 13; final page at the Door)
 Mira writes in a notebook because it is the only object that stays where she leaves it between loops. Pages are dated by loop count (1, 214, 1,906, 7,040, ~11,000). Loop 1,906: "somebody answered and said his name was Arlen." Finding all five places the last page at the Door ("Then you're the one who answers") and adds an exchange to ending D.
 
-### Jonah Pell's calls — "The Forty-Second" (Ch 2, 3, 7, 11)
+### Jonah Pell's calls — "The Forty-Second" (Ch 2, 3, 7, 13)
 On the night itself, records clerk Jonah Pell reported a stranger in an orange jacket walking through the facility — the open-plan office, Lind's records, the Signal Room, the Archive. The stranger said his name was Arlen and then "wasn't there, like a station going off the air". Okafor had counted forty-two people all night: the forty-second was Daniel, glimpsed across time.
 
-### What you say on the air, it keeps (Ch 6 → 10, 11)
+### What you say on the air, it keeps (Ch 6 → 12, 13)
 If Daniel repeats Mira's words to "Hale" on 103.7, the Listener quotes them back at the bulkhead and later thanks him for them. The rule is never broken: it can only use what it has heard over the air.
 
 ### The Second Signal (New Game+ canon)
@@ -131,8 +137,16 @@ If Daniel repeats Mira's words to "Hale" on 103.7, the Listener quotes them back
 - The Listener remembers selected habits across runs (hiding spots, radio use, lures, sprint escapes) and the previous ending, and imitates what Daniel said at the Door.
 - Endings gain a Kessler postscript in New Game+. Whether Kessler wanted Daniel to save them or to bring the signal out to him is deliberately unresolved.
 
+### Northline — two Kesslers (Ch 8)
+After the uplink (Ch 7) the Listener rides the dish path out of the mountain, and the uplink doubles: every Kessler line arrives twice, half a second apart, once on the buried hardline (Rack A) and once on the dish path (Rack B). Rule 2 tells them apart: Daniel asks what Kessler said to him the day he hired him, in the depot yard eight months after Harrow Pass — "Everybody gets one bad night, Danny. You don't get to have it twice." — words never said over a radio, so the copy can only answer "Four hours, Danny." Daniel pulls Rack B's fuses and tells Kessler never to listen alone; Kessler wakes the night crew, and from then on asks Daniel a private question at every check-in. Outside, it is day ten. The Directorate's line tap logged and cut every personal call (Standing Order 11), which is why nobody in HELIX-9 said anything real on a line. NG+ only: the line tap's liaison traffic, call sign P.K.
+
+### The Forecast Bureau (Ch 10)
+The Directorate's real business at HELIX-9 was not the Aperture but the forecast band. Its Forecast Desk transcribed 101.3 around the clock and filed what came true — markets, elections, weather — and the Colonel's rule was that a forecast that fails is noise, "so we do not let them fail". The recurring forecast voice called himself Arlen. **Contingency Order 98/16** (16 Oct 1998): if Subject D ever left HELIX-9 by any route but Directorate transfer, whoever received him would have their statement sealed (Duarte's, 18 Oct), and he would be placed "with a family named Arlen. Find one. If none exists, make one. He is never to be told. The forecast must be satisfied." Order 14 set each day's transit code from the first digits spoken on 101.3 after midnight — on 17 Oct 1998 that was Daniel reading the code off the teletype in 2026 (4196), a loop with no origin. Site survey: HELIX-1 to HELIX-8 (1984–1990) listened and never heard anything; HELIX-9 answered. "Foreign equivalents: suspected, two (Annex K)." Daniel reaches the edge of the truth here and refuses it ("Not yet") until Mira says it in Ch 11.
+
+### The held post (Ch 10, Ch 14)
+Every letter into or out of HELIX-9 was held "for forecast review" from September 1997 and bagged down to Holding, the deep lift's stop B. The staff wrote home; their families wrote back; neither side knew. Bag four: Kate Hale ("Katie", Hale's daughter, about Mira's age) asking her father to come home for Christmas. Bag nine: fifty-four letters from Adaeze Okafor at Corner House, Halden, the blue door — the last: "Come home and count us. There are only two of us. It is an easy count." (their son is Chidi, who keeps a stamp album). Jonah Pell's letter to his mother explains he will never answer her voice on a line. Daniel grew up in Halden, three streets from the blue door. Mira asks for Adaeze's letter on the air so she can tell Tunde in the loop: reading it gives the Listener the words (it uses them in Ch 15; `c14_aired`), keeping it off the air lets Daniel deliver it by hand (`c14_kept`). Epilogue lines in endings A and D follow the choice.
+
 ## Open threads (for expansion; not contradicted by the main game)
-- The Directorate: who sealed Duarte's statement, and what they wanted from "the future".
-- Other echo-shelf sites ("thinnest point *on this continent*").
-- Kessler's radio after Ch 7 — did anything stay in it?
-- Kate Hale and Adaeze Okafor, who never received their letters.
+- The Directorate after 1998: who reads the forecast now, and what "Annex K" says about the two foreign sites.
+- Kessler (main game): his radio is clean as long as he never listens alone. Whether anything stayed in it is still unknown; the Listener has his words on the PA either way. (New Game+ answers who he was in 1998.)
+- Adaeze Okafor and Kate Hale receive their letters only in the endings where Daniel walks out.

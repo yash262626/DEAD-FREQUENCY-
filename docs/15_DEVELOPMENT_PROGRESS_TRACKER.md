@@ -40,10 +40,10 @@ Unreal project is separate, in `unreal/DeadFrequency/`. Plan: [24](24_UNREAL_ENG
 ## Final deliverables (as requested)
 | # | Deliverable | Status |
 |---|---|---|
-| 1 | Updated playable game | **Tested** — 13 chapters, prologue, 4 endings, credits; full campaign plays end-to-end in the automated test |
+| 1 | Updated playable game | **Tested** — 16 chapters (3 added in 0.15: NORTHLINE, THE FORECAST DESK, UNDELIVERED), prologue, 4 endings, credits; full campaign plays end-to-end in the automated test, at Low and at High quality |
 | 2 | Expanded campaign | **Partial** — optional wings in every chapter, Directorate Annex, Mira's notebook, Pell's calls, two-part objectives (Ch 5, 8, 9, 11), Ch 6 narrative branch, more encounters. Modelled length 3.9–10.1 h main path, 5.4–14 h with all optional content (17_TIME_BUDGET.md) — **not measured with players; 10–15 h not claimed** |
 | 3 | New Game+ | **Tested** — cross-run memory, bounded adaptations, 88.0 thread, encounter variants, postscripts |
-| 4 | Improved graphics | **Partial** — CC0 PBR materials, fixtures and light shafts, particles, water, new creature, first-person hands, textured exterior, better human figures. Still procedural geometry; **not photoreal** |
+| 4 | Improved graphics | **Partial** — CC0 PBR materials, fixtures and light shafts, particles, water, new creature, first-person hands, textured exterior, better human figures; 0.15 brings the slice's modelled hands/torch/HX-7, CC0 modelled furniture and wall fixtures, puddles, haze scattering and a colour grade to every chapter from Medium, and 2K/4K Poly Haven surfaces from High. Rooms are still grid-built; **not photoreal**; no GPU frame rate measured |
 | 5 | Improved audio | **Partial** — adaptive music, silence logic, surface footsteps, creature sounds, fear breathing, VO hook; all sound still synthesised placeholders. No recorded audio |
 | 6 | Improved cinematics | **Partial** — new creature and figures in every cinematic; second reveal rebuilt as a CRT terminal (text unchanged, last line turns red); SIGNAL LOST, pause and settings screens polished. Camera work and timing unchanged; no motion-captured or hand-animated performances |
 | 7 | Updated Windows build | **Implemented** — exported from the final code; `--smoketest` 15/15 under Wine 9.0; clean release zip with licences and checksums (`tools/package_release.sh`); **not run on real Windows**; exe icon/version resource and code signing pending |

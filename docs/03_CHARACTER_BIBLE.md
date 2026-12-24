@@ -45,7 +45,7 @@ Each profile includes a production brief for the final 3D model, animation and v
 
 **Role.** At 02:49 he sealed 23 people behind the containment bulkhead — Mira among them, looking at him through the glass — believing it would contain the Listener. It didn't. He recorded a last report and died at 02:51. His final order: *if you hear me on the radio after tonight, it isn't me. Do the opposite.*
 
-**The radio "Hale" (103.7 MHz).** The Listener wearing Hale's recorded voice. It is helpful and plausible for six chapters, steers Daniel to fix the uplink and reach the chamber, and urges him to open the bulkhead (Ch 10) — the reveal of the betrayal. In Ch 11, confronted, it answers in Daniel's voice.
+**The radio "Hale" (103.7 MHz).** The Listener wearing Hale's recorded voice. It is helpful and plausible for six chapters, steers Daniel to fix the uplink and reach the chamber, and urges him to open the bulkhead (Ch 12) — the reveal of the betrayal. In Ch 13, confronted, it answers in Daniel's voice.
 
 **Appearance.** 1.88 m, broad, grey crew cut, heavy moustache. Dark-blue security pullover with shoulder patches, webbing belt, radio holster, worn badge #5119 with the photo rubbed thin by his thumb.
 
@@ -58,11 +58,11 @@ Each profile includes a production brief for the final 3D model, animation and v
 
 **Personality.** Funny, nervous, loyal to the point of self-destruction. Hums when frightened. Calls the baby "Danny".
 
-**Connection to Daniel.** She carried fourteen-month-old Danny up the lift at 02:44, pinned his name to his blanket, gave him to Ines Duarte at the gate, and went back down for Evelyn — twenty seconds before Hale shut the bulkhead. In 2026 she reaches Daniel on 96.1 from inside the 02:43 loop; she realises who he is when he finishes Evelyn's lullaby and tells her his birthday (Ch 9).
+**Connection to Daniel.** She carried fourteen-month-old Danny up the lift at 02:44, pinned his name to his blanket, gave him to Ines Duarte at the gate, and went back down for Evelyn — twenty seconds before Hale shut the bulkhead. In 2026 she reaches Daniel on 96.1 from inside the 02:43 loop; she realises who he is when he finishes Evelyn's lullaby and tells her his birthday (Ch 11).
 
 **Motivation.** Get Evelyn and the others out; then, above everything, keep Danny from the Door.
 
-**The two Miras.** The Listener imitates her (knocking door, Ch 4; the bulkhead, Ch 10). Once Mira sings the lullaby on air, the song stops being proof — the player must use 107.9 to see who is really speaking.
+**The two Miras.** The Listener imitates her (knocking door, Ch 4; the bulkhead, Ch 12). Once Mira sings the lullaby on air, the song stops being proof — the player must use 107.9 to see who is really speaking.
 
 **Appearance.** 1.62 m, curly dark hair tied back with a pencil through it, freckles, a too-big HELIX-9 fleece over overalls, headphones round her neck. As a 107.9 "shade": blue-white, faintly flickering, always slightly to Daniel's left.
 
@@ -89,17 +89,20 @@ Each profile includes a production brief for the final 3D model, animation and v
 | Character | Who | Where heard / seen |
 |---|---|---|
 | **Peter Kessler** | Northline dispatcher, Daniel's friend; calls him "Danny". In 1998 (New Game+ reveal) the Directorate's 29-year-old liaison to HELIX-9, due to collect Subject D at 06:00 | Arrival (Ch 1), mimicked (Ch 2), real on the uplink (Ch 7), endings; dispatch slip and 88.0 thread in New Game+ |
-| **The Colonel** | Directorate officer behind Project Long Ear ("we'll never need a receiver again — we'll just need him") | Annex tape (Ch 8) |
+| **The Colonel** | Directorate officer behind Project Long Ear ("we'll never need a receiver again — we'll just need him") and the Forecast Bureau ("every forecast that fails is noise, and noise is not funded — so we do not let them fail"); signed Contingency Order 98/16 | Annex tape (Ch 9), Forecast Bureau tape and orders (Ch 10), Standing Order 11 (Ch 8) |
 | **Paul Brandt** | Security sergeant, quarantined by Lind; his mother "called" him on the base radio for six years | Ch 3 quarantine tape |
 | **Ana Ruiz** | Power engineer; the turbines say her name in her father's voice | Ch 5 workshop tape |
-| **Lenny Cross** | Transport operator who counted "eleven and a half" on the last tram | Ch 9 manifest and tape |
+| **Lenny Cross** | Transport operator who counted "eleven and a half" on the last tram | Ch 11 manifest and tape |
 | **Tunde Okafor** | Signals supervisor, 44 | 89.1 echoes throughout; personal tape for his wife Adaeze (Ch 6) |
 | **Jonah Pell** | Records clerk | Ch 2 echo, medical log |
 | **Dr. Sara Lind** | Medical officer | Ch 3 (tape, memos, survey) |
 | **Rami Haddad** | Comms tech, runs a joke "numbers station" on 99.7 | Ch 7 |
 | **Ana Ruiz** | Power engineer | Ch 5 |
-| **Lenny Cross** | Transport operator | Ch 9 |
-| **Cpl. Ines Duarte** | Gate guard (Post One); drove the baby down the mountain | Ch 1 gate log, Ch 11 sealed statement |
+| **Lenny Cross** | Transport operator | Ch 11 |
+| **Cpl. Ines Duarte** | Gate guard (Post One); drove the baby down the mountain | Ch 1 gate log, Ch 13 sealed statement |
 | **Sgt. P. Brandt** | Sublevel 1 security | logs |
 | **Bram Ostrowski** | Caretaker | Ch 4 |
-| **Kate Hale / Adaeze Okafor** | Families who never received the letters | Ch 4, Ch 6 |
+| **Kate Hale** | Marcus Hale's daughter ("Katie"), about Mira's age; asked him to come home for Christmas | Hale's unsent letter (Ch 4); her held letter, bag four (Ch 14) |
+| **Adaeze Okafor** | Tunde's wife, Corner House, Halden — the blue door; mother of Chidi; wrote fifty-four letters nobody delivered | Okafor's tape (Ch 6); bag nine (Ch 14) |
+| **Line-tap operator** | Directorate, Standing Order 11; let Evelyn's lullaby to the dial tone run | Operator log (Ch 8) |
+| **Holding clerk** | Directorate post room; read every held letter and sorted them | Tape (Ch 14) |

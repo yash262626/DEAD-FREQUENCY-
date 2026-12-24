@@ -215,6 +215,8 @@ static func make(type: String, tint := Color(1, 1, 1)) -> Spatial:
 			box(n, Vector3(0.3, 0.2, 0.3), Vector3(0, 1.6, 0), Color(1.0, 0.9, 0.6), 2.0)
 		_:
 			box(n, Vector3(0.5, 0.5, 0.5), Vector3(0, 0.25, 0), Color(1, 0, 1))
+	if Mats.model_props and type in ["desk", "cabinet", "shelf", "chair", "recorder", "monitor"]:
+		load("res://scripts/dress.gd").upgrade(n, type)
 	return n
 
 static func figure(n: Spatial, col: Color, s := 1.0, emis := 0.0):

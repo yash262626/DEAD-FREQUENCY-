@@ -7,21 +7,21 @@ const Fx = preload("res://scripts/fx.gd")
 const C := 2.0   # cell size in metres
 
 const PALETTES = {
-	"entrance": {"floor": Color(0.23, 0.24, 0.24), "wall": Color(0.36, 0.37, 0.36), "trim": Color(0.5, 0.42, 0.12), "ceil": Color(0.18, 0.18, 0.18), "fog": Color(0.05, 0.06, 0.07), "fog_end": 38, "amb": Color(0.35, 0.4, 0.5), "amb_e": 0.32, "light": Color(1.0, 0.9, 0.75), "h": 3.2, "tex": ["Concrete046", "Concrete047A", "Concrete034", "PaintedPlaster017"]},
-	"security": {"floor": Color(0.2, 0.21, 0.22), "wall": Color(0.33, 0.35, 0.37), "trim": Color(0.16, 0.24, 0.34), "ceil": Color(0.16, 0.16, 0.17), "fog": Color(0.04, 0.05, 0.06), "fog_end": 34, "amb": Color(0.35, 0.42, 0.55), "amb_e": 0.28, "light": Color(0.85, 0.92, 1.0), "h": 3.0, "tex": ["PaintedPlaster017", "Tiles043", "PaintedPlaster006", "MetalPlates006"]},
-	"medical": {"floor": Color(0.42, 0.45, 0.43), "wall": Color(0.6, 0.63, 0.6), "trim": Color(0.3, 0.5, 0.45), "ceil": Color(0.5, 0.5, 0.48), "fog": Color(0.07, 0.09, 0.08), "fog_end": 36, "amb": Color(0.45, 0.6, 0.55), "amb_e": 0.3, "light": Color(0.85, 1.0, 0.92), "h": 3.0, "tex": ["Tiles141", "Tiles043", "PaintedPlaster006", "PaintedPlaster017"]},
-	"residential": {"floor": Color(0.3, 0.24, 0.2), "wall": Color(0.5, 0.45, 0.36), "trim": Color(0.36, 0.2, 0.15), "ceil": Color(0.3, 0.28, 0.25), "fog": Color(0.07, 0.05, 0.04), "fog_end": 32, "amb": Color(0.6, 0.45, 0.3), "amb_e": 0.26, "light": Color(1.0, 0.8, 0.55), "h": 2.8, "tex": ["PaintedPlaster006", "Wood096", "PaintedPlaster006", "Wood096"]},
-	"power": {"floor": Color(0.2, 0.19, 0.17), "wall": Color(0.3, 0.27, 0.22), "trim": Color(0.6, 0.45, 0.08), "ceil": Color(0.12, 0.12, 0.12), "fog": Color(0.07, 0.05, 0.03), "fog_end": 40, "amb": Color(0.6, 0.4, 0.2), "amb_e": 0.25, "light": Color(1.0, 0.72, 0.4), "h": 5.0, "tex": ["Concrete046", "MetalWalkway014", "Concrete034", "Metal063"]},
-	"flooded": {"floor": Color(0.14, 0.17, 0.16), "wall": Color(0.2, 0.26, 0.25), "trim": Color(0.12, 0.2, 0.18), "ceil": Color(0.1, 0.12, 0.12), "fog": Color(0.03, 0.07, 0.07), "fog_end": 24, "amb": Color(0.2, 0.5, 0.5), "amb_e": 0.24, "light": Color(0.6, 1.0, 0.9), "h": 2.8, "water": 0.45, "tex": ["Concrete049", "Tiles084", "Concrete046", "Metal063"]},
-	"comms": {"floor": Color(0.16, 0.17, 0.2), "wall": Color(0.25, 0.27, 0.32), "trim": Color(0.1, 0.3, 0.2), "ceil": Color(0.1, 0.1, 0.12), "fog": Color(0.03, 0.05, 0.05), "fog_end": 34, "amb": Color(0.3, 0.55, 0.45), "amb_e": 0.26, "light": Color(0.7, 1.0, 0.85), "h": 3.6, "tex": ["PaintedPlaster017", "Rubber004", "PaintedPlaster006", "MetalPlates006"]},
-	"lab": {"floor": Color(0.5, 0.52, 0.54), "wall": Color(0.7, 0.72, 0.74), "trim": Color(0.2, 0.4, 0.6), "ceil": Color(0.6, 0.6, 0.6), "fog": Color(0.08, 0.1, 0.12), "fog_end": 40, "amb": Color(0.55, 0.65, 0.8), "amb_e": 0.3, "light": Color(0.9, 0.96, 1.0), "h": 3.4, "tex": ["Tiles141", "Tiles043", "PaintedPlaster006", "PaintedPlaster017"]},
-	"transport": {"floor": Color(0.15, 0.15, 0.15), "wall": Color(0.24, 0.23, 0.22), "trim": Color(0.6, 0.5, 0.1), "ceil": Color(0.08, 0.08, 0.08), "fog": Color(0.04, 0.04, 0.04), "fog_end": 44, "amb": Color(0.45, 0.42, 0.35), "amb_e": 0.22, "light": Color(1.0, 0.85, 0.5), "h": 4.0, "tex": ["Concrete046", "Concrete049", "Concrete034", "Metal063"]},
-	"containment": {"floor": Color(0.12, 0.12, 0.13), "wall": Color(0.18, 0.18, 0.2), "trim": Color(0.5, 0.08, 0.06), "ceil": Color(0.07, 0.07, 0.08), "fog": Color(0.06, 0.02, 0.02), "fog_end": 26, "amb": Color(0.6, 0.25, 0.2), "amb_e": 0.24, "light": Color(1.0, 0.45, 0.35), "h": 3.4, "tex": ["MetalPlates006", "MetalWalkway014", "MetalPlates006", "Metal063"]},
-	"archive": {"floor": Color(0.22, 0.2, 0.17), "wall": Color(0.33, 0.3, 0.25), "trim": Color(0.2, 0.16, 0.1), "ceil": Color(0.14, 0.13, 0.11), "fog": Color(0.06, 0.055, 0.04), "fog_end": 30, "amb": Color(0.55, 0.5, 0.35), "amb_e": 0.26, "light": Color(1.0, 0.88, 0.6), "h": 4.2, "tex": ["PaintedPlaster017", "Concrete047A", "PaintedPlaster006", "Wood096"]},
-	"relay": {"floor": Color(0.17, 0.18, 0.19), "wall": Color(0.27, 0.29, 0.31), "trim": Color(0.12, 0.32, 0.26), "ceil": Color(0.09, 0.1, 0.11), "fog": Color(0.03, 0.045, 0.05), "fog_end": 32, "amb": Color(0.32, 0.5, 0.55), "amb_e": 0.24, "light": Color(0.75, 0.95, 1.0), "h": 4.2, "tex": ["Concrete034", "MetalWalkway014", "Concrete046", "MetalPlates006"]},
-	"bureau": {"floor": Color(0.22, 0.2, 0.24), "wall": Color(0.52, 0.5, 0.44), "trim": Color(0.3, 0.22, 0.15), "ceil": Color(0.45, 0.45, 0.43), "fog": Color(0.06, 0.06, 0.055), "fog_end": 34, "amb": Color(0.55, 0.55, 0.5), "amb_e": 0.27, "light": Color(0.95, 0.98, 1.0), "h": 3.0, "tex": ["PaintedPlaster017", "Fabric086", "PaintedPlaster006", "Wood096"]},
-	"holding": {"floor": Color(0.2, 0.19, 0.17), "wall": Color(0.32, 0.3, 0.27), "trim": Color(0.35, 0.25, 0.12), "ceil": Color(0.12, 0.12, 0.11), "fog": Color(0.05, 0.045, 0.035), "fog_end": 28, "amb": Color(0.6, 0.45, 0.28), "amb_e": 0.22, "light": Color(1.0, 0.78, 0.5), "h": 3.4, "tex": ["Concrete047A", "Concrete049", "Concrete046", "Metal063"]},
-	"chamber": {"floor": Color(0.1, 0.11, 0.13), "wall": Color(0.16, 0.18, 0.22), "trim": Color(0.5, 0.15, 0.1), "ceil": Color(0.05, 0.05, 0.06), "fog": Color(0.03, 0.04, 0.07), "fog_end": 60, "amb": Color(0.3, 0.4, 0.7), "amb_e": 0.38, "light": Color(0.7, 0.8, 1.0), "h": 7.0, "tex": ["MetalPlates006", "MetalWalkway014", "Concrete046", "Metal063"]},
+	"entrance": {"floor": Color(0.23, 0.24, 0.24), "wall": Color(0.36, 0.37, 0.36), "trim": Color(0.5, 0.42, 0.12), "ceil": Color(0.18, 0.18, 0.18), "fog": Color(0.05, 0.06, 0.07), "fog_end": 38, "amb": Color(0.35, 0.4, 0.5), "amb_e": 0.32, "light": Color(1.0, 0.9, 0.75), "h": 3.2, "tex": ["Concrete046", "Concrete047A", "Concrete034", "PaintedPlaster017"], "tex_hq": ["ph:concrete_wall_006", "ph:concrete_floor_worn_001", "ph:ceiling_interior", "ph:painted_metal_shutter"]},
+	"security": {"floor": Color(0.2, 0.21, 0.22), "wall": Color(0.33, 0.35, 0.37), "trim": Color(0.16, 0.24, 0.34), "ceil": Color(0.16, 0.16, 0.17), "fog": Color(0.04, 0.05, 0.06), "fog_end": 34, "amb": Color(0.35, 0.42, 0.55), "amb_e": 0.28, "light": Color(0.85, 0.92, 1.0), "h": 3.0, "tex": ["PaintedPlaster017", "Tiles043", "PaintedPlaster006", "MetalPlates006"], "tex_hq": ["ph:painted_concrete_02", "ph:rubber_tiles", "ph:ceiling_interior", "MetalPlates006"]},
+	"medical": {"floor": Color(0.42, 0.45, 0.43), "wall": Color(0.6, 0.63, 0.6), "trim": Color(0.3, 0.5, 0.45), "ceil": Color(0.5, 0.5, 0.48), "fog": Color(0.07, 0.09, 0.08), "fog_end": 36, "amb": Color(0.45, 0.6, 0.55), "amb_e": 0.3, "light": Color(0.85, 1.0, 0.92), "h": 3.0, "tex": ["Tiles141", "Tiles043", "PaintedPlaster006", "PaintedPlaster017"], "tex_hq": ["ph:peeling_painted_wall", "ph:old_linoleum_flooring_01", "ph:ceiling_interior", "PaintedPlaster017"]},
+	"residential": {"floor": Color(0.3, 0.24, 0.2), "wall": Color(0.5, 0.45, 0.36), "trim": Color(0.36, 0.2, 0.15), "ceil": Color(0.3, 0.28, 0.25), "fog": Color(0.07, 0.05, 0.04), "fog_end": 32, "amb": Color(0.6, 0.45, 0.3), "amb_e": 0.26, "light": Color(1.0, 0.8, 0.55), "h": 2.8, "tex": ["PaintedPlaster006", "Wood096", "PaintedPlaster006", "Wood096"], "tex_hq": ["ph:peeling_painted_wall", "Wood096", "PaintedPlaster006", "Wood096"]},
+	"power": {"floor": Color(0.2, 0.19, 0.17), "wall": Color(0.3, 0.27, 0.22), "trim": Color(0.6, 0.45, 0.08), "ceil": Color(0.12, 0.12, 0.12), "fog": Color(0.07, 0.05, 0.03), "fog_end": 40, "amb": Color(0.6, 0.4, 0.2), "amb_e": 0.25, "light": Color(1.0, 0.72, 0.4), "h": 5.0, "tex": ["Concrete046", "MetalWalkway014", "Concrete034", "Metal063"], "tex_hq": ["ph:dirty_concrete", "ph:metal_grate_rusty", "Concrete034", "ph:rusty_metal_02"]},
+	"flooded": {"floor": Color(0.14, 0.17, 0.16), "wall": Color(0.2, 0.26, 0.25), "trim": Color(0.12, 0.2, 0.18), "ceil": Color(0.1, 0.12, 0.12), "fog": Color(0.03, 0.07, 0.07), "fog_end": 24, "amb": Color(0.2, 0.5, 0.5), "amb_e": 0.24, "light": Color(0.6, 1.0, 0.9), "h": 2.8, "water": 0.45, "tex": ["Concrete049", "Tiles084", "Concrete046", "Metal063"], "tex_hq": ["ph:dirty_concrete", "ph:garage_floor", "Concrete046", "ph:green_metal_rust"]},
+	"comms": {"floor": Color(0.16, 0.17, 0.2), "wall": Color(0.25, 0.27, 0.32), "trim": Color(0.1, 0.3, 0.2), "ceil": Color(0.1, 0.1, 0.12), "fog": Color(0.03, 0.05, 0.05), "fog_end": 34, "amb": Color(0.3, 0.55, 0.45), "amb_e": 0.26, "light": Color(0.7, 1.0, 0.85), "h": 3.6, "tex": ["PaintedPlaster017", "Rubber004", "PaintedPlaster006", "MetalPlates006"], "tex_hq": ["ph:painted_concrete_02", "ph:old_linoleum_flooring_01", "ph:ceiling_interior", "ph:metal_plate_02"]},
+	"lab": {"floor": Color(0.5, 0.52, 0.54), "wall": Color(0.7, 0.72, 0.74), "trim": Color(0.2, 0.4, 0.6), "ceil": Color(0.6, 0.6, 0.6), "fog": Color(0.08, 0.1, 0.12), "fog_end": 40, "amb": Color(0.55, 0.65, 0.8), "amb_e": 0.3, "light": Color(0.9, 0.96, 1.0), "h": 3.4, "tex": ["Tiles141", "Tiles043", "PaintedPlaster006", "PaintedPlaster017"], "tex_hq": ["ph:painted_concrete_02", "Tiles043", "ph:ceiling_interior", "PaintedPlaster017"]},
+	"transport": {"floor": Color(0.15, 0.15, 0.15), "wall": Color(0.24, 0.23, 0.22), "trim": Color(0.6, 0.5, 0.1), "ceil": Color(0.08, 0.08, 0.08), "fog": Color(0.04, 0.04, 0.04), "fog_end": 44, "amb": Color(0.45, 0.42, 0.35), "amb_e": 0.22, "light": Color(1.0, 0.85, 0.5), "h": 4.0, "tex": ["Concrete046", "Concrete049", "Concrete034", "Metal063"], "tex_hq": ["ph:dirty_concrete", "ph:garage_floor", "Concrete034", "ph:rusty_metal_02"]},
+	"containment": {"floor": Color(0.12, 0.12, 0.13), "wall": Color(0.18, 0.18, 0.2), "trim": Color(0.5, 0.08, 0.06), "ceil": Color(0.07, 0.07, 0.08), "fog": Color(0.06, 0.02, 0.02), "fog_end": 26, "amb": Color(0.6, 0.25, 0.2), "amb_e": 0.24, "light": Color(1.0, 0.45, 0.35), "h": 3.4, "tex": ["MetalPlates006", "MetalWalkway014", "MetalPlates006", "Metal063"], "tex_hq": ["ph:metal_plate_02", "ph:metal_grate_rusty", "MetalPlates006", "ph:rusty_metal_02"]},
+	"archive": {"floor": Color(0.22, 0.2, 0.17), "wall": Color(0.33, 0.3, 0.25), "trim": Color(0.2, 0.16, 0.1), "ceil": Color(0.14, 0.13, 0.11), "fog": Color(0.06, 0.055, 0.04), "fog_end": 30, "amb": Color(0.55, 0.5, 0.35), "amb_e": 0.26, "light": Color(1.0, 0.88, 0.6), "h": 4.2, "tex": ["PaintedPlaster017", "Concrete047A", "PaintedPlaster006", "Wood096"], "tex_hq": ["ph:peeling_painted_wall", "ph:concrete_floor_worn_001", "PaintedPlaster006", "Wood096"]},
+	"relay": {"floor": Color(0.17, 0.18, 0.19), "wall": Color(0.27, 0.29, 0.31), "trim": Color(0.12, 0.32, 0.26), "ceil": Color(0.09, 0.1, 0.11), "fog": Color(0.03, 0.045, 0.05), "fog_end": 32, "amb": Color(0.32, 0.5, 0.55), "amb_e": 0.24, "light": Color(0.75, 0.95, 1.0), "h": 4.2, "tex": ["Concrete034", "MetalWalkway014", "Concrete046", "MetalPlates006"], "tex_hq": ["ph:concrete_wall_006", "ph:metal_grate_rusty", "Concrete046", "ph:green_metal_rust"]},
+	"bureau": {"floor": Color(0.22, 0.2, 0.24), "wall": Color(0.52, 0.5, 0.44), "trim": Color(0.3, 0.22, 0.15), "ceil": Color(0.45, 0.45, 0.43), "fog": Color(0.06, 0.06, 0.055), "fog_end": 34, "amb": Color(0.55, 0.55, 0.5), "amb_e": 0.27, "light": Color(0.95, 0.98, 1.0), "h": 3.0, "tex": ["PaintedPlaster017", "Fabric086", "PaintedPlaster006", "Wood096"], "tex_hq": ["PaintedPlaster017", "Fabric086", "ph:ceiling_interior", "Wood096"]},
+	"holding": {"floor": Color(0.2, 0.19, 0.17), "wall": Color(0.32, 0.3, 0.27), "trim": Color(0.35, 0.25, 0.12), "ceil": Color(0.12, 0.12, 0.11), "fog": Color(0.05, 0.045, 0.035), "fog_end": 28, "amb": Color(0.6, 0.45, 0.28), "amb_e": 0.22, "light": Color(1.0, 0.78, 0.5), "h": 3.4, "tex": ["Concrete047A", "Concrete049", "Concrete046", "Metal063"], "tex_hq": ["ph:dirty_concrete", "ph:concrete_floor_worn_001", "Concrete046", "ph:rusty_metal_02"]},
+	"chamber": {"floor": Color(0.1, 0.11, 0.13), "wall": Color(0.16, 0.18, 0.22), "trim": Color(0.5, 0.15, 0.1), "ceil": Color(0.05, 0.05, 0.06), "fog": Color(0.03, 0.04, 0.07), "fog_end": 60, "amb": Color(0.3, 0.4, 0.7), "amb_e": 0.38, "light": Color(0.7, 0.8, 1.0), "h": 7.0, "tex": ["MetalPlates006", "MetalWalkway014", "Concrete046", "Metal063"], "tex_hq": ["ph:metal_plate_02", "ph:metal_grate_rusty", "Concrete046", "ph:rusty_metal_02"]},
 }
 const CMDS = ["wait", "obj", "flag", "sfx", "music", "lights", "card", "title", "fade", "cine", "cam", "camoff", "give", "take",
 	"checkpoint", "next", "ending", "choice", "if", "ifnot", "unlock", "listener", "hurt", "shake", "toast", "journal", "look",
@@ -120,6 +120,7 @@ func random_floor_near(p: Vector3, radius: float) -> Vector3:
 func build(d: Dictionary, main_ref, ui_ref):
 	data = d; main = main_ref; ui = ui_ref
 	_rng.seed = 9000 + int(d.get("key", d.n))
+	Mats.model_props = Mats.enabled() and not d.has("art")
 	pal = PALETTES[d.get("pal", "security")].duplicate()
 	if d.has("h"): pal.h = d.h
 	grid = d.map; gh = grid.size(); gw = 0
@@ -190,6 +191,18 @@ func _build_env():
 	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC; env.tonemap_exposure = 1.1
 	env.glow_enabled = true; env.glow_intensity = 0.6; env.glow_bloom = 0.08; env.glow_hdr_threshold = 0.9
 	env.adjustment_enabled = true; env.adjustment_contrast = 1.08; env.adjustment_saturation = 0.9
+	if Mats.enabled():
+		# light scattering in the haze, a tighter bloom, and a per-palette colour grade (the HUD supplies vignette and grain)
+		env.fog_transmit_enabled = true; env.fog_transmit_curve = 1.6
+		env.tonemap_exposure = 1.3
+		env.set("glow_levels/2", true)
+		if not data.has("art") and not data.get("exterior", false):
+			var sm = Fx.grade(self).get_child(0).material
+			var f = pal.fog; var l = pal.light
+			sm.set_shader_param("vignette", 0.0); sm.set_shader_param("grain", 0.0); sm.set_shader_param("ca", 0.0009)
+			sm.set_shader_param("lift", Vector3(f.r, f.g, f.b) * 0.3 + Vector3(0.003, 0.005, 0.008))
+			sm.set_shader_param("gain", Vector3(lerp(1.0, l.r, 0.1) + 0.03, lerp(1.0, l.g, 0.1), lerp(1.0, l.b, 0.1) - 0.02))
+			sm.set_shader_param("contrast", 1.06); sm.set_shader_param("sat", 0.92)
 	var we = WorldEnvironment.new(); we.environment = env; add_child(we)
 
 func _env_mode(outside: bool):
@@ -288,9 +301,12 @@ func _build_geometry():
 				_quad(st.wall, a + up * th, b + up * th, b + up * h, a + up * h, s[4])
 	var mats = {"floor": _surf_mat(pal.floor, 11, 0.55, 0.1), "wall": _surf_mat(pal.wall, 23, 0.85), "trim": _surf_mat(pal.trim, 37, 0.6, 0.3), "ceil": _surf_mat(pal.ceil, 41, 0.9)}
 	if Mats.enabled() and pal.has("tex"):
-		var tx = pal.tex
-		mats = {"wall": Mats.surface(tx[0], Mats.hue_tint(pal.wall, 0.9), 0.5), "floor": Mats.surface(tx[1], Mats.hue_tint(pal.floor, 0.8), 0.5),
-			"ceil": Mats.surface(tx[2], Mats.hue_tint(pal.ceil, 0.7), 0.5), "trim": Mats.surface(tx[3], Mats.hue_tint(pal.trim, 0.95), 0.5)}
+		# High and up use the slice's 2K/4K Poly Haven surfaces where the palette names them
+		var tx = pal.tex_hq if (pal.has("tex_hq") and int(G.settings.quality) >= 2) else pal.tex
+		var lift = []      # the Poly Haven scans are darker than the ambientCG sets: lift their tint to keep the same exposure
+		for t in tx: lift.append(1.4 if str(t).begins_with("ph:") else 1.0)
+		mats = {"wall": Mats.surface(tx[0], Mats.hue_tint(pal.wall, 0.9 * lift[0]), 0.5), "floor": Mats.surface(tx[1], Mats.hue_tint(pal.floor, 0.8 * lift[1]), 0.5),
+			"ceil": Mats.surface(tx[2], Mats.hue_tint(pal.ceil, 0.7 * lift[2]), 0.5), "trim": Mats.surface(tx[3], Mats.hue_tint(pal.trim, 0.95 * lift[3]), 0.5)}
 		for k in mats: mats[k].params_cull_mode = SpatialMaterial.CULL_DISABLED
 	var body = StaticBody.new(); body.name = "World"; add_child(body)
 	var art_mode = data.has("art")
@@ -326,6 +342,8 @@ func _build_geometry():
 					Fx.steam(self, c0 + _wall_dir(cx, cz) * 0.85 + Vector3(0, 0.3, 0)); spots += 1
 				elif pal.has("water") and roll < 0.05 and spots < 10:
 					Fx.drips(self, c0 + Vector3(0, pal.h - 0.05, 0), pal.h); spots += 1
+	# modelled fixtures, clutter and puddles (Medium and up)
+	if Mats.enabled() and not data.get("exterior", false): load("res://scripts/dress.gd").level(self)
 	# automatic dressing: corridor pipes, conduits, debris
 	var pipe = CylinderMesh.new(); pipe.top_radius = 0.07; pipe.bottom_radius = 0.07; pipe.height = C; pipe.radial_segments = 8
 	var pm1 = Props.mat(Color(0.3, 0.2, 0.14), 0, 0.5, 0.6); var pm2 = Props.mat(Color(0.25, 0.27, 0.28), 0, 0.4, 0.7)
