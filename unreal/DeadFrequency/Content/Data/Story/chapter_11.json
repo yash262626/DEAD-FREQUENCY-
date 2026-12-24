@@ -1,109 +1,66 @@
 {
  "number": 11,
- "title": "EVERY VOICE EVER LOST",
- "subtitle": "SUBLEVEL 7 — THE ARCHIVE",
+ "title": "DEAD LINE",
+ "subtitle": "SUBLEVEL 5 — TRANSPORT LINE",
  "preSequence": -1,
  "startSequence": 0,
  "resumeSequence": -1,
- "groups": {},
+ "groups": {
+  "power": 1,
+  "trac": 2,
+  "trac_fail": 5
+ },
  "legend": [
   {
-   "symbol": "B",
-   "kind": "use",
-   "props": {
-    "block": "true",
-    "p": "shelf",
-    "prompt": "Search the shelf — Box 19"
-   },
-   "sequence": 1,
-   "lines": -1
-  },
-  {
-   "symbol": "G",
-   "kind": "ghost",
-   "props": {
-    "r": "8",
-    "text": "BOX 19\nSTACK E — ROW 3"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "J",
-   "kind": "radio",
-   "props": {
-    "f": "89.1",
-    "flag": "pell_end",
-    "if": "pell_all",
-    "r": "12",
-    "title": "Pell — the forty-second"
-   },
-   "sequence": -1,
-   "lines": 2
-  },
-  {
-   "symbol": "M",
+   "symbol": "O",
    "kind": "door",
-   "props": {
-    "msg": "Deep lift. 'APERTURE LEVEL — KEYCARD AND VOICEPRINT.' The control panel is beside the doors.",
-    "needflag": "c11_lift"
-   },
-   "sequence": 3,
+   "props": {},
+   "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "Q",
-   "kind": "door",
+   "kind": "note",
    "props": {
-    "code": "0243",
-    "label": "VAULT D — DIRECTOR — CODE"
+    "flag": "mira_p4",
+    "text": "Loop 7,040.\n\nI ride the lift up every time. Every time it stops between floors. Every time I hear him laugh at the top, in Ines's arms, and every time the doors open on the bulkhead instead.\n\nI am not going to stop riding it.",
+    "title": "Mira's notebook — page 4 of 5"
    },
-   "sequence": -1,
+   "sequence": 6,
+   "lines": -1
+  },
+  {
+   "symbol": "R",
+   "kind": "trig",
+   "props": {
+    "if": "c9_power",
+    "r": "2.2"
+   },
+   "sequence": 12,
    "lines": -1
   },
   {
    "symbol": "T",
    "kind": "tape",
    "props": {
-    "flag": "tape_ev7",
-    "title": "Dr. Voss — for Daniel"
+    "flag": "tape_cross",
+    "title": "Cross — transport"
    },
    "sequence": -1,
-   "lines": 5
-  },
-  {
-   "symbol": "U",
-   "kind": "use",
-   "props": {
-    "consume": "false",
-    "fail": "Deep lift control. 'DIRECTOR'S KEYCARD AND VOICEPRINT REQUIRED.' I need her card — and her voice.",
-    "if": "u:c11_k1",
-    "need": "tape_reel",
-    "p": "terminal",
-    "prompt": "Deep lift control — play the voiceprint"
-   },
-   "sequence": 6,
-   "lines": -1
-  },
-  {
-   "symbol": "W",
-   "kind": "note",
-   "props": {
-    "flag": "mira_p5",
-    "text": "Loop eleven thousand and something. I've stopped counting.\n\nEvelyn asked me tonight why I keep writing in this. I told her: so that if anyone ever comes, they'll know we didn't just stand here.\n\nWe tried. We tried eleven thousand times.",
-    "title": "Mira's notebook — page 5 of 5"
-   },
-   "sequence": 7,
-   "lines": -1
+   "lines": 13
   },
   {
    "symbol": "Y",
-   "kind": "door",
+   "kind": "use",
    "props": {
-    "code": "5119",
-    "label": "VAULT S — SECURITY — CODE"
+    "fail": "Tram's dead. No traction power.",
+    "if": "c9_reveal",
+    "p": "tram",
+    "prompt": "Start the tram",
+    "rot": "90",
+    "size": "(2.2, 2.6, 5.2)"
    },
-   "sequence": -1,
+   "sequence": 14,
    "lines": -1
   },
   {
@@ -114,101 +71,127 @@
    "lines": -1
   },
   {
-   "symbol": "d",
+   "symbol": "a",
    "kind": "note",
    "props": {
-    "flag": "c11_duarte",
-    "text": "STATEMENT OF CPL. INES DUARTE, POST ONE\nSEALED BY ORDER OF THE DIRECTORATE — 18 OCT 1998\n\nAt approximately 02:46 Technician M. Solace came up in the service lift carrying the Director's son. She was crying. She put him in my arms and pinned a card to his blanket. The card said: HIS NAME IS DANIEL. DON'T LET THEM BRING HIM BACK HERE.\n\nShe said: 'Drive. Don't stop. Don't turn the radio on.'\n\nShe went back down. I watched the lights in the shaft go out floor by floor, like something was eating them.\n\nI drove. I did not turn the radio on. At the bottom of the mountain it turned itself on, and it was her voice, saying thank you.\n\nI did not stop.\n\nThe boy was placed with the county. I asked that his name be changed. I asked that nobody ever tell him where he came from.\n\nI am told the family is called Arlen.",
-    "title": "Sealed statement — Cpl. I. Duarte"
+    "text": "HELIX-9 TRANSPORT — SERVICE 02:30 — CONTAINMENT (STAFF ONLY)\n\nVoss, E. (Director)\nOkafor, T.\nSolace, M.  + D. (infant — see below)\nKowalczyk, J.\nMensah, A.\nFerreira, L.\nVarga, P.\nIto, K.\nNyberg, H.\nAchterberg, R.\nFofanah, K.\n\n(Operator's note:) D. should NOT be on this tram. Told the Director. She said Mira's taking him up at 02:40.\nIt's 02:30. — L. Cross",
+    "title": "Last service manifest"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "b",
+   "kind": "use",
+   "props": {
+    "p": "switch",
+    "prompt": "Throw the booth traction switch",
+    "seq": "trac",
+    "step": "2"
    },
    "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "e",
-   "kind": "note",
+   "kind": "item",
    "props": {
-    "text": "VAULT D — DIRECTOR\n\nCombination per Dr. Voss: 'It opens at the moment it all ends.'\n\n(Below, in Hale's hand:)\nThat's not a combination, Evelyn. That's a threat.\n\n(Below that, in hers:)\nIt's both, Marcus. Most things are.",
-    "title": "Taped to the Director's vault"
+    "id": "battery"
    },
    "sequence": -1,
    "lines": -1
   },
   {
-   "symbol": "g",
-   "kind": "ghost",
+   "symbol": "f",
+   "kind": "item",
    "props": {
-    "r": "9",
-    "text": "VAULT S\nHALE, M.  —  5 1 1 9"
+    "id": "tram_fuse"
    },
-   "sequence": -1,
+   "sequence": 15,
    "lines": -1
-  },
-  {
-   "symbol": "h",
-   "kind": "tape",
-   "props": {
-    "flag": "hale_truth",
-    "title": "Marcus Hale — last report"
-   },
-   "sequence": 13,
-   "lines": 15
-  },
-  {
-   "symbol": "j",
-   "kind": "radio",
-   "props": {
-    "f": "89.1",
-    "flag": "pell4",
-    "r": "12",
-    "title": "Pell — the stranger (4 of 4)"
-   },
-   "sequence": -1,
-   "lines": 16
   },
   {
    "symbol": "k",
    "kind": "item",
    "props": {
-    "id": "archive_key"
+    "id": "medkit"
    },
-   "sequence": 21,
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "m",
+   "kind": "ghost",
+   "props": {
+    "p": "shade",
+    "r": "6"
+   },
+   "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "n",
    "kind": "note",
    "props": {
-    "text": "HELIX-9 ARCHIVE — INDEX\n\nStacks A–E ........ project records 1991–1998\nStack A, row 3 .... voiceprint reels (staff copies)\nBox 19 ............ RUN 19 (empty — removed by order)\nVault S ........... security. Hale only.\nVault D ........... Director. Voss only.\n\nThe deep lift to the Aperture level runs from the east end of the stacks. It answers to the Director's keycard AND the Director's voice. Copies of her voiceprint are filed with the reels in Stack A for exactly this reason.\n(Hale objected. Hale was overruled.)\n\nThe archive keycard: the duty archivist keeps it in the stacks, 'somewhere sensible', which in practice means anywhere.",
-    "title": "Archive index card"
+    "text": "HELIX-9 TRANSPORT LINE\n\nLast service nightly: 02:30 — CONTAINMENT (staff only)\n\nTRACTION RESTORE: three switches, in the order on the operator's card.\n\n(The card is missing. Pencil on the wall where it used to be pinned:)\nCross took the card home AGAIN.\nJust ask him on the radio. He says it every night.",
+    "title": "Transport booth — procedures"
    },
    "sequence": -1,
    "lines": -1
   },
   {
-   "symbol": "r",
-   "kind": "item",
+   "symbol": "o",
+   "kind": "radio",
    "props": {
-    "id": "tape_reel"
+    "f": "89.1",
+    "flag": "c9_order",
+    "r": "16",
+    "title": "Transport, 1998"
    },
-   "sequence": 24,
+   "sequence": -1,
+   "lines": 16
+  },
+  {
+   "symbol": "p",
+   "kind": "use",
+   "props": {
+    "p": "switch",
+    "prompt": "Throw the platform traction switch",
+    "seq": "trac",
+    "step": "3"
+   },
+   "sequence": -1,
    "lines": -1
   },
   {
-   "symbol": "s",
-   "kind": "item",
+   "symbol": "q",
+   "kind": "use",
    "props": {
-    "id": "shutdown_key"
+    "fail": "Traction fuse holder. Empty. The depot office off the yard should keep spares.",
+    "need": "tram_fuse",
+    "p": "switch",
+    "prompt": "Fit the traction fuse"
    },
-   "sequence": 25,
+   "sequence": 17,
    "lines": -1
   },
   {
-   "symbol": "z",
+   "symbol": "x",
    "kind": "prop",
    "props": {
-    "block": "true",
-    "p": "shelf"
+    "p": "crate"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "y",
+   "kind": "use",
+   "props": {
+    "p": "switch",
+    "prompt": "Throw the yard traction switch",
+    "seq": "trac",
+    "step": "1"
    },
    "sequence": -1,
    "lines": -1
@@ -216,27 +199,71 @@
  ],
  "map": [
   "################################",
-  "#....#........G#......#........#",
-  "#.S..D...n.....#..h...#..T..s..#",
-  "#....#....L....#..L...#...L....#",
-  "#.L..#.......V.#......#........#",
-  "#....#..d...e..#......#.......W#",
-  "######D###########Y#######Q#####",
-  "#................g.............#",
-  "#.zzzz.zzzz.zzzz.zzzz.zzzz..H..#",
-  "#....P....j....Z........P.....U#",
-  "#.zzzz.zzzz.zzzz.zzzz.zzzz..L..M",
-  "#.....r......................J.#",
-  "#.zzzz.zzzz.zzzz.zzzz.zBzz.k...#",
-  "#H.......L..........L..........#",
+  "#nQ.V#.......L.......L..q...p..#",
+  "#.S..D...........R...m.........#",
+  "#b...#.........................#",
+  "#....#.........Y...............#",
+  "###D#######################D####",
+  "#..............................#",
+  "#..x...x......L.......x......o.#",
+  "#H...............Z.............#",
+  "#..e...x..............x...L....#",
+  "#..............................#",
+  "#........P...y.............P...#",
+  "################O###############",
+  "##############..L.....##########",
+  "##############.a...T..##########",
+  "##############.f...k..##########",
   "################################"
  ],
  "cellSize": 200.0,
  "placements": [
   {
-   "symbol": "G",
+   "symbol": "n",
    "cell": {
-    "x": 14,
+    "x": 1,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "Q",
+   "cell": {
+    "x": 2,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "V",
+   "cell": {
+    "x": 4,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 13,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 21,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "q",
+   "cell": {
+    "x": 24,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "p",
+   "cell": {
+    "x": 28,
     "y": 1
    }
   },
@@ -255,661 +282,210 @@
    }
   },
   {
-   "symbol": "n",
+   "symbol": "R",
    "cell": {
-    "x": 9,
+    "x": 17,
     "y": 2
    }
   },
   {
-   "symbol": "h",
+   "symbol": "m",
    "cell": {
-    "x": 18,
+    "x": 21,
     "y": 2
    }
   },
   {
-   "symbol": "T",
+   "symbol": "b",
    "cell": {
-    "x": 25,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "s",
-   "cell": {
-    "x": 28,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "L",
-   "cell": {
-    "x": 10,
+    "x": 1,
     "y": 3
    }
   },
   {
-   "symbol": "L",
+   "symbol": "Y",
    "cell": {
-    "x": 18,
-    "y": 3
-   }
-  },
-  {
-   "symbol": "L",
-   "cell": {
-    "x": 26,
-    "y": 3
-   }
-  },
-  {
-   "symbol": "L",
-   "cell": {
-    "x": 2,
+    "x": 15,
     "y": 4
    }
   },
   {
-   "symbol": "V",
+   "symbol": "D",
    "cell": {
-    "x": 13,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "d",
-   "cell": {
-    "x": 8,
-    "y": 5
-   }
-  },
-  {
-   "symbol": "e",
-   "cell": {
-    "x": 12,
-    "y": 5
-   }
-  },
-  {
-   "symbol": "W",
-   "cell": {
-    "x": 30,
+    "x": 3,
     "y": 5
    }
   },
   {
    "symbol": "D",
    "cell": {
-    "x": 6,
-    "y": 6
+    "x": 27,
+    "y": 5
    }
   },
   {
-   "symbol": "Y",
+   "symbol": "x",
    "cell": {
-    "x": 18,
-    "y": 6
-   }
-  },
-  {
-   "symbol": "Q",
-   "cell": {
-    "x": 26,
-    "y": 6
-   }
-  },
-  {
-   "symbol": "g",
-   "cell": {
-    "x": 17,
+    "x": 3,
     "y": 7
    }
   },
   {
-   "symbol": "z",
-   "cell": {
-    "x": 2,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 3,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 4,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 5,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
+   "symbol": "x",
    "cell": {
     "x": 7,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 8,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 9,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 10,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 12,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 13,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 14,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 15,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 17,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 18,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 19,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 20,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 22,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 23,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 24,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 25,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "H",
-   "cell": {
-    "x": 28,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "P",
-   "cell": {
-    "x": 5,
-    "y": 9
-   }
-  },
-  {
-   "symbol": "j",
-   "cell": {
-    "x": 10,
-    "y": 9
-   }
-  },
-  {
-   "symbol": "Z",
-   "cell": {
-    "x": 15,
-    "y": 9
-   }
-  },
-  {
-   "symbol": "P",
-   "cell": {
-    "x": 24,
-    "y": 9
-   }
-  },
-  {
-   "symbol": "U",
-   "cell": {
-    "x": 30,
-    "y": 9
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 2,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 3,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 4,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 5,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 7,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 8,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 9,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 10,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 12,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 13,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 14,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 15,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 17,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 18,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 19,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 20,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 22,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 23,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 24,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 25,
-    "y": 10
+    "y": 7
    }
   },
   {
    "symbol": "L",
    "cell": {
-    "x": 28,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "M",
-   "cell": {
-    "x": 31,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "r",
-   "cell": {
-    "x": 6,
-    "y": 11
-   }
-  },
-  {
-   "symbol": "J",
-   "cell": {
-    "x": 29,
-    "y": 11
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 2,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 3,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 4,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 5,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 7,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 8,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 9,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 10,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 12,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 13,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
     "x": 14,
-    "y": 12
+    "y": 7
    }
   },
   {
-   "symbol": "z",
-   "cell": {
-    "x": 15,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 17,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 18,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 19,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 20,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
+   "symbol": "x",
    "cell": {
     "x": 22,
-    "y": 12
+    "y": 7
    }
   },
   {
-   "symbol": "B",
+   "symbol": "o",
    "cell": {
-    "x": 23,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 24,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 25,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "k",
-   "cell": {
-    "x": 27,
-    "y": 12
+    "x": 29,
+    "y": 7
    }
   },
   {
    "symbol": "H",
    "cell": {
     "x": 1,
-    "y": 13
+    "y": 8
+   }
+  },
+  {
+   "symbol": "Z",
+   "cell": {
+    "x": 17,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "e",
+   "cell": {
+    "x": 3,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "x",
+   "cell": {
+    "x": 7,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "x",
+   "cell": {
+    "x": 22,
+    "y": 9
    }
   },
   {
    "symbol": "L",
+   "cell": {
+    "x": 26,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "P",
    "cell": {
     "x": 9,
-    "y": 13
+    "y": 11
+   }
+  },
+  {
+   "symbol": "y",
+   "cell": {
+    "x": 13,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "P",
+   "cell": {
+    "x": 27,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "O",
+   "cell": {
+    "x": 16,
+    "y": 12
    }
   },
   {
    "symbol": "L",
    "cell": {
-    "x": 20,
+    "x": 16,
     "y": 13
+   }
+  },
+  {
+   "symbol": "a",
+   "cell": {
+    "x": 15,
+    "y": 14
+   }
+  },
+  {
+   "symbol": "T",
+   "cell": {
+    "x": 19,
+    "y": 14
+   }
+  },
+  {
+   "symbol": "f",
+   "cell": {
+    "x": 15,
+    "y": 15
+   }
+  },
+  {
+   "symbol": "k",
+   "cell": {
+    "x": 19,
+    "y": 15
    }
   }
  ],
  "props": {
-  "ai": "[{\"at\":\"Z\",\"mode\":\"ambush\"}]",
-  "amb_db": "-30",
+  "ai": "[{\"at\":\"Z\",\"mode\":\"patrol\"}]",
+  "amb_db": "-28",
   "amb_loop": "hum",
   "face": "-90",
-  "music": "drone_b",
-  "pal": "archive"
+  "key": "9",
+  "music": "drone_a",
+  "pal": "transport"
  },
  "walkthrough": [
-  "n",
-  "[\"radio\",\"j\"]",
-  "[\"radio\",\"J\"]",
-  "d",
-  "e",
-  "Y",
-  "h",
+  "[\"radio\",\"o\"]",
   "Q",
-  "W",
+  "y",
+  "b",
+  "p",
+  "O",
+  "a",
   "T",
-  "s",
-  "B",
-  "k",
-  "r",
-  "U",
-  "M"
+  "f",
+  "q",
+  "R",
+  "Y"
  ],
  "sequences": [
   {
@@ -917,37 +493,23 @@
     {
      "command": "line",
      "args": [
-      "PA",
-      "Current time: zero two — forty-three."
+      "DANIEL",
+      "The transport line. Rails into the dark, and a tram that hasn't moved since nineteen ninety-eight."
      ],
-     "vo": "pa_f40e4bfbe4"
+     "vo": "daniel_7360461932"
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "The Archive. Every page this place ever printed, every tape it ever cut."
+      "Containment's at the end of the line. So is she."
      ],
-     "vo": "daniel_ba0c6f5b4a"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Hale kept a vault down here. So did she. If there's a truth in this mountain, it's on a shelf."
-     ],
-     "vo": "daniel_2bfabb2ecb"
-    },
-    {
-     "command": "toast",
-     "args": [
-      "It has learned how you hide and where you go. Now it waits for you."
-     ]
+     "vo": "daniel_5cee7d86df"
     },
     {
      "command": "obj",
      "args": [
-      "The deep lift needs the archive keycard and the Director's voiceprint. Read the index card. Look for the vaults."
+      "Restore traction power: three switches in the right order, and a traction fuse on the platform."
      ]
     }
    ]
@@ -955,162 +517,71 @@
   {
    "steps": [
     {
-     "command": "journal",
+     "command": "flag",
      "args": [
-      "Run 19 — operational order",
-      "RUN 19 — OPERATIONAL ORDER\nAuthorised: E. Voss, Director\nSecurity sign-off: REFUSED — M. Hale\n\nHale: 'I will not sign. There is a child on this level, and a thing on this channel that asks for him by a name he doesn't have yet. If you run it, Evelyn, run it without him.'\n\nVoss (pencil): 'Mira takes him up at 02:40. You have my word.'\n\nRun commenced: 02:40.\nNo record of the child leaving the level before 02:43."
-     ]
-    },
-    {
-     "command": "give",
-     "args": [
-      "battery"
-     ]
-    },
-    {
-     "command": "give",
-     "args": [
-      "medkit"
+      "c9_power"
      ]
     },
     {
      "command": "sfx",
      "args": [
-      "pickup",
-      "-6"
+      "power_up",
+      "2"
      ]
     },
     {
-     "command": "toast",
-     "args": [
-      "Taken: Power cell, Medkit"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "'Run it without him.' Hale tried. Hale was the only one who tried."
-     ],
-     "vo": "daniel_8ebd326e9c"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "PELL (1998)",
-      "Tunde. I asked him his name."
-     ],
-     "vo": "pell_f58e96354a"
-    },
-    {
-     "command": "line",
-     "args": [
-      "OKAFOR (1998)",
-      "And?"
-     ],
-     "vo": "okafor_8ff36896f8"
-    },
-    {
-     "command": "line",
-     "args": [
-      "PELL (1998)",
-      "He said Arlen. Then he said, 'Is anyone still there?' — and he wasn't. He just wasn't, Tunde. Like a station going off the air."
-     ],
-     "vo": "pell_5ab436dd3b"
-    },
-    {
-     "command": "line",
-     "args": [
-      "OKAFOR (1998)",
-      "...Forty-two."
-     ],
-     "vo": "okafor_01c02d3f49"
-    },
-    {
-     "command": "line",
-     "args": [
-      "PELL (1998)",
-      "What?"
-     ],
-     "vo": "pell_2342ed5242"
-    },
-    {
-     "command": "line",
-     "args": [
-      "OKAFOR (1998)",
-      "I've counted forty-two all night. Now I know who the extra one was."
-     ],
-     "vo": "okafor_570f864f28"
-    },
-    {
-     "command": "ach",
-     "args": [
-      "pell"
-     ]
-    },
-    {
-     "command": "journal",
-     "args": [
-      "The forty-second",
-      "In 1998, Jonah Pell followed a man in an orange jacket through HELIX-9 — the open-plan office, Lind's records, the Signal Room, the Archive. He asked the man his name. The man said Arlen.\n\nOkafor had counted forty-two people all night. The forty-second was me."
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "They could see me. All night, in nineteen ninety-eight, they could see me walking through their building."
-     ],
-     "vo": "daniel_bc59444c9c"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "cine",
+     "command": "lights",
      "args": [
       "true"
      ]
     },
     {
-     "command": "line",
+     "command": "shake",
      "args": [
-      "PA",
-      "Current time: zero two — forty-three."
-     ],
-     "vo": "pa_f40e4bfbe4"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Last stop. Whatever's at the bottom, it's been waiting since before I was born."
-     ],
-     "vo": "daniel_9dec41f21a"
-    },
-    {
-     "command": "ifnot",
-     "args": [
-      "shutdown_key"
-     ],
-     "then": 4,
-     "else": -1
-    },
-    {
-     "command": "fade",
-     "args": [
-      "true",
-      "1.5"
+      "0.3"
      ]
     },
     {
-     "command": "next",
-     "args": []
+     "command": "line",
+     "args": [
+      "PA",
+      "Traction restored. Next service: Containment. Staff only."
+     ],
+     "vo": "pa_4f1e0b1966"
+    },
+    {
+     "command": "checkpoint",
+     "args": [
+      "V"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "Board the tram on the platform."
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "if",
+     "args": [
+      "c9_fuse"
+     ],
+     "then": 3,
+     "else": 4
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "group",
+     "args": [
+      "power"
+     ]
     }
    ]
   },
@@ -1120,85 +591,15 @@
      "command": "line",
      "args": [
       "DANIEL",
-      "Her vault. I never opened her vault. Too late now."
+      "Switches are thrown, but the platform circuit's dead. The traction fuse holder's empty."
      ],
-     "vo": "daniel_c0ae5e4c5d"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Danny."
-     ],
-     "vo": "evelyn_7cfdad18d4"
+     "vo": "daniel_8357e014ab"
     },
     {
-     "command": "line",
+     "command": "obj",
      "args": [
-      "EVELYN (TAPE)",
-      "If you're hearing this, you found the vault. Which means you're grown, and you came back. Which means I failed at the one thing I asked of anyone. I asked them never to let you come back."
-     ],
-     "vo": "evelyn_234783e7d9"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "So I'll assume you're as stubborn as I am, and I'll say what I need to say."
-     ],
-     "vo": "evelyn_8a399ed91e"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "I'm sorry. I brought you down here because you slept. That's the truth. It's a small, selfish truth, and it's the worst thing I ever did."
-     ],
-     "vo": "evelyn_1ffb9200d6"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "It wants you because you were the first one who ever heard it without being afraid. You laughed at it. Nobody had ever laughed at it."
-     ],
-     "vo": "evelyn_4beba87fce"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "There's a key with this tape. It collapses the Aperture. Everything in the line goes silent — it, and everything that's left of us. If you turn it, we're gone. All of us. Mira too. That's all right. That's allowed."
-     ],
-     "vo": "evelyn_f0e703c3b1"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "But if you're braver than I was — if you've gathered our real voices, if you know who to trust — there is a third way. Don't open the door. Don't just close it. Answer it. Send us back down the line, all of us together. And don't do it alone."
-     ],
-     "vo": "evelyn_f83eda923f"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "It can't wear a choir. It can only wear the lonely."
-     ],
-     "vo": "evelyn_750e1c40d5"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Little light. Signal and answer. I love you. I've always loved you. Go home."
-     ],
-     "vo": "evelyn_95f73b9098"
+      "Find a traction fuse. The depot office is off the yard."
+     ]
     }
    ]
   },
@@ -1207,58 +608,17 @@
     {
      "command": "sfx",
      "args": [
-      "click",
-      "0"
+      "alarm",
+      "-10"
      ]
-    },
-    {
-     "command": "wait",
-     "args": [
-      "0.6"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (REEL)",
-      "Voss, Evelyn. Director. Authorise deep-lift descent."
-     ],
-     "vo": "evelyn_6e035a4f84"
-    },
-    {
-     "command": "line",
-     "args": [
-      "PA",
-      "Voiceprint accepted. Good evening, Doctor Voss."
-     ],
-     "vo": "pa_33b41b118b"
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "Her voice off a reel, opening a door for a stranger. That's exactly what it does."
+      "Wrong switch. The whole board dropped — and the yard heard it."
      ],
-     "vo": "daniel_b8fa09fbed"
-    },
-    {
-     "command": "flag",
-     "args": [
-      "c11_lift"
-     ]
-    },
-    {
-     "command": "listener",
-     "args": [
-      "seek",
-      "U"
-     ]
-    },
-    {
-     "command": "obj",
-     "args": [
-      "The deep lift is open. East end of the stacks."
-     ]
+     "vo": "daniel_1b9afbd0f8"
     }
    ]
   },
@@ -1269,7 +629,7 @@
      "args": [
       "mira_p1"
      ],
-     "then": 8,
+     "then": 7,
      "else": -1
     }
    ]
@@ -1281,7 +641,7 @@
      "args": [
       "mira_p2"
      ],
-     "then": 9,
+     "then": 8,
      "else": -1
     }
    ]
@@ -1293,7 +653,7 @@
      "args": [
       "mira_p3"
      ],
-     "then": 10,
+     "then": 9,
      "else": -1
     }
    ]
@@ -1305,7 +665,7 @@
      "args": [
       "mira_p4"
      ],
-     "then": 11,
+     "then": 10,
      "else": -1
     }
    ]
@@ -1317,7 +677,7 @@
      "args": [
       "mira_p5"
      ],
-     "then": 12,
+     "then": 11,
      "else": -1
     }
    ]
@@ -1347,16 +707,298 @@
   {
    "steps": [
     {
-     "command": "ach",
+     "command": "cine",
      "args": [
-      "hale"
+      "true"
      ]
     },
     {
-     "command": "listener",
+     "command": "music",
      "args": [
-      "seek",
-      "h"
+      ""
+     ]
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "96.1"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "glitch",
+      "-10"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Daniel? You're on the platform. I can hear the rails singing."
+     ],
+     "vo": "mira_3de2bd087f"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Tram's live. I'm coming down to you. Containment. Ten minutes."
+     ],
+     "vo": "daniel_2dc12d52d3"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Don't. Please. Not if Marcus sent you."
+     ],
+     "vo": "mira_54c0a534c0"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Nobody sent me. I'm coming because you're there."
+     ],
+     "vo": "daniel_3b31d8e2c0"
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1.5"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Can I tell you something stupid? There's a song. I hum it when I'm frightened. I've hummed it eleven thousand times down here."
+     ],
+     "vo": "mira_8787642b6a"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "I heard you. In the lift. I knew the tune."
+     ],
+     "vo": "daniel_d7895c9109"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "You couldn't. Evelyn wrote the words. Nobody alive knows them but me."
+     ],
+     "vo": "mira_310c201b97"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "(singing, barely) Little light, little light... hold the line through the night..."
+     ],
+     "vo": "mira_3a66590e64"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "(singing, without meaning to) ...if the dark calls your name, it is not me."
+     ],
+     "vo": "daniel_93b4f1c8b1"
+    },
+    {
+     "command": "wait",
+     "args": [
+      "2.5"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Where did you learn that?"
+     ],
+     "vo": "mira_78f1030762"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "I don't know. I've always known it. I sang it under the covers when I was small. My mum — the woman who raised me — said I came with it."
+     ],
+     "vo": "daniel_ce01ee1ffd"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Came with it."
+     ],
+     "vo": "mira_1def589b94"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Daniel. When's your birthday?"
+     ],
+     "vo": "mira_cecba0a28c"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Fourteenth of August."
+     ],
+     "vo": "daniel_88bd398663"
+    },
+    {
+     "command": "wait",
+     "args": [
+      "2"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "...Danny?"
+     ],
+     "vo": "mira_fab6136266"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "107.9"
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "0.6"
+     ]
+    },
+    {
+     "command": "look",
+     "args": [
+      "m",
+      "1.6"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "...Mira?"
+     ],
+     "vo": "daniel_feb0fc893b"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "I carried you up that lift. Two forty-four. You had your hand in my hair the whole way up and you never cried once."
+     ],
+     "vo": "mira_732fb67fa2"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "I gave you to Ines at the gate. I pinned your name to your blanket, and I told her: don't let them ever bring him back here."
+     ],
+     "vo": "mira_6285b5f6f3"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "And then I went back down for your mother."
+     ],
+     "vo": "mira_bae37e6509"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "My mother."
+     ],
+     "vo": "daniel_c67955caa3"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Evelyn. Evelyn Voss. You're her son, Danny. You're Evelyn's boy."
+     ],
+     "vo": "mira_1a10bd6275"
+    },
+    {
+     "command": "wait",
+     "args": [
+      "2"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "The file. The birthday. Subject D. I kept telling myself — I kept—"
+     ],
+     "vo": "daniel_069c757780"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Look at you. You got so old. You got so tall."
+     ],
+     "vo": "mira_3ba4123444"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "You haven't aged a day."
+     ],
+     "vo": "daniel_a8b869bfac"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "(a laugh that breaks) It's only been one night, Danny. It's only ever been one night."
+     ],
+     "vo": "mira_81ab8027a7"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "journal",
+     "args": [
+      "Mira",
+      "She carried me up the lift at 02:44 on the 17th of October 1998. She gave me to the gate guard, Ines Duarte, with my name pinned to my blanket. Then she went back down for my mother.\n\nMy mother was Dr. Evelyn Voss.\n\nAnd she sang it over the radio. The song. Evelyn never once let it go out over the air. Now it has."
+     ]
+    },
+    {
+     "command": "flag",
+     "args": [
+      "c9_reveal"
+     ]
+    },
+    {
+     "command": "flag",
+     "args": [
+      "lullaby_aired"
      ]
     },
     {
@@ -1370,38 +1012,16 @@
      "command": "sfx",
      "args": [
       "glitch",
-      "-4"
+      "0"
      ]
     },
     {
      "command": "line",
      "args": [
-      "HALE? (103.7 MHz)",
-      "Arlen. Don't waste time down there. The chamber. Get to the chamber."
+      "HALE (103.7 MHz)",
+      "Arlen. Get on the tram. Now. It heard every word of that, and it's coming for you."
      ],
-     "vo": "hale_61c65c6412"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Hale's dead. He died at two fifty-one, in nineteen ninety-eight. I just heard him say so."
-     ],
-     "vo": "daniel_507101e2e7"
-    },
-    {
-     "command": "wait",
-     "args": [
-      "2"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "LISTENER (DANIEL'S VOICE, 103.7 MHz)",
-      "Then who have you been talking to, Daniel?"
-     ],
-     "vo": "listener_70127cfc6d"
+     "vo": "hale_1207cb959a"
     },
     {
      "command": "radio_on",
@@ -1410,34 +1030,32 @@
      ]
     },
     {
-     "command": "line",
+     "command": "listener",
      "args": [
-      "DANIEL",
-      "You. It was always you. The uplink. The chamber. Everything 'Hale' wanted, you wanted."
-     ],
-     "vo": "daniel_7a075204a5"
+      "spawn",
+      "Z",
+      "hunt"
+     ]
     },
     {
-     "command": "line",
+     "command": "sfx",
      "args": [
-      "DANIEL",
-      "Do the opposite. Whatever it tells me — do the opposite."
-     ],
-     "vo": "daniel_b63c68d428"
+      "screech",
+      "4",
+      "1",
+      "Z"
+     ]
     },
     {
-     "command": "if",
+     "command": "cine",
      "args": [
-      "c6_told"
-     ],
-     "then": 14,
-     "else": -1
+      "false"
+     ]
     },
     {
-     "command": "journal",
+     "command": "obj",
      "args": [
-      "Hale",
-      "The Hale on 103.7 was never Hale. Marcus Hale died at 02:51 on 17 October 1998. His last order: if you hear me on the radio after tonight, it isn't me. Do the opposite.\n\nIt wanted the uplink fixed. It wants me at the chamber. It wants the Door open."
+      "Get on the tram!"
      ]
     }
    ]
@@ -1447,10 +1065,274 @@
     {
      "command": "line",
      "args": [
-      "DANIEL",
-      "And everything I told it, back in the tunnels — it kept every word."
+      "CROSS (TAPE)",
+      "Cross. Transport. I'm not supposed to keep a log, so this is a log."
      ],
-     "vo": "daniel_004a966092"
+     "vo": "cross_d8c50fa1bd"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CROSS (TAPE)",
+      "Took the Run Nineteen crew down at two-thirty. Eleven and a half, if you count the baby. I counted the baby."
+     ],
+     "vo": "cross_1f2f0fb19e"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CROSS (TAPE)",
+      "Mira had him in a sling, asleep. She saw me looking and said, 'Ten minutes, Lenny. I'm taking him up at two-forty. I promise.'"
+     ],
+     "vo": "cross_e40ad24df3"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CROSS (TAPE)",
+      "It's two forty-one. Nobody's come back up the line."
+     ],
+     "vo": "cross_679b535d7f"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "cine",
+     "args": [
+      "true"
+     ]
+    },
+    {
+     "command": "listener",
+     "args": [
+      "despawn"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "power_up",
+      "0"
+     ]
+    },
+    {
+     "command": "loop",
+     "args": [
+      "cine",
+      "tram",
+      "-6",
+      "0.8"
+     ]
+    },
+    {
+     "command": "shake",
+     "args": [
+      "0.4"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Go, go, go—"
+     ],
+     "vo": "daniel_7be486852e"
+    },
+    {
+     "command": "fade",
+     "args": [
+      "true",
+      "1"
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1"
+     ]
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "96.1"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Danny? Are you on it?"
+     ],
+     "vo": "mira_a1c9bd7b13"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "I'm on it. It's behind us. I think it's behind us."
+     ],
+     "vo": "daniel_f887cca255"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Talk to me. Keep talking. It's harder for it when you're not alone."
+     ],
+     "vo": "mira_cb689cad71"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "What do I talk about?"
+     ],
+     "vo": "daniel_d254dc9c08"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Anything. What you did. Who you turned into. I've wondered for eleven thousand nights."
+     ],
+     "vo": "mira_17ac3f9eb6"
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "metal",
+      "4",
+      "0.5"
+     ]
+    },
+    {
+     "command": "shake",
+     "args": [
+      "0.5"
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "step",
+      "2",
+      "0.5"
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "0.6"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "step",
+      "2",
+      "0.5"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "...There's something on the roof."
+     ],
+     "vo": "daniel_b498de160f"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Then keep talking. Don't stop. Don't let it have the quiet."
+     ],
+     "vo": "mira_ae8885fc80"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "I fix radios. I used to run rescue comms in the mountains. Then one night I listened to the wrong voice, and four people froze on Harrow Pass. So now I fix radios."
+     ],
+     "vo": "daniel_fdad26159c"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Whose voice?"
+     ],
+     "vo": "mira_63e4136f7c"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Mine."
+     ],
+     "vo": "daniel_4e6250665d"
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1.5"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "...Danny. That's what it does."
+     ],
+     "vo": "mira_7d7b0cba30"
+    },
+    {
+     "command": "shake",
+     "args": [
+      "0.5"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "metal",
+      "-2",
+      "0.6"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "We're slowing. Containment. We're here."
+     ],
+     "vo": "daniel_255d19f3a7"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "unloop",
+     "args": [
+      "cine"
+     ]
+    },
+    {
+     "command": "next",
+     "args": []
     }
    ]
   },
@@ -1459,204 +1341,96 @@
     {
      "command": "line",
      "args": [
-      "HALE (TAPE)",
-      "Hale. Two-fifty, seventeenth of October. This is my last report, so I'll make it a good one."
+      "DANIEL",
+      "Traction fuse. Big as a loaf of bread."
      ],
-     "vo": "hale_7111b2ba7f"
+     "vo": "daniel_12ce75a900"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "CROSS (1998)",
+      "Transport to control. Traction's dropped again. I'm restoring."
+     ],
+     "vo": "cross_88d021bb4c"
     },
     {
      "command": "line",
      "args": [
-      "HALE (TAPE)",
-      "At two forty-nine I sealed the containment bulkhead with twenty-three people behind it. Mira Solace looked at me through the glass while I did it. I want that on the record. I want somebody to know I saw her face."
+      "OKAFOR (1998)",
+      "Order, Lenny."
      ],
-     "vo": "hale_784cd1d453"
+     "vo": "okafor_8a0ace28c9"
     },
     {
      "command": "line",
      "args": [
-      "HALE (TAPE)",
-      "It didn't matter. It isn't behind the bulkhead. It's in the line. It's in every set in this mountain. I sealed twenty-three people in for nothing."
+      "CROSS (1998)",
+      "Yard, booth, platform. Same as every night. Yard, booth, platform. Why?"
      ],
-     "vo": "hale_859f0af29f"
+     "vo": "cross_d303eb6061"
     },
     {
      "command": "line",
      "args": [
-      "HALE (TAPE)",
-      "So here's my last order. It's for whoever finds this, whenever that is."
+      "OKAFOR (1998)",
+      "Because something's been saying it to me in your voice all night, and I wanted to hear the real one."
      ],
-     "vo": "hale_418478e021"
+     "vo": "okafor_f38a9f7021"
     },
     {
      "command": "line",
      "args": [
-      "HALE (TAPE)",
-      "If you hear me on the radio after tonight — it isn't me. I'm dead. I'm dead at two fifty-one, and I've made my peace with it."
+      "DANIEL",
+      "Yard. Booth. Platform."
      ],
-     "vo": "hale_d1ebbd38d5"
-    },
+     "vo": "daniel_ce399cb0c0"
+    }
+   ]
+  },
+  {
+   "steps": [
     {
-     "command": "line",
+     "command": "flag",
      "args": [
-      "HALE (TAPE)",
-      "Whatever I tell you on that channel, do the opposite. If I tell you to open a door, you leave it shut. If I tell you to switch something on, you cut the cable."
-     ],
-     "vo": "hale_d7eb4dd861"
-    },
-    {
-     "command": "line",
-     "args": [
-      "HALE (TAPE)",
-      "Kate, if this ever finds you: I kept my word as long as I could."
-     ],
-     "vo": "hale_8c9576e361"
+      "c9_fuse"
+     ]
     },
     {
      "command": "sfx",
      "args": [
-      "clicks",
+      "beep",
       "-6"
      ]
     },
     {
      "command": "line",
      "args": [
-      "HALE (TAPE)",
-      "...It's here. It's using my voice in the corridor. Sounds just like me. Funny. I never liked my voice."
-     ],
-     "vo": "hale_3735bf6526"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "PELL (1998)",
-      "I followed him down to the Archive. He's in the stacks, looking for Box nineteen."
-     ],
-     "vo": "pell_04e5e6587d"
-    },
-    {
-     "command": "line",
-     "args": [
-      "OKAFOR (1998)",
-      "Jonah. Come back up. Please."
-     ],
-     "vo": "okafor_be73fc2713"
-    },
-    {
-     "command": "line",
-     "args": [
-      "PELL (1998)",
-      "He has her eyes, Tunde. The Director's. That same way of standing still when he listens."
-     ],
-     "vo": "pell_cfb325da4a"
-    },
-    {
-     "command": "line",
-     "args": [
       "DANIEL",
-      "Her eyes."
+      "Fuse is in."
      ],
-     "vo": "daniel_19d869e984"
+     "vo": "daniel_46d466a309"
     },
     {
      "command": "if",
      "args": [
-      "pell1"
-     ],
-     "then": 17,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "pell2"
+      "solved_trac"
      ],
      "then": 18,
-     "else": -1
+     "else": 19
     }
    ]
   },
   {
    "steps": [
     {
-     "command": "if",
+     "command": "group",
      "args": [
-      "pell3"
-     ],
-     "then": 19,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "pell4"
-     ],
-     "then": 20,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "flag",
-     "args": [
-      "pell_all"
-     ]
-    },
-    {
-     "command": "toast",
-     "args": [
-      "That's all four of Pell's calls. Something else is waiting on 89.1, down in the Archive."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Archive keycard. 'Somewhere sensible.' Under a box of 1994 payroll."
-     ],
-     "vo": "daniel_70806916e0"
-    },
-    {
-     "command": "checkpoint",
-     "args": [
-      "V"
-     ]
-    },
-    {
-     "command": "if",
-     "args": [
-      "u:c11_r1"
-     ],
-     "then": 22,
-     "else": 23
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "obj",
-     "args": [
-      "Keycard and voiceprint. The deep-lift control is at the east end of the stacks."
+      "power"
      ]
     }
    ]
@@ -1666,45 +1440,8 @@
     {
      "command": "obj",
      "args": [
-      "The deep lift also wants the Director's voice. The index card says Stack A."
+      "Fuse is in. Now the traction switches: the order is on the operator's channel."
      ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "A reel. 'VOSS, E. — VOICEPRINT — DO NOT LOAN.' Her voice, on a spool, in a box."
-     ],
-     "vo": "daniel_4af4a84da3"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "flag",
-     "args": [
-      "shutdown_key"
-     ]
-    },
-    {
-     "command": "journal",
-     "args": [
-      "The shutdown key",
-      "Evelyn's key. It collapses the Aperture: everything in the line goes silent for ever. It — and everything that's left of them. Mira too.\n\nOr: the third way. Don't open it. Don't just close it. Answer it — with their real voices, all together, and not alone."
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "A key. Brass, warm, like somebody's been holding it for twenty-eight years."
-     ],
-     "vo": "daniel_31d9fd1b03"
     }
    ]
   }

@@ -13,20 +13,23 @@ project must never be edited by hand where these files are the source.
 | chapter_05 | THE VOICES | 51 | 4 | 2 | 1 | 4 | 5 | 2 | 0 | 2 | 2 | 22 | 15 |
 | chapter_06 | NO WAY BACK | 41 | 3 | 1 | 2 | 2 | 4 | 3 | 4 | 1 | 1 | 20 | 14 |
 | chapter_07 | THE SIGNAL ROOM | 50 | 4 | 1 | 4 | 2 | 4 | 2 | 0 | 0 | 1 | 21 | 17 |
-| chapter_08 | THE ECHO PROJECT | 46 | 5 | 2 | 3 | 1 | 10 | 6 | 2 | 2 | 2 | 28 | 34 |
-| chapter_09 | DEAD LINE | 55 | 3 | 1 | 1 | 3 | 5 | 1 | 1 | 1 | 3 | 20 | 12 |
-| chapter_10 | WHAT LISTENS | 38 | 2 | 1 | 1 | 1 | 2 | 4 | 1 | 1 | 0 | 20 | 10 |
-| chapter_11 | EVERY VOICE EVER LOST | 47 | 4 | 2 | 2 | 3 | 2 | 3 | 2 | 0 | 0 | 26 | 16 |
-| chapter_12 | 02:43 | 37 | 0 | 0 | 1 | 0 | 5 | 1 | 1 | 1 | 1 | 23 | 7 |
-| chapter_13 | THE LAST TRANSMISSION | 16 | 1 | 0 | 0 | 0 | 1 | 0 | 3 | 0 | 0 | 8 | 3 |
-| ending_A | ENDING A | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 2 | 0 |
+| chapter_08 | NORTHLINE | 62 | 3 | 1 | 2 | 2 | 4 | 1 | 1 | 0 | 3 | 22 | 14 |
+| chapter_09 | THE ECHO PROJECT | 46 | 5 | 2 | 3 | 1 | 10 | 6 | 2 | 2 | 2 | 28 | 34 |
+| chapter_10 | THE FORECAST DESK | 31 | 7 | 1 | 1 | 3 | 1 | 2 | 1 | 0 | 0 | 10 | 14 |
+| chapter_11 | DEAD LINE | 55 | 3 | 1 | 1 | 3 | 5 | 1 | 1 | 1 | 3 | 20 | 12 |
+| chapter_12 | WHAT LISTENS | 38 | 2 | 1 | 1 | 1 | 2 | 4 | 1 | 1 | 0 | 20 | 10 |
+| chapter_13 | EVERY VOICE EVER LOST | 47 | 4 | 2 | 2 | 3 | 2 | 3 | 2 | 0 | 0 | 26 | 16 |
+| chapter_14 | UNDELIVERED | 43 | 5 | 1 | 1 | 2 | 3 | 1 | 1 | 0 | 3 | 17 | 13 |
+| chapter_15 | 02:43 | 38 | 0 | 0 | 1 | 0 | 5 | 1 | 1 | 1 | 1 | 24 | 7 |
+| chapter_16 | THE LAST TRANSMISSION | 16 | 1 | 0 | 0 | 0 | 1 | 0 | 3 | 0 | 0 | 8 | 3 |
+| ending_A | ENDING A | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 3 | 0 |
 | ending_B | ENDING B | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 2 | 0 |
 | ending_C | ENDING C | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 4 | 0 |
-| ending_D | ENDING D | 30 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 4 | 0 |
-| **total** | | **640** | **48** | **14** | **24** | **33** | **44** | **42** | **29** | **15** | **10** | **285** | **179** |
+| ending_D | ENDING D | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 9 | 0 |
+| **total** | | **782** | **63** | **17** | **28** | **40** | **52** | **46** | **32** | **15** | **16** | **341** | **220** |
 
-**Voice-over parity:** 640 lines in `docs/vo/vo_script.csv`, 640 spoken lines in the converted data; missing 0, extra 0.
+**Voice-over parity:** 782 lines in `docs/vo/vo_script.csv`, 782 spoken lines in the converted data; missing 0, extra 0.
 
-Also converted: 18 item types, 18 achievements, 29 credit entries, 14 chapter titles.
+Also converted: 19 item types, 18 achievements, 29 credit entries, 17 chapter titles.
 
 **The Listener's mimicry** (`listener_mimicry.json`): 5 lines it speaks in other people's voices while stalking, plus 4 New Game+ lines keyed to the previous ending. They are defined in the Godot AI script, not in the story data, so the Godot voice-over script does not list them either: **9 more lines to record** (same actors, the 'wearing this voice' direction).

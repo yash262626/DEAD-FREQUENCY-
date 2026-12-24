@@ -290,6 +290,7 @@
   "ext_mode": "night",
   "exterior": "true",
   "h": "7.5",
+  "key": "14",
   "music": "",
   "pal": "chamber"
  },
@@ -451,6 +452,14 @@
      "vo": "daniel_a9407ce367"
     },
     {
+     "command": "if",
+     "args": [
+      "c14_kept"
+     ],
+     "then": 1,
+     "else": -1
+    },
+    {
      "command": "line",
      "args": [
       "DANIEL (LATER)",
@@ -484,7 +493,7 @@
      "args": [
       "ngp"
      ],
-     "then": 1,
+     "then": 2,
      "else": -1
     },
     {
@@ -504,6 +513,18 @@
     {
      "command": "credits",
      "args": []
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL (LATER)",
+      "In the spring I drove to Halden. Corner House. The door is still blue. I put a letter through it, twenty-eight years late, and I didn't knock."
+     ],
+     "vo": "daniel_1645bbe5b6"
     }
    ]
   },

@@ -12,12 +12,15 @@
 | 05 | THE VOICES | Power station | Patrol → first chase | Breaker order from a 1998 echo, noise masking |
 | 06 | NO WAY BACK | Flood tunnels | Patrol in water (louder steps) | Valves readable only on 107.9 |
 | 07 | THE SIGNAL ROOM | Communications centre | Patrol | Numbers station 99.7, feed-horn alignment, uplink |
-| 08 | THE ECHO PROJECT | Research labs | Scripted forecasts | 101.3 forecasts that come true |
-| 09 | DEAD LINE | Transport line | Patrol → chase to the tram | Switch order, the Mira revelation |
-| 10 | WHAT LISTENS | Containment | Invisible stalker (107.9 only) | Bulkhead choice (trust) |
-| 11 | EVERY VOICE EVER LOST | Archive | Ambush (uses learned habits) | Vault codes, Hale's last tape, shutdown key |
-| 12 | 02:43 | Aperture ring | Patrol → blind listener | Three emitters, silent approach |
-| 13 | THE LAST TRANSMISSION | The Door | — | Final choice → four endings |
+| 08 | NORTHLINE | Uplink relay gallery | Patrol once a question goes out on the line | Line-tap question (what was never said on a radio), Rack B fuses |
+| 09 | THE ECHO PROJECT | Research labs | Scripted forecasts | 101.3 forecasts that come true |
+| 10 | THE FORECAST DESK | Directorate floor | Patrol after the key's bell (101.3 warns first) | Duty teletype, the Colonel's office, transit code from a forecast |
+| 11 | DEAD LINE | Transport line | Patrol → chase to the tram | Switch order, the Mira revelation |
+| 12 | WHAT LISTENS | Containment | Invisible stalker (107.9 only) | Bulkhead choice (trust) |
+| 13 | EVERY VOICE EVER LOST | Archive | Ambush (uses learned habits) | Vault codes, Hale's last tape, shutdown key |
+| 14 | UNDELIVERED | Holding — deep-lift stop B | Patrol from the start | Brake, pin, call (1998 echo); read the letter on air or carry it out |
+| 15 | 02:43 | Aperture ring | Patrol → blind listener | Three emitters, silent approach |
+| 16 | THE LAST TRANSMISSION | The Door | — | Final choice → four endings |
 
 ---
 
@@ -307,13 +310,13 @@ The Communications Centre. A numbers station on 99.7 and a 1998 echo give the st
 **Objectives (in order shown to the player)**
 
 1. Bring the uplink online: align the feed horns and find a tuning crystal.
-1. The research labs are through the door at the east end of the corridor.
+1. The relay gallery — and the labs past it — are through the door at the east end of the corridor.
 1. Fit a tuning crystal and bring the uplink online in the Signal Room.
 
 **Puzzles & gates**
 
 - Keypad `STOREROOM — CODE` — code **7225**
-- Door gated by story state `c7_uplink` — “Research labs. Locked down until comms report in. Fine. Comms will report in.”
+- Door gated by story state `c7_uplink` — “Relay gallery, then the labs. Locked down until comms report in. Fine. Comms will report in.”
 - “Bring the uplink online” — needs **Tuning crystal**
 - Hidden carrier **99.7 MHz** — “99.7 — numbers”
 - Hidden carrier **104.4 MHz** — “104.4 — Rami's last broadcast”
@@ -340,7 +343,42 @@ The Communications Centre. A numbers station on 99.7 and a 1998 echo give the st
 
 ---
 
-## CHAPTER 08 — THE ECHO PROJECT
+## CHAPTER 08 — NORTHLINE
+
+*SUBLEVEL 4 — UPLINK RELAY GALLERY*
+
+The uplink relay gallery. Every Kessler line now arrives twice — once on the buried hardline, once on the dish path the Listener rode out on. A 1998 echo teaches the test: ask something only ever said face to face. Daniel asks what Kessler told him the day he hired him; the copy can only say 'Four hours, Danny.' He cuts the dish path and tells Kessler never to listen alone. Outside it is day ten.
+
+**Objectives (in order shown to the player)**
+
+1. Two Kesslers on one line. Find out which is real: the Directorate's line-tap room is next door.
+1. Cut the dish path: pull the three Rack B fuses in the relay gallery.
+1. The research labs are through the east door of the lower gallery.
+
+**Puzzles & gates**
+
+- Door gated by story state `c8_clean` — “Research labs. The lock's slaved to the uplink, and the uplink is still doubled. Not yet.”
+- 107.9-only writing: “IT CAN'T SAY / WHAT IT NEVER HEARD”
+
+**Discoveries**
+
+- Document — Line tap — liaison traffic
+- Tape — Line tap — operator log, 16 Oct 1998
+- Item — Power cell
+- Transmission 89.1 MHz — Okafor — 'something she only said to your face'
+- Transmission 101.3 MHz — Forecast — the depot yard
+- Document — Taped inside a rack door
+- Item — Medkit
+- Document — Standing Order 11
+
+**The Listener** — patrol from `P` once `c8_awake`
+
+**Saves** — automatic at chapter start and at story checkpoints; 1 emergency-log terminal(s) for manual saves.
+
+
+---
+
+## CHAPTER 09 — THE ECHO PROJECT
 
 *SUBLEVEL 5 — RESEARCH*
 
@@ -351,7 +389,7 @@ The research labs. The 1996 Project ECHO briefing: the Aperture was never a rece
 1. Find out what HELIX-9 was for. Then find a way through to the transport line.
 1. Hide. Now.
 1. Find a way out: the transport exit needs a research keycard, and the lab lockdown lifted at the release console.
-1. The transport line is through the door at the east end of the south corridor.
+1. The way down to the transport line is through the door at the east end of the south corridor.
 1. A hidden door under the cold room. Whatever the Directorate kept down here, it's behind it.
 1. Lockdown's lifted and you have the keycard. The transport line is at the east end of the south corridor.
 1. Lockdown's lifted. Now the research keycard — try the cold room off the south corridor.
@@ -393,7 +431,49 @@ The research labs. The 1996 Project ECHO briefing: the Aperture was never a rece
 
 ---
 
-## CHAPTER 09 — DEAD LINE
+## CHAPTER 10 — THE FORECAST DESK
+
+*SUBLEVEL 5 — DIRECTORATE FLOOR*
+
+The Directorate's own floor. The Forecast Bureau filed everything 101.3 said and made sure it came true. Contingency Order 98/16: if Subject D ever left, place him 'with a family named Arlen'. The transit code comes from a 1998 transcript of Daniel reading that same code in 2026. The post censor held every letter in or out for a year. Daniel stops at the edge of the truth: not yet.
+
+**Objectives (in order shown to the player)**
+
+1. Get through the Directorate floor to the transport line. The transit door is at the end of the south corridor.
+1. The Colonel took today's transcript. His office is off the east side of the pool. Find his key.
+1. Hide.
+1. The Colonel's office is off the east side of the transcription pool.
+1. Transit door: 4196. It's at the end of the south corridor.
+
+**Puzzles & gates**
+
+- Door locked by item — needs **The Colonel's office key**
+- Keypad `TRANSIT — DAILY CODE (ORDER 14)` — code **4196**
+- 107.9-only writing: “THEY CHOSE / YOUR NAME”
+
+**Discoveries**
+
+- Document — Echo shelf — site survey
+- Document — Order 14
+- Document — The liaison's desk
+- Document — Contingency Order 98/16
+- Tape — The Colonel — Forecast Bureau, 16 Oct 1998
+- Transmission 101.3 MHz — Forecast — the bell
+- Item — The Colonel's office key
+- Item — Medkit
+- Document — Directorate floor — visitor log
+- Document — Post censor — standing instruction
+- Item — Power cell
+- Document — Forecast transcript — 17 Oct 1998, sheet 1
+
+**The Listener** — patrol from `Y` once `c10_loose`
+
+**Saves** — automatic at chapter start and at story checkpoints; 1 emergency-log terminal(s) for manual saves.
+
+
+---
+
+## CHAPTER 11 — DEAD LINE
 
 *SUBLEVEL 5 — TRANSPORT LINE*
 
@@ -430,7 +510,7 @@ The transport line. Mira sings the first line of the lullaby; Daniel finishes it
 
 ---
 
-## CHAPTER 10 — WHAT LISTENS
+## CHAPTER 12 — WHAT LISTENS
 
 *SUBLEVEL 6 — CONTAINMENT*
 
@@ -464,7 +544,7 @@ Containment. The Listener is invisible here except on 107.9. At the bulkhead, tw
 
 ---
 
-## CHAPTER 11 — EVERY VOICE EVER LOST
+## CHAPTER 13 — EVERY VOICE EVER LOST
 
 *SUBLEVEL 7 — THE ARCHIVE*
 
@@ -507,7 +587,45 @@ The Archive. Ines Duarte's sealed statement explains how a baby called Daniel le
 
 ---
 
-## CHAPTER 12 — 02:43
+## CHAPTER 14 — UNDELIVERED
+
+*SUBLEVEL 7 — HOLDING (DEEP LIFT, STOP B)*
+
+The deep lift stops at Holding, stop B. A 1998 echo of Mira gives the restart order. In the held post: Kate Hale asking her father to come home for Christmas, fifty-four letters from Adaeze Okafor, Jonah Pell telling his mother he will never answer her voice. Mira asks for Adaeze's letter on the air so she can tell Tunde: read it, and the Listener keeps the words; keep it, and carry it home to Halden by hand.
+
+**Objectives (in order shown to the player)**
+
+1. Get the deep lift moving. The machine room is through the sorting office, east.
+1. Get the deep lift moving. The machine room is east of the sorting office.
+1. Bag nine — Okafor. Somewhere in the holding cages.
+1. The lift is waiting at the landing, west.
+
+**Puzzles & gates**
+
+- Door gated by story state `c14_post_done` — “The deep lift. Not yet.”
+- 107.9-only writing: “BAG NINE / FOR TUNDE”
+- Ordered switches `lift` — correct order: Release the car brake → Pull the counterweight pin → Call the lift car (a mistake resets the board and makes noise)
+
+**Discoveries**
+
+- Document — A birthday card, held
+- Tape — Holding clerk — bag nine
+- Document — Bag nine — A. Okafor to T. Okafor
+- Item — Power cell
+- Transmission 89.1 MHz — Mira, 02:49 — stop B
+- Document — Bag four — K. Hale to M. Hale
+- Item — Medkit
+- Document — Bag seven — J. Pell to his mother
+- Document — Holding — post register
+
+**The Listener** — patrol from `P`
+
+**Saves** — automatic at chapter start and at story checkpoints; 1 emergency-log terminal(s) for manual saves.
+
+
+---
+
+## CHAPTER 15 — 02:43
 
 *THE APERTURE LEVEL*
 
@@ -535,7 +653,7 @@ The Aperture ring. Three emitters replay the last eight minutes of 1998. At the 
 
 ---
 
-## CHAPTER 13 — THE LAST TRANSMISSION
+## CHAPTER 16 — THE LAST TRANSMISSION
 
 *OCTOBER 17 — 02:43*
 

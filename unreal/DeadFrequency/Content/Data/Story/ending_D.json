@@ -290,6 +290,7 @@
   "ext_mode": "dawn",
   "exterior": "true",
   "h": "7.5",
+  "key": "14",
   "music": "",
   "pal": "chamber"
  },
@@ -628,6 +629,30 @@
      "vo": "daniel_f24dfc9a3b"
     },
     {
+     "command": "if",
+     "args": [
+      "c14_kept"
+     ],
+     "then": 3,
+     "else": -1
+    },
+    {
+     "command": "if",
+     "args": [
+      "c14_aired"
+     ],
+     "then": 4,
+     "else": -1
+    },
+    {
+     "command": "if",
+     "args": [
+      "c14_kate"
+     ],
+     "then": 5,
+     "else": -1
+    },
+    {
      "command": "line",
      "args": [
       "DANIEL (LATER)",
@@ -671,7 +696,7 @@
      "args": [
       "ngp"
      ],
-     "then": 3,
+     "then": 8,
      "else": -1
     },
     {
@@ -723,6 +748,66 @@
       "Every page."
      ],
      "vo": "daniel_c15b1712c1"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL (LATER)",
+      "I took a letter to Corner House, the blue door. Adaeze Okafor read it on the step. Then she asked me in, and counted us."
+     ],
+     "vo": "daniel_93819fbad4"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL (LATER)",
+      "Mira told Tunde the post came. Once, on 89.1, I heard him laugh."
+     ],
+     "vo": "daniel_6415318b37"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "if",
+     "args": [
+      "u:c4_h1"
+     ],
+     "then": 6,
+     "else": 7
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL (LATER)",
+      "I found Kate Hale, too. I gave her the letter her father never sent, and the one she wrote him that he never got. She read them both standing up."
+     ],
+     "vo": "daniel_a2ad6b14cc"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL (LATER)",
+      "I found Kate Hale, too, and gave her back the letter she wrote her father in 1998. She read it standing up."
+     ],
+     "vo": "daniel_e6a68d77a1"
     }
    ]
   },

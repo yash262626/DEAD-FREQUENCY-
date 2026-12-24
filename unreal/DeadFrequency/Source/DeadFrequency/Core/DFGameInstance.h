@@ -21,7 +21,7 @@ class DEADFREQUENCY_API UDFGameInstance : public UGameInstance
 	GENERATED_BODY()
 
 public:
-	static constexpr int32 LastChapter = 13;
+	static constexpr int32 LastChapter = 16;
 	/** The Godot Story.SLICE_N. */
 	static constexpr int32 SliceChapter = 99;
 

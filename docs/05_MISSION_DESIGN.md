@@ -133,9 +133,28 @@
 16. Interaction — “Bring the uplink online”
 17. Door
 
-**Mission objectives**: Bring the uplink online: align the feed horns and find a tuning crystal. → The research labs are through the door at the east end of the corridor. → Fit a tuning crystal and bring the uplink online in the Signal Room.
+**Mission objectives**: Bring the uplink online: align the feed horns and find a tuning crystal. → The relay gallery — and the labs past it — are through the door at the east end of the corridor. → Fit a tuning crystal and bring the uplink online in the Signal Room.
 
-## CHAPTER 08 — THE ECHO PROJECT
+## CHAPTER 08 — NORTHLINE
+
+1. Document — “Standing Order 11”
+2. Tune **89.1 MHz** near the source and face it — Okafor — 'something she only said to your face'
+3. Tape — “Line tap — operator log, 16 Oct 1998”
+4. Document — “Taped inside a rack door”
+5. Tune **101.3 MHz** near the source and face it — Forecast — the depot yard
+6. Pickup — Power cell
+7. *(choice for the next decision: option 3)*
+8. Interaction — “Line-tap headset — ask Northline a question”
+9. *(choice for the next decision: option 1)*
+10. Interaction — “Pull a Rack B fuse”
+11. Interaction — “Pull a Rack B fuse”
+12. Interaction — “Pull a Rack B fuse”
+13. Pickup — Medkit
+14. Door
+
+**Mission objectives**: Two Kesslers on one line. Find out which is real: the Directorate's line-tap room is next door. → Cut the dish path: pull the three Rack B fuses in the relay gallery. → The research labs are through the east door of the lower gallery.
+
+## CHAPTER 09 — THE ECHO PROJECT
 
 1. Interaction — “Play the briefing reel”
 2. Trigger `1`
@@ -172,9 +191,28 @@
 33. Door
 34. Door
 
-**Mission objectives**: Find out what HELIX-9 was for. Then find a way through to the transport line. → Hide. Now. → Find a way out: the transport exit needs a research keycard, and the lab lockdown lifted at the release console. → The transport line is through the door at the east end of the south corridor. → A hidden door under the cold room. Whatever the Directorate kept down here, it's behind it. → Lockdown's lifted and you have the keycard. The transport line is at the east end of the south corridor. → Lockdown's lifted. Now the research keycard — try the cold room off the south corridor. → The annex's inner door has power.
+**Mission objectives**: Find out what HELIX-9 was for. Then find a way through to the transport line. → Hide. Now. → Find a way out: the transport exit needs a research keycard, and the lab lockdown lifted at the release console. → The way down to the transport line is through the door at the east end of the south corridor. → A hidden door under the cold room. Whatever the Directorate kept down here, it's behind it. → Lockdown's lifted and you have the keycard. The transport line is at the east end of the south corridor. → Lockdown's lifted. Now the research keycard — try the cold room off the south corridor. → The annex's inner door has power.
 
-## CHAPTER 09 — DEAD LINE
+## CHAPTER 10 — THE FORECAST DESK
+
+1. Document — “Directorate floor — visitor log”
+2. Document — “Echo shelf — site survey”
+3. Tune **101.3 MHz** near the source and face it — Forecast — the bell
+4. Interaction — “Read the duty teletype”
+5. Document — “Post censor — standing instruction”
+6. Pickup — Power cell
+7. Pickup — Medkit
+8. Pickup — The Colonel's office key
+9. Door
+10. Tape — “The Colonel — Forecast Bureau, 16 Oct 1998”
+11. Document — “Contingency Order 98/16”
+12. Document — “Forecast transcript — 17 Oct 1998, sheet 1”
+13. Document — “Order 14”
+14. Door (code 4196)
+
+**Mission objectives**: Get through the Directorate floor to the transport line. The transit door is at the end of the south corridor. → The Colonel took today's transcript. His office is off the east side of the pool. Find his key. → Hide. → The Colonel's office is off the east side of the transcription pool. → Transit door: 4196. It's at the end of the south corridor.
+
+## CHAPTER 11 — DEAD LINE
 
 1. Tune **89.1 MHz** near the source and face it — Transport, 1998
 2. Document — “Mira's notebook — page 4 of 5”
@@ -191,7 +229,7 @@
 
 **Mission objectives**: Restore traction power: three switches in the right order, and a traction fuse on the platform. → Fuse is in. Now the traction switches: the order is on the operator's channel. → Get on the tram! → Board the tram on the platform. → Find a traction fuse. The depot office is off the yard.
 
-## CHAPTER 10 — WHAT LISTENS
+## CHAPTER 12 — WHAT LISTENS
 
 1. Tape — “Dr. Voss — the rule”
 2. Trigger `1`
@@ -206,7 +244,7 @@
 
 **Mission objectives**: Find the containment bulkhead. → The bulkhead. Someone is behind it. The console is in the middle of the hall. → Decide. The bulkhead release is beside the intercom. → The archive lift is past the security post, south of the hall.
 
-## CHAPTER 11 — EVERY VOICE EVER LOST
+## CHAPTER 13 — EVERY VOICE EVER LOST
 
 1. Document — “Archive index card”
 2. Tune **89.1 MHz** near the source and face it — Pell — the stranger (4 of 4)
@@ -227,7 +265,25 @@
 
 **Mission objectives**: The deep lift needs the archive keycard and the Director's voiceprint. Read the index card. Look for the vaults. → Keycard and voiceprint. The deep-lift control is at the east end of the stacks. → The deep lift also wants the Director's voice. The index card says Stack A. → The deep lift is open. East end of the stacks.
 
-## CHAPTER 12 — 02:43
+## CHAPTER 14 — UNDELIVERED
+
+1. Tape — “Holding clerk — bag nine”
+2. Document — “Bag seven — J. Pell to his mother”
+3. Document — “Holding — post register”
+4. Tune **89.1 MHz** near the source and face it — Mira, 02:49 — stop B
+5. Interaction — “Release the car brake”
+6. Interaction — “Pull the counterweight pin”
+7. Interaction — “Call the lift car”
+8. Document — “Bag four — K. Hale to M. Hale”
+9. *(choice for the next decision: option 2)*
+10. Document — “Bag nine — A. Okafor to T. Okafor”
+11. Pickup — Power cell
+12. Pickup — Medkit
+13. Door
+
+**Mission objectives**: Get the deep lift moving. The machine room is through the sorting office, east. → Get the deep lift moving. The machine room is east of the sorting office. → Bag nine — Okafor. Somewhere in the holding cages. → The lift is waiting at the landing, west.
+
+## CHAPTER 15 — 02:43
 
 1. Interaction — “Start the west emitter”
 2. Interaction — “Start the east emitter”
@@ -239,7 +295,7 @@
 
 **Mission objectives**: Start the three emitters around the ring. → Get past it to the inner seal at the north wall. Silently. → The chamber door on the south side of the ring is open.
 
-## CHAPTER 13 — THE LAST TRANSMISSION
+## CHAPTER 16 — THE LAST TRANSMISSION
 
 1. *(choice for the next decision: option 3)*
 2. Document — “Mira's notebook — the last page”

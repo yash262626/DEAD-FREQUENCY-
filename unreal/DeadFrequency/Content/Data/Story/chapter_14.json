@@ -1,0 +1,1313 @@
+{
+ "number": 14,
+ "title": "UNDELIVERED",
+ "subtitle": "SUBLEVEL 7 — HOLDING (DEEP LIFT, STOP B)",
+ "preSequence": -1,
+ "startSequence": 0,
+ "resumeSequence": -1,
+ "groups": {
+  "lift": 1,
+  "lift_fail": 4,
+  "post": 5
+ },
+ "legend": [
+  {
+   "symbol": "1",
+   "kind": "use",
+   "props": {
+    "p": "breaker",
+    "prompt": "Release the car brake",
+    "seq": "lift",
+    "step": "1"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "2",
+   "kind": "use",
+   "props": {
+    "p": "valve",
+    "prompt": "Pull the counterweight pin",
+    "seq": "lift",
+    "step": "2"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "3",
+   "kind": "use",
+   "props": {
+    "p": "switch",
+    "prompt": "Call the lift car",
+    "seq": "lift",
+    "step": "3"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "M",
+   "kind": "door",
+   "props": {
+    "msg": "The deep lift. Not yet.",
+    "needflag": "c14_post_done"
+   },
+   "sequence": 8,
+   "lines": -1
+  },
+  {
+   "symbol": "N",
+   "kind": "note",
+   "props": {
+    "ngp": "true",
+    "text": "A birthday card, never delivered. Inside, in careful block capitals:\n\nTO THE LITTLE ONE IN THE MOUNTAIN.\nHAPPY FIRST BIRTHDAY.\nSOMEONE OUT HERE IS THINKING OF YOU.\n— P.\n\nThe envelope is stamped HOLD — LIAISON CORRESPONDENCE. It is postmarked 14 August 1998.",
+    "title": "A birthday card, held"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "T",
+   "kind": "tape",
+   "props": {
+    "flag": "c14_clerk",
+    "title": "Holding clerk — bag nine"
+   },
+   "sequence": -1,
+   "lines": 10
+  },
+  {
+   "symbol": "a",
+   "kind": "note",
+   "props": {
+    "flag": "c14_ada",
+    "text": "Corner House, Halden\n4 October 1998\n\nTunde —\n\nNo letter again this week. I have decided not to mind. I have decided you are writing them and a man in a grey suit is keeping them in a drawer, and one day he will be sorry and post them all at once, and the postman will need a wheelbarrow.\n\nChidi has started a stamp album of his own. He says he is saving the best page for yours. He is using the stamps off the electric bill until then.\n\nI painted the door blue again. You said you would always find it from the road.\n\nCome home and count us. There are only two of us. It is an easy count.\n\n— Ada",
+    "title": "Bag nine — A. Okafor to T. Okafor"
+   },
+   "sequence": 11,
+   "lines": -1
+  },
+  {
+   "symbol": "b",
+   "kind": "item",
+   "props": {
+    "id": "battery"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "e",
+   "kind": "radio",
+   "props": {
+    "f": "89.1",
+    "flag": "c14_order",
+    "r": "12",
+    "title": "Mira, 02:49 — stop B"
+   },
+   "sequence": -1,
+   "lines": 14
+  },
+  {
+   "symbol": "g",
+   "kind": "ghost",
+   "props": {
+    "r": "8",
+    "text": "BAG NINE\nFOR TUNDE"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "k",
+   "kind": "note",
+   "props": {
+    "flag": "c14_kate",
+    "text": "Dad —\n\nThey said you'd be able to write. You haven't, so either you can't or you're being noble about something, which is worse.\n\nI got the job. The hospital one. You'd have liked the interview: I told them about the time you carried Mrs. Pratt's dog four miles home because it 'had a look about it'.\n\nI'm not asking where you are. I'm asking you to promise me something easy, for once. Come home for Christmas. That's all. You always keep your word, so give me one I can hold you to.\n\n— Katie",
+    "title": "Bag four — K. Hale to M. Hale"
+   },
+   "sequence": 15,
+   "lines": -1
+  },
+  {
+   "symbol": "m",
+   "kind": "item",
+   "props": {
+    "id": "medkit"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "p",
+   "kind": "note",
+   "props": {
+    "text": "Mum —\n\nIf you ever ring the switchboard here, they won't put you through. I know that now. So if I ever hear you on a line down here, I'll know it isn't you, and I won't answer.\n\nI'm telling you so you don't feel bad when I don't.\n\nTunde says it's nothing. Tunde says to come and sit with him when it happens. I do.\n\nYour loving son,\nJonah",
+    "title": "Bag seven — J. Pell to his mother"
+   },
+   "sequence": 16,
+   "lines": -1
+  },
+  {
+   "symbol": "r",
+   "kind": "note",
+   "props": {
+    "text": "HOLDING — POST REGISTER (DIRECTORATE)\n\nBags 1–3 ..... Sept–Dec 1997, general\nBag 4 ........ HALE, M. — in: 14 — out: 0\nBags 5–8 ..... general\nBag 9 ........ OKAFOR, T. — in: 54 — out: 6\n\nStatus, all bags: HOLD PENDING FORECAST REVIEW.\nReview outcome, all bags: not to be delivered.\nReason: personal content is noise.\n\n(In pencil, at the bottom of the page: 'Fifty-four. She wrote fifty-four times.')",
+    "title": "Holding — post register"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "s",
+   "kind": "prop",
+   "props": {
+    "p": "shelf"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "t",
+   "kind": "prop",
+   "props": {
+    "p": "table"
+   },
+   "sequence": -1,
+   "lines": -1
+  }
+ ],
+ "map": [
+  "##############################",
+  "#.....#N.T...p.....#......R..#",
+  "#3.S..D..t..t..t...D....e....#",
+  "M.....#.....L......#..L.....1#",
+  "#V..L.#..t..t..t..r#.........#",
+  "###D####D#######D#######D#####",
+  "#.....#..............#.......#",
+  "#b....#.s..s..s..s.s.#......2#",
+  "#..L..#..............#..L....#",
+  "#.....D.s..s..s..s.s.D.......#",
+  "#.....#..............#..P....#",
+  "#..P..#.s..s..s..s.s.#.......#",
+  "#H....#.....P.......g#..m....#",
+  "#.....#k...L......a..#.H.....#",
+  "##############################"
+ ],
+ "cellSize": 200.0,
+ "placements": [
+  {
+   "symbol": "N",
+   "cell": {
+    "x": 7,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "T",
+   "cell": {
+    "x": 9,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "p",
+   "cell": {
+    "x": 13,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "R",
+   "cell": {
+    "x": 26,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "3",
+   "cell": {
+    "x": 1,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "S",
+   "cell": {
+    "x": 3,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 6,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "t",
+   "cell": {
+    "x": 9,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "t",
+   "cell": {
+    "x": 12,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "t",
+   "cell": {
+    "x": 15,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 19,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "e",
+   "cell": {
+    "x": 24,
+    "y": 2
+   }
+  },
+  {
+   "symbol": "M",
+   "cell": {
+    "x": 0,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 12,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 22,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "1",
+   "cell": {
+    "x": 28,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "V",
+   "cell": {
+    "x": 1,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 4,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "t",
+   "cell": {
+    "x": 9,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "t",
+   "cell": {
+    "x": 12,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "t",
+   "cell": {
+    "x": 15,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 18,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 3,
+    "y": 5
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 8,
+    "y": 5
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 16,
+    "y": 5
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 24,
+    "y": 5
+   }
+  },
+  {
+   "symbol": "b",
+   "cell": {
+    "x": 1,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 8,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 11,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 14,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 17,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 19,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "2",
+   "cell": {
+    "x": 28,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 3,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 24,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 6,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 8,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 11,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 14,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 17,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 19,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 21,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "P",
+   "cell": {
+    "x": 24,
+    "y": 10
+   }
+  },
+  {
+   "symbol": "P",
+   "cell": {
+    "x": 3,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 8,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 11,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 14,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 17,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "s",
+   "cell": {
+    "x": 19,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "H",
+   "cell": {
+    "x": 1,
+    "y": 12
+   }
+  },
+  {
+   "symbol": "P",
+   "cell": {
+    "x": 12,
+    "y": 12
+   }
+  },
+  {
+   "symbol": "g",
+   "cell": {
+    "x": 20,
+    "y": 12
+   }
+  },
+  {
+   "symbol": "m",
+   "cell": {
+    "x": 24,
+    "y": 12
+   }
+  },
+  {
+   "symbol": "k",
+   "cell": {
+    "x": 7,
+    "y": 13
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 11,
+    "y": 13
+   }
+  },
+  {
+   "symbol": "a",
+   "cell": {
+    "x": 18,
+    "y": 13
+   }
+  },
+  {
+   "symbol": "H",
+   "cell": {
+    "x": 23,
+    "y": 13
+   }
+  }
+ ],
+ "props": {
+  "ai": "[{\"at\":\"P\",\"mode\":\"patrol\"}]",
+  "amb_db": "-26",
+  "amb_loop": "hum",
+  "face": "-90",
+  "key": "22",
+  "music": "drone_b",
+  "pal": "holding"
+ },
+ "walkthrough": [
+  "T",
+  "p",
+  "r",
+  "[\"radio\",\"e\"]",
+  "1",
+  "2",
+  "3",
+  "k",
+  "[\"choice\",1]",
+  "a",
+  "b",
+  "m",
+  "M"
+ ],
+ "sequences": [
+  {
+   "steps": [
+    {
+     "command": "sfx",
+     "args": [
+      "metal",
+      "2",
+      "0.6"
+     ]
+    },
+    {
+     "command": "shake",
+     "args": [
+      "0.5"
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "PA",
+      "Deep lift. Stop B. Holding."
+     ],
+     "vo": "pa_27d0d333a0"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "This isn't the bottom."
+     ],
+     "vo": "daniel_bfc0c5bb12"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Brake's on. The car's dead at the landing. Somebody built it to stop here."
+     ],
+     "vo": "daniel_6f4696a329"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "96.1"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "glitch",
+      "-10"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Danny? The lift stopped, didn't it. Stop B. It stops at B every time. Every single time."
+     ],
+     "vo": "mira_c2fcc41a56"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "How do I get it going again?"
+     ],
+     "vo": "daniel_e19be8c259"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "I say it out loud, every loop, so I won't forget. And every loop I forget anyway. It's in the machine room. Listen for me."
+     ],
+     "vo": "mira_99581c3022"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "Get the deep lift moving. The machine room is through the sorting office, east."
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "sfx",
+     "args": [
+      "power_up",
+      "2",
+      "0.8"
+     ]
+    },
+    {
+     "command": "shake",
+     "args": [
+      "0.3"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "metal",
+      "0",
+      "0.5",
+      "M"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "PA",
+      "Deep lift. Car at stop B."
+     ],
+     "vo": "pa_cb8043b279"
+    },
+    {
+     "command": "flag",
+     "args": [
+      "c14_lift"
+     ]
+    },
+    {
+     "command": "if",
+     "args": [
+      "c14_ada"
+     ],
+     "then": 2,
+     "else": 3
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "group",
+     "args": [
+      "post"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "96.1"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "glitch",
+      "-10"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "That's it — that's the sound. You did it."
+     ],
+     "vo": "mira_4189fe5f19"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Danny... while you're in Holding. Is there anything for Tunde? Bag nine. Okafor. Every loop, at two forty-five, he asks me if the post came."
+     ],
+     "vo": "mira_8479f4e4be"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "Bag nine — Okafor. Somewhere in the holding cages."
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Wrong order. Everything's reset — and that was loud."
+     ],
+     "vo": "daniel_332b78d586"
+    },
+    {
+     "command": "listener",
+     "args": [
+      "seek",
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "cine",
+     "args": [
+      "true"
+     ]
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "96.1"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "glitch",
+      "-10"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Danny. Did you find bag nine?"
+     ],
+     "vo": "mira_b4c564a6ba"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "There's a letter from Adaeze. Corner House, Halden. The fourth of October."
+     ],
+     "vo": "daniel_509a186b45"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "...She wrote. Oh, she wrote. Read it to me. I'll tell him — I always reach him before the bulkhead. Eleven thousand times I've told him no."
+     ],
+     "vo": "mira_4f3a46b02a"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Anything I say on the air, it keeps. Mira, if I read this out—"
+     ],
+     "vo": "daniel_116d50f515"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "I know what it does. I'm asking anyway."
+     ],
+     "vo": "mira_239dd18cd9"
+    },
+    {
+     "command": "choice",
+     "args": [
+      "Adaeze's letter:"
+     ],
+     "options": [
+      {
+       "label": "Read it to Mira, on the air",
+       "sequence": 6
+      },
+      {
+       "label": "Keep it off the air and carry it out",
+       "sequence": 7
+      }
+     ]
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "flag",
+     "args": [
+      "c14_post_done"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "The lift is waiting at the landing, west."
+     ]
+    },
+    {
+     "command": "cine",
+     "args": [
+      "false"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "flag",
+     "args": [
+      "c14_aired"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "'Tunde. No letter again this week. I have decided not to mind.'"
+     ],
+     "vo": "daniel_6a3fb9e6c8"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "'Chidi has started a stamp album of his own. He says he is saving the best page for yours.'"
+     ],
+     "vo": "daniel_d462ba0f08"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "'I painted the door blue again. Come home and count us. There are only two of us. It is an easy count.'"
+     ],
+     "vo": "daniel_7f9d10eb84"
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1.5"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "(barely) An easy count. ...I'll tell him. Thank you, Danny."
+     ],
+     "vo": "mira_36c482975f"
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "whisper",
+      "-6"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "LISTENER (DANIEL'S VOICE)",
+      "...an easy count..."
+     ],
+     "vo": "listener_e4491ad0c7"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "And now it has that too. I knew it would."
+     ],
+     "vo": "daniel_fa84bd9fb1"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "flag",
+     "args": [
+      "c14_kept"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Not on the radio, Mira. It's the one thing in this mountain it's never heard. I'm not giving it this."
+     ],
+     "vo": "daniel_085c2a03ae"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "I'll take it to her. By hand. I grew up three streets from that door."
+     ],
+     "vo": "daniel_e8fb117c5d"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "...You grew up in Halden?"
+     ],
+     "vo": "mira_bb636bf795"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Ruth and Tom Arlen. Mill Street."
+     ],
+     "vo": "daniel_6035008725"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "(a laugh that breaks) Then I'll tell Tunde the post came. And that a man from Halden is bringing it home."
+     ],
+     "vo": "mira_5a18d4febf"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "cine",
+     "args": [
+      "true"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "door",
+      "2",
+      "0.7"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Stop B. Holding. A year of post that never went anywhere."
+     ],
+     "vo": "daniel_73367b1178"
+    },
+    {
+     "command": "if",
+     "args": [
+      "c14_kept"
+     ],
+     "then": 9,
+     "else": -1
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Next stop's the bottom. For real this time."
+     ],
+     "vo": "daniel_087ee741d3"
+    },
+    {
+     "command": "fade",
+     "args": [
+      "true",
+      "1.5"
+     ]
+    },
+    {
+     "command": "next",
+     "args": []
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "One letter's leaving. In my pocket."
+     ],
+     "vo": "daniel_2505588069"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "CLERK (TAPE, 1998)",
+      "Holding, post room. Bag nine. Logging in."
+     ],
+     "vo": "clerk_0c790b596c"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CLERK (TAPE, 1998)",
+      "I'm not supposed to read them. Forecast review happens upstairs. I just sort. ...I read them."
+     ],
+     "vo": "clerk_b3f73eeb98"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CLERK (TAPE, 1998)",
+      "There's a woman in Halden who writes to a signals supervisor every Sunday. Has done since last September. She's stopped asking why he never writes back. She just tells him what the boy did that week."
+     ],
+     "vo": "clerk_349e65e87e"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CLERK (TAPE, 1998)",
+      "There's a girl who writes to the security chief. 'Dad.' Just 'Dad', and then a page."
+     ],
+     "vo": "clerk_e201d53e09"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CLERK (TAPE, 1998)",
+      "And their letters going the other way, which never left either. Same room. Same shelves. Six feet apart, and they'll never meet."
+     ],
+     "vo": "clerk_f59004ae11"
+    },
+    {
+     "command": "line",
+     "args": [
+      "CLERK (TAPE, 1998)",
+      "If anybody ever finds this: I sorted them. That's all I did. I sorted them."
+     ],
+     "vo": "clerk_13dde793bf"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Corner House. The blue door."
+     ],
+     "vo": "daniel_23b8b2a506"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "...Halden. I grew up in Halden. Mill Street. I used to cut through the garden of a house with a blue door."
+     ],
+     "vo": "daniel_a1a151ee9a"
+    },
+    {
+     "command": "journal",
+     "args": [
+      "Bag nine",
+      "Adaeze Okafor wrote to Tunde every Sunday for a year. The Directorate kept every letter. The last one: 'I painted the door blue again. Come home and count us. There are only two of us. It is an easy count.'\n\nCorner House, Halden. I grew up three streets away."
+     ]
+    },
+    {
+     "command": "if",
+     "args": [
+      "c14_lift"
+     ],
+     "then": 12,
+     "else": 13
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "group",
+     "args": [
+      "post"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "obj",
+     "args": [
+      "Get the deep lift moving. The machine room is east of the sorting office."
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "MIRA (02:49, 1998)",
+      "No. No, no, not now — stop B. Why does it always stop at B?"
+     ],
+     "vo": "mira_9107eb900e"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (02:49, 1998)",
+      "Okay. Okay. Like Rami showed me. The car brake first. Then the counterweight pin, down in the pit. Then call it from the landing. Brake. Pin. Call."
+     ],
+     "vo": "mira_44221faf0a"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (02:49, 1998)",
+      "Evelyn, I'm coming. Hold on. I'm coming."
+     ],
+     "vo": "mira_bbe033a371"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Brake. Pin. Call. Thank you, Mira."
+     ],
+     "vo": "daniel_b07bae5f9e"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "'You always keep your word.' He did, Katie. Right up to two fifty-one."
+     ],
+     "vo": "daniel_1a61a88f43"
+    },
+    {
+     "command": "journal",
+     "args": [
+      "Bag four",
+      "Kate Hale wrote to her father: 'Come home for Christmas. You always keep your word, so give me one I can hold you to.' The Directorate held it. He never read it.\n\nHis own letter to her — the one he never sent — said: 'If I don't come home, it's because I kept my word.'"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Jonah Pell. He worked it out on his own. He just never got to tell her."
+     ],
+     "vo": "daniel_49eca34024"
+    }
+   ]
+  }
+ ]
+}

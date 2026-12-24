@@ -22,7 +22,7 @@ target hardware and been shown with in-engine captures.
 
 | Content | Count | Source in the Godot game |
 |---|---|---|
-| Story scripts | 13 chapters + prologue + 4 endings (18), plus New Game+ "Second Signal" | `game/data/ch00–ch13.gd`, `endings.gd` |
+| Story scripts | 16 chapters + prologue + 4 endings (21), plus New Game+ "Second Signal" | `game/data/ch00–ch16.gd`, `endings.gd` |
 | Spoken / radio lines | **640** scripted lines, 24 characters (voice-over ids already assigned), plus **9** lines the Listener speaks in borrowed voices (5, and 4 New Game+ variants) that the recording script does not list yet: **649 to record** | `docs/vo/vo_script.csv`; `scripts/listener.gd` (mimicry) |
 | Documents and notes | 48 | legend kind `note` |
 | Tapes (incl. 7 Evelyn tapes) | 14 | kind `tape` |
@@ -126,7 +126,7 @@ that every legend entry is placed in its level and every placed actor exists in 
   save/load round trips, radio maths, settings presets.
 - **Functional tests (test maps):** movement, hiding, radio reception and exposure, the Listener's senses and
   state changes, doors and puzzles.
-- **Gauntlet full playthrough:** a bot follows the 179 walkthrough steps through all 13 chapters and every ending,
+- **Gauntlet full playthrough:** a bot follows the 220 walkthrough steps through all 16 chapters and every ending,
   as the Godot `play` suite does today.
 - **Performance:** Unreal Insights, `stat unit`/`stat gpu`, CSV profiler captures on the RTX 3060 for each
   milestone; budgets per area.
@@ -199,9 +199,9 @@ an animator are strongly recommended for steps 2–6 (§7).
 
 ### 4.4 Environments
 
-The 13 chapters map onto area kits: entrance and checkpoint, administration, medical, quarters, power and
+The 16 chapters map onto area kits: entrance and checkpoint, administration, medical, quarters, power and
 generators, flooded sublevel, signal and communications rooms, laboratories, transport and rail, containment,
-archive, the ring, the door; plus the exterior (HELIX-9 portal in the rain). Each kit: modular architecture
+archive, the relay gallery, the Directorate office floor, the holding post room, the ring, the door; plus the exterior (HELIX-9 portal in the rain). Each kit: modular architecture
 (Nanite), trim sheets and tiling materials with wetness and grime, decal sets, signature props, a lighting recipe.
 Kits are built once and dressed per chapter so no two corridors repeat.
 
@@ -254,7 +254,7 @@ the build so the first play-through does not hitch.
 | 1. Core port | 3–5 weeks | Story runtime with all 18 scripts, radio, player, the Listener's AI, saves, settings, UI shell, automated tests green; greybox of the slice from the Godot layout; first playable greybox build | Phase 0 |
 | 2. Vertical slice | 6–10 weeks (overlaps 1) | Everything in §5 | Character artist/animator for the Listener (recommended) |
 | **Approval gate** | — | Owner approves or redirects | — |
-| 3. Production | 8–11 months | 13 chapters and the exterior at slice quality; all cinematics; New Game+; achievements; recorded voice-over | Kits, artists, voice cast |
+| 3. Production | 8–11 months | 16 chapters and the exterior at slice quality; all cinematics; New Game+; achievements; recorded voice-over | Kits, artists, voice cast |
 | 4. Polish and optimisation | 2–3 months | Performance on target hardware, bug fixing, playtests (measured length), accessibility, localisation pass, Steam integration | Playtesters |
 | 5. Release | 1–2 months | Steam page and trailer from in-engine captures, demo (the slice), launch build | Steam App ID, store assets |
 
@@ -285,7 +285,7 @@ used; contractor fees; voice actors; the Unreal royalty after launch (above US$1
 
 | Risk | Handling |
 |---|---|
-| Scope: 13 chapters at premium quality is a large production | Area kits reused across chapters; the slice sets the bar and the cost per chapter before production starts |
+| Scope: 16 chapters at premium quality is a large production | Area kits reused across chapters; the slice sets the bar and the cost per chapter before production starts |
 | Code written here cannot be compiled here | Every change is compiled and tested on the build machine before it counts; no feature is reported complete without a run and a capture |
 | The creature's quality depends on sculpting and animation skill | Professional character artist/animator; procedural blockout from the Godot slice as the brief |
 | Performance on the RTX 3060 with Lumen and volumetric fog | Measured from the greybox onwards; light Lumen and upscalers in the presets; budgets per area |

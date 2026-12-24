@@ -22,12 +22,15 @@ SUMMARY = {
  5: "The power station. A man who calls himself Marcus Hale answers on 103.7 and directs Daniel toward the uplink. A 1998 engineer's echo gives the breaker order. Main power returns and with it every voice in the wires. The Listener sees Daniel from the turbine hall gantry: first chase.",
  6: "The stairwell collapses: no way back. Flood tunnels where water doubles every footstep. Mira says Hale sealed twenty-three people behind the containment bulkhead, including her; Hale says the thing wears Mira. Valve settings painted in luminous paint are only readable on 107.9.",
  7: "The Communications Centre. A numbers station on 99.7 and a 1998 echo give the storeroom code and the feed-horn headings. The uplink connects: Northline says Daniel has been gone nine days and the blast door is rusted shut. The Listener rides the line into Kessler's radio. 'Hale' wants the Final Experiment chamber; Mira begs him not to go.",
- 8: "The research labs. The 1996 Project ECHO briefing: the Aperture was never a receiver. It's a door. 101.3 forecasts the Listener's next move — and is always right. Lab notes on 'Subject D', fourteen months old: it doesn't want us. It wants him.",
- 9: "The transport line. Mira sings the first line of the lullaby; Daniel finishes it without knowing how. She asks his birthday. She carried him up the lift in 1998. He is Evelyn's son. The song has now gone out over the air. 'Hale' orders him onto the tram; the chase begins.",
- 10: "Containment. The Listener is invisible here except on 107.9. At the bulkhead, two Miras — one through the steel, one on 96.1 — both know the song now. 'Hale' urges Daniel to open it. Whatever Daniel chooses, the Listener speaks the words he heard on Harrow Pass three years ago: *Hold them. Don't send them up yet.* It has been talking to him all his life.",
- 11: "The Archive. Ines Duarte's sealed statement explains how a baby called Daniel left the mountain. Hale's real last tape: if you hear me on the radio after tonight, it isn't me — do the opposite. The 'Hale' on 103.7 answers in Daniel's voice. In the Director's vault: Evelyn's goodbye to her son, and the shutdown key.",
- 12: "The Aperture ring. Three emitters replay the last eight minutes of 1998. At the chamber the Listener speaks with every voice it owns — and with Daniel's warning. Daniel switches off the radio: it can only hear now. He walks past it in silence.",
- 13: "The Door. Mira beside him, twenty-eight years to the left. Evelyn at the seal in 1998. The Listener in his mother's voice. One switch, three positions: open, silence, answer.",
+ 8: "The uplink relay gallery. Every Kessler line now arrives twice — once on the buried hardline, once on the dish path the Listener rode out on. A 1998 echo teaches the test: ask something only ever said face to face. Daniel asks what Kessler told him the day he hired him; the copy can only say 'Four hours, Danny.' He cuts the dish path and tells Kessler never to listen alone. Outside it is day ten.",
+ 9: "The research labs. The 1996 Project ECHO briefing: the Aperture was never a receiver. It's a door. 101.3 forecasts the Listener's next move — and is always right. Lab notes on 'Subject D', fourteen months old: it doesn't want us. It wants him.",
+ 10: "The Directorate's own floor. The Forecast Bureau filed everything 101.3 said and made sure it came true. Contingency Order 98/16: if Subject D ever left, place him 'with a family named Arlen'. The transit code comes from a 1998 transcript of Daniel reading that same code in 2026. The post censor held every letter in or out for a year. Daniel stops at the edge of the truth: not yet.",
+ 11: "The transport line. Mira sings the first line of the lullaby; Daniel finishes it without knowing how. She asks his birthday. She carried him up the lift in 1998. He is Evelyn's son. The song has now gone out over the air. 'Hale' orders him onto the tram; the chase begins.",
+ 12: "Containment. The Listener is invisible here except on 107.9. At the bulkhead, two Miras — one through the steel, one on 96.1 — both know the song now. 'Hale' urges Daniel to open it. Whatever Daniel chooses, the Listener speaks the words he heard on Harrow Pass three years ago: *Hold them. Don't send them up yet.* It has been talking to him all his life.",
+ 13: "The Archive. Ines Duarte's sealed statement explains how a baby called Daniel left the mountain. Hale's real last tape: if you hear me on the radio after tonight, it isn't me — do the opposite. The 'Hale' on 103.7 answers in Daniel's voice. In the Director's vault: Evelyn's goodbye to her son, and the shutdown key.",
+ 14: "The deep lift stops at Holding, stop B. A 1998 echo of Mira gives the restart order. In the held post: Kate Hale asking her father to come home for Christmas, fifty-four letters from Adaeze Okafor, Jonah Pell telling his mother he will never answer her voice. Mira asks for Adaeze's letter on the air so she can tell Tunde: read it, and the Listener keeps the words; keep it, and carry it home to Halden by hand.",
+ 15: "The Aperture ring. Three emitters replay the last eight minutes of 1998. At the chamber the Listener speaks with every voice it owns — and with Daniel's warning. Daniel switches off the radio: it can only hear now. He walks past it in silence.",
+ 16: "The Door. Mira beside him, twenty-eight years to the left. Evelyn at the seal in 1998. The Listener in his mother's voice. One switch, three positions: open, silence, answer.",
 }
 
 def is_line(e):
@@ -216,13 +219,25 @@ def collectibles(chd):
 w = ["# DEAD FREQUENCY — Chapter-by-Chapter Campaign\n",
      "*Story summaries are authored; objectives, puzzles, collectibles and checkpoints are generated from the shipped chapter data by `tools/gen_docs.py`.*\n",
      "| # | Chapter | Location | Main threat | Signature mechanic |", "|---|---|---|---|---|"]
-LOC = {0: ("Prologue", "1998 facility (cinematic)", "—", "Opening cinematic + first title reveal"), 1: ("THE ARRIVAL", "Mountain entrance, security checkpoint", "Glimpse only", "Receiver tutorial (89.1, 101.3), second title reveal"),
- 2: ("THE SILENT WING", "Administration", "Patrol", "94.6 proximity, lockers, mimicry rule"), 3: ("WHAT REMAINS", "Medical wing", "Stalker (freezes when watched)", "107.9 reveal, crate & plate"),
- 4: ("BELOW THE SURFACE", "Residential quarters", "Patrol / hunt if the door is opened", "96.1 Mira, knocking-door choice"), 5: ("THE VOICES", "Power station", "Patrol → first chase", "Breaker order from a 1998 echo, noise masking"),
- 6: ("NO WAY BACK", "Flood tunnels", "Patrol in water (louder steps)", "Valves readable only on 107.9"), 7: ("THE SIGNAL ROOM", "Communications centre", "Patrol", "Numbers station 99.7, feed-horn alignment, uplink"),
- 8: ("THE ECHO PROJECT", "Research labs", "Scripted forecasts", "101.3 forecasts that come true"), 9: ("DEAD LINE", "Transport line", "Patrol → chase to the tram", "Switch order, the Mira revelation"),
- 10: ("WHAT LISTENS", "Containment", "Invisible stalker (107.9 only)", "Bulkhead choice (trust)"), 11: ("EVERY VOICE EVER LOST", "Archive", "Ambush (uses learned habits)", "Vault codes, Hale's last tape, shutdown key"),
- 12: ("02:43", "Aperture ring", "Patrol → blind listener", "Three emitters, silent approach"), 13: ("THE LAST TRANSMISSION", "The Door", "—", "Final choice → four endings")}
+LOC = {
+ 0: ('Prologue', '1998 facility (cinematic)', '—', 'Opening cinematic + first title reveal'),
+ 1: ('THE ARRIVAL', 'Mountain entrance, security checkpoint', 'Glimpse only', 'Receiver tutorial (89.1, 101.3), second title reveal'),
+ 2: ('THE SILENT WING', 'Administration', 'Patrol', '94.6 proximity, lockers, mimicry rule'),
+ 3: ('WHAT REMAINS', 'Medical wing', 'Stalker (freezes when watched)', '107.9 reveal, crate & plate'),
+ 4: ('BELOW THE SURFACE', 'Residential quarters', 'Patrol / hunt if the door is opened', '96.1 Mira, knocking-door choice'),
+ 5: ('THE VOICES', 'Power station', 'Patrol → first chase', 'Breaker order from a 1998 echo, noise masking'),
+ 6: ('NO WAY BACK', 'Flood tunnels', 'Patrol in water (louder steps)', 'Valves readable only on 107.9'),
+ 7: ('THE SIGNAL ROOM', 'Communications centre', 'Patrol', 'Numbers station 99.7, feed-horn alignment, uplink'),
+ 8: ('NORTHLINE', 'Uplink relay gallery', 'Patrol once a question goes out on the line', 'Line-tap question (what was never said on a radio), Rack B fuses'),
+ 9: ('THE ECHO PROJECT', 'Research labs', 'Scripted forecasts', '101.3 forecasts that come true'),
+ 10: ('THE FORECAST DESK', 'Directorate floor', "Patrol after the key's bell (101.3 warns first)", "Duty teletype, the Colonel's office, transit code from a forecast"),
+ 11: ('DEAD LINE', 'Transport line', 'Patrol → chase to the tram', 'Switch order, the Mira revelation'),
+ 12: ('WHAT LISTENS', 'Containment', 'Invisible stalker (107.9 only)', 'Bulkhead choice (trust)'),
+ 13: ('EVERY VOICE EVER LOST', 'Archive', 'Ambush (uses learned habits)', "Vault codes, Hale's last tape, shutdown key"),
+ 14: ('UNDELIVERED', 'Holding — deep-lift stop B', 'Patrol from the start', 'Brake, pin, call (1998 echo); read the letter on air or carry it out'),
+ 15: ('02:43', 'Aperture ring', 'Patrol → blind listener', 'Three emitters, silent approach'),
+ 16: ('THE LAST TRANSMISSION', 'The Door', '—', 'Final choice → four endings'),
+}
 for n, v in LOC.items(): w.append(f"| {n:02d} | {v[0]} | {v[1]} | {v[2]} | {v[3]} |")
 for chd in CH:
     if "ending" in chd: continue

@@ -125,7 +125,7 @@ struct DEADFREQUENCY_API FDFChapterData
 {
 	GENERATED_BODY()
 
-	/** 0 = prologue, 1-13 chapters, 99 = vertical slice, -1 for endings. */
+	/** 0 = prologue, 1-16 chapters, 99 = vertical slice, -1 for endings. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Story")
 	int32 Number = INDEX_NONE;
 

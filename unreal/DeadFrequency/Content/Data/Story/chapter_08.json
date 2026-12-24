@@ -1,124 +1,73 @@
 {
  "number": 8,
- "title": "THE ECHO PROJECT",
- "subtitle": "SUBLEVEL 5 — RESEARCH",
+ "title": "NORTHLINE",
+ "subtitle": "SUBLEVEL 4 — UPLINK RELAY GALLERY",
  "preSequence": -1,
  "startSequence": 0,
  "resumeSequence": -1,
  "groups": {
-  "annex": 1,
-  "proto": 2
+  "clean": 1,
+  "fuses": 2,
+  "wrong_q": 6
  },
  "legend": [
   {
    "symbol": "1",
-   "kind": "trig",
-   "props": {
-    "r": "2.6"
-   },
-   "sequence": 3,
-   "lines": -1
-  },
-  {
-   "symbol": "8",
-   "kind": "radio",
-   "props": {
-    "f": "88",
-    "flag": "ss4",
-    "ngp": "true",
-    "r": "14",
-    "title": "88.0 — the second signal (4 of 6)"
-   },
-   "sequence": -1,
-   "lines": 4
-  },
-  {
-   "symbol": "A",
-   "kind": "tape",
-   "props": {
-    "flag": "tape_colonel",
-    "title": "Directorate — Long Ear status"
-   },
-   "sequence": -1,
-   "lines": 11
-  },
-  {
-   "symbol": "B",
-   "kind": "note",
-   "props": {
-    "text": "ANNEX — CELL 2 — PREPARED FOR SUBJECT D.\n\n- Soundproofed. Carrier piped in, 24 hours.\n- Observation window, one-way.\n- Cot: standard issue.\n- No toys. (Toys are noise.)\n\nNo mother on site after transfer.",
-    "title": "Cell 2 — preparation order"
-   },
-   "sequence": 12,
-   "lines": -1
-  },
-  {
-   "symbol": "C",
-   "kind": "door",
-   "props": {
-    "code": "6024",
-    "label": "COLD ROOM — CODE"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "E",
-   "kind": "trig",
-   "props": {
-    "if": "c8_longear",
-    "r": "2"
-   },
-   "sequence": 13,
-   "lines": -1
-  },
-  {
-   "symbol": "K",
    "kind": "use",
    "props": {
-    "fail": "Two-person lockdown release. The key here and a foot pedal by the far wall have to be held at the same time. There's one of me.",
-    "if": "c8_hold",
-    "p": "console",
-    "prompt": "Turn the lockdown release key"
+    "fail": "Rack B. Not until I know which path is Pete's. Pull the wrong one and I hang up on him.",
+    "flag": "c8_f1",
+    "if": "c8_verified",
+    "p": "breaker",
+    "prompt": "Pull a Rack B fuse"
    },
-   "sequence": 14,
+   "sequence": 8,
+   "lines": -1
+  },
+  {
+   "symbol": "2",
+   "kind": "use",
+   "props": {
+    "fail": "Rack B. Not until I know which path is Pete's. Pull the wrong one and I hang up on him.",
+    "flag": "c8_f2",
+    "if": "c8_verified",
+    "p": "breaker",
+    "prompt": "Pull a Rack B fuse"
+   },
+   "sequence": 9,
+   "lines": -1
+  },
+  {
+   "symbol": "3",
+   "kind": "use",
+   "props": {
+    "fail": "Rack B. Not until I know which path is Pete's. Pull the wrong one and I hang up on him.",
+    "flag": "c8_f3",
+    "if": "c8_verified",
+    "p": "breaker",
+    "prompt": "Pull a Rack B fuse"
+   },
+   "sequence": 10,
    "lines": -1
   },
   {
    "symbol": "M",
    "kind": "door",
    "props": {
-    "lock": "lab_key",
-    "msg": "Transport line. Research keycard only."
+    "msg": "Research labs. The lock's slaved to the uplink, and the uplink is still doubled. Not yet.",
+    "needflag": "c8_clean"
    },
-   "sequence": 17,
+   "sequence": 11,
    "lines": -1
   },
   {
    "symbol": "N",
-   "kind": "door",
+   "kind": "note",
    "props": {
-    "c": "0.5,0.45,0.12,1",
-    "msg": "Lockdown shutter. The lab won't release the transport airlock until both lockdown keys are turned at the release console.",
-    "needflag": "c8_lockdown"
+    "ngp": "true",
+    "text": "LINE TAP — DIRECTORATE TRAFFIC — 16 OCT 1998\n\n20:40  Liaison to Directorate. Transfer of Subject D confirmed for 06:00.\n21:55  Liaison to Directorate. Asks that the boy be moved while the Director is in the chamber.\n       Request granted.\n23:30  Liaison to Directorate. Asks whether the boy will be 'all right'.\n       Terminated: personal content.\n\nLiaison call sign: P.K.",
+    "title": "Line tap — liaison traffic"
    },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "O",
-   "kind": "door",
-   "props": {
-    "msg": "Inner door. Dead — the annex has no power of its own.",
-    "needflag": "solved_annex"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "Q",
-   "kind": "door",
-   "props": {},
    "sequence": -1,
    "lines": -1
   },
@@ -126,321 +75,157 @@
    "symbol": "T",
    "kind": "tape",
    "props": {
-    "flag": "tape_ev5",
-    "title": "Dr. Voss — the night before Run 19"
+    "flag": "c8n_linetap",
+    "title": "Line tap — operator log, 16 Oct 1998"
    },
-   "sequence": -1,
-   "lines": 18
-  },
-  {
-   "symbol": "Y",
-   "kind": "door",
-   "props": {
-    "c": "0.7,0.72,0.74,1",
-    "msg": "Just wall. Except it rings hollow when I knock on it.",
-    "needflag": "c8_annex_found"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "Z",
-   "kind": "mark",
-   "props": {},
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "a",
-   "kind": "use",
-   "props": {
-    "cycle": "4",
-    "group": "proto",
-    "label": "Prototype taps",
-    "p": "valve",
-    "prompt": "Turn tap I",
-    "target": "1"
-   },
-   "sequence": -1,
-   "lines": -1
+   "sequence": 12,
+   "lines": 13
   },
   {
    "symbol": "b",
-   "kind": "use",
+   "kind": "item",
    "props": {
-    "cycle": "4",
-    "group": "proto",
-    "label": "Prototype taps",
-    "p": "valve",
-    "prompt": "Turn tap II",
-    "target": "3"
+    "id": "battery"
    },
    "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "c",
-   "kind": "prop",
-   "props": {
-    "p": "crib"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "d",
-   "kind": "note",
-   "props": {
-    "text": "LAB 2 — ACOUSTIC RESPONSE TRIALS\nSUBJECT: D. (14 months)\n\nTrials 1–6: carrier ON → subject turns toward the array, stills, smiles. Carrier OFF → no response.\n\nTrial 7: carrier ON, array transmitting NOTHING. The carrier modulates on its own. It is copying the subject's babble. Back to him.\n\nTrial 8: subject laughs. The carrier laughs.\n\n(E.V.:) It doesn't want us. It wants him. It has been listening for him.\n(S.L.:) Then for God's sake get him out of here.\n(M.S.:) I'll take him up tonight. — M.",
-    "title": "Lab 2 — response trials, Subject D"
-   },
-   "sequence": 19,
    "lines": -1
   },
   {
    "symbol": "e",
-   "kind": "use",
+   "kind": "radio",
    "props": {
-    "cycle": "4",
-    "group": "proto",
-    "label": "Prototype taps",
-    "p": "valve",
-    "prompt": "Turn tap III",
-    "target": "2"
+    "f": "89.1",
+    "flag": "c8n_okafor",
+    "r": "12",
+    "title": "Okafor — 'something she only said to your face'"
    },
    "sequence": -1,
-   "lines": -1
+   "lines": 14
   },
   {
    "symbol": "f",
    "kind": "radio",
    "props": {
     "f": "101.3",
-    "if": "c8_loose",
+    "flag": "c8n_forecast",
     "r": "12",
-    "title": "Forecast — the lights"
+    "title": "Forecast — the depot yard"
    },
-   "sequence": 20,
-   "lines": 21
+   "sequence": -1,
+   "lines": 15
   },
   {
    "symbol": "g",
    "kind": "ghost",
    "props": {
-    "r": "9",
-    "text": "COLD ROOM\n6 0 2 4"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "h",
-   "kind": "ghost",
-   "props": {
-    "r": "7",
-    "text": "THE ANNEX IS BELOW\nPULL THE SHELF"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "i",
-   "kind": "use",
-   "props": {
-    "cycle": "4",
-    "group": "annex",
-    "label": "Annex relays",
-    "p": "valve",
-    "prompt": "Turn relay wheel I",
-    "target": "2"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "j",
-   "kind": "use",
-   "props": {
-    "cycle": "4",
-    "group": "annex",
-    "label": "Annex relays",
-    "p": "valve",
-    "prompt": "Turn relay wheel II",
-    "target": "1"
+    "r": "8",
+    "text": "IT CAN'T SAY\nWHAT IT NEVER HEARD"
    },
    "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "k",
-   "kind": "item",
+   "kind": "note",
    "props": {
-    "id": "lab_key"
-   },
-   "sequence": 22,
-   "lines": -1
-  },
-  {
-   "symbol": "l",
-   "kind": "use",
-   "props": {
-    "cycle": "4",
-    "group": "annex",
-    "label": "Annex relays",
-    "p": "valve",
-    "prompt": "Turn relay wheel III",
-    "target": "3"
+    "text": "RELAY GALLERY — RACK GUIDE\n\nRACK A — HARDLINE. Buried cable, 14 km, down the mountain to the valley exchange.\nRACK B — DISH PATH. Surface arrays, relay, valley exchange.\n\nIf the uplink ever doubles — every caller twice, half a second apart — one path is picking up the shelf.\nFind out WHICH before you pull anything. Pull the wrong path and you hang up on the only real voice you've got.\n\nRack B fuses: one by the north wall, one on the east wall, one by the south wall. Because whoever wired this hated us.\n\n— R.H.",
+    "title": "Taped inside a rack door"
    },
    "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "m",
-   "kind": "use",
+   "kind": "item",
    "props": {
-    "p": "monitor",
-    "prompt": "Play the briefing reel"
-   },
-   "sequence": 23,
-   "lines": -1
-  },
-  {
-   "symbol": "n",
-   "kind": "note",
-   "props": {
-    "text": "OCTOBER 1998\n\n14  Danny — 14 months. Hearing assessment 6.\n15  Directorate call. They want Phase III by the 20th. They want the future. They don't care what comes with it.\n16  Run 19 prep. Marcus refuses to sign. Signed it myself.\n17  RUN 19 — 02:40\n     (underlined twice:) Mira takes D. up BEFORE we start. Non-negotiable.\n18  —",
-    "title": "Evelyn's desk calendar"
+    "id": "medkit"
    },
    "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "o",
+   "kind": "note",
+   "props": {
+    "text": "DIRECTORATE OF SIGNAL RESEARCH — LINE TAP\nSTANDING ORDER 11\n\n1. Every call into or out of HELIX-9 is recorded on this desk.\n2. Personal calls are terminated at the first personal word.\n   Personal content is noise.\n3. Two operators per headset at all times.\n4. A caller who repeats himself word for word is not a caller.\n   Hang up. Log it. Do not answer it.\n\n— by order of the Colonel",
+    "title": "Standing Order 11"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "r",
    "kind": "prop",
    "props": {
-    "p": "dish"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "p",
-   "kind": "note",
-   "props": {
-    "text": "APERTURE PROTOTYPE (1:20) — CALIBRATION\n\nTap I ..... 1\nTap II .... 3\nTap III ... 2\n\nE.V.: The prototype never opened far enough to transmit. It only ever received one thing, on 101.3, in a voice none of us recognised. I'm keeping the card in case it does it again.",
-    "title": "Prototype calibration card"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "s",
-   "kind": "use",
-   "props": {
-    "p": "shelf",
-    "prompt": "Pull the shelf"
-   },
-   "sequence": 24,
-   "lines": -1
-  },
-  {
-   "symbol": "t",
-   "kind": "note",
-   "props": {
-    "text": "DIRECTORATE ANNEX — POWER-UP PROTOCOL\n\nAfter any blackout, set the relay wheels:\n  I ..... 2\n  II .... 1\n  III ... 3\n\nDo not improvise. The annex is not on the facility grid and nobody upstairs is coming to fix it.\n\n— P.K., liaison",
-    "title": "Annex power protocol"
+    "p": "rack"
    },
    "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "u",
-   "kind": "prop",
-   "props": {
-    "p": "tank"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "v",
-   "kind": "mark",
-   "props": {},
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "w",
-   "kind": "plate",
-   "props": {
-    "flag": "c8_hold"
-   },
-   "sequence": 25,
-   "lines": -1
-  },
-  {
-   "symbol": "x",
-   "kind": "pcrate",
-   "props": {},
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "y",
-   "kind": "radio",
-   "props": {
-    "f": "93.3",
-    "flag": "c8_longear_code",
-    "r": "12",
-    "title": "93.3 — Long Ear"
-   },
-   "sequence": -1,
-   "lines": 26
-  },
-  {
-   "symbol": "z",
    "kind": "use",
    "props": {
-    "code": "5270",
-    "label": "LONG EAR — ACCESS CODE",
-    "p": "terminal",
-    "prompt": "Directorate terminal"
+    "fail": "The line's split and labelled now. Rack A is Pete. Rack B is it.",
+    "ifnot": "c8_verified",
+    "once": "false",
+    "p": "console",
+    "prompt": "Line-tap headset — ask Northline a question"
    },
-   "sequence": 27,
+   "sequence": 16,
    "lines": -1
   }
  ],
  "map": [
   "################################",
-  "#....#...............K.#.......#",
-  "#.S..D..u...u...u...L..D..T..L.#",
-  "#.L8.#.................#..n....#",
-  "######..u...u...u...H..#.......#",
-  "#....#.........1.......#########",
-  "#.m..#..u...u...u...f..#.......#",
-  "#....D...........L.....D..d....#",
-  "#.L..#..H.....x........#.c.....#",
-  "#v...#.w...............#.......#",
-  "##########D#####################",
-  "#..h.C.....g..........Z...P..N.M",
-  "#...k#######################.###",
-  "#s..V#######################.###",
-  "##Y#########################Q###",
-  "#..i...j...l.....#.....L.....###",
-  "#..........y....t#.a..o..b..e###",
-  "#H......L........#.p.........###",
-  "########O#######################",
-  "#..c........z....###############",
-  "#......E.......A.###############",
-  "#..L..B..........###############",
+  "#..L.#u...T....#.....1...R.....#",
+  "#.S..D..L......D..r..r..r..r..L#",
+  "#....#....e...o#k...........P..#",
+  "#V...#.........#..r..r..r..r...#",
+  "#....#N...L....#..............2#",
+  "##D#####D#######..r..r..r..r...#",
+  "#.........P....D..............g#",
+  "#...F..........#..L...3........#",
+  "######D######D######D#####D#####",
+  "#.........#........#.....#.....#",
+  "#b........#...f....#....m#.....M",
+  "#..L...H..#....L...#.....#.L.H.#",
   "################################"
  ],
  "cellSize": 200.0,
  "placements": [
   {
-   "symbol": "K",
+   "symbol": "L",
+   "cell": {
+    "x": 3,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "u",
+   "cell": {
+    "x": 6,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "T",
+   "cell": {
+    "x": 10,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "1",
    "cell": {
     "x": 21,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "R",
+   "cell": {
+    "x": 25,
     "y": 1
    }
   },
@@ -459,261 +244,268 @@
    }
   },
   {
-   "symbol": "u",
-   "cell": {
-    "x": 8,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "u",
-   "cell": {
-    "x": 12,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "u",
-   "cell": {
-    "x": 16,
-    "y": 2
-   }
-  },
-  {
    "symbol": "L",
    "cell": {
-    "x": 20,
+    "x": 8,
     "y": 2
    }
   },
   {
    "symbol": "D",
-   "cell": {
-    "x": 23,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "T",
-   "cell": {
-    "x": 26,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "L",
-   "cell": {
-    "x": 29,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "L",
-   "cell": {
-    "x": 2,
-    "y": 3
-   }
-  },
-  {
-   "symbol": "8",
-   "cell": {
-    "x": 3,
-    "y": 3
-   }
-  },
-  {
-   "symbol": "n",
-   "cell": {
-    "x": 26,
-    "y": 3
-   }
-  },
-  {
-   "symbol": "u",
-   "cell": {
-    "x": 8,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "u",
-   "cell": {
-    "x": 12,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "u",
-   "cell": {
-    "x": 16,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "H",
-   "cell": {
-    "x": 20,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "1",
    "cell": {
     "x": 15,
-    "y": 5
+    "y": 2
    }
   },
   {
-   "symbol": "m",
+   "symbol": "r",
    "cell": {
-    "x": 2,
-    "y": 6
+    "x": 18,
+    "y": 2
    }
   },
   {
-   "symbol": "u",
+   "symbol": "r",
    "cell": {
-    "x": 8,
-    "y": 6
+    "x": 21,
+    "y": 2
    }
   },
   {
-   "symbol": "u",
+   "symbol": "r",
    "cell": {
-    "x": 12,
-    "y": 6
+    "x": 24,
+    "y": 2
    }
   },
   {
-   "symbol": "u",
+   "symbol": "r",
    "cell": {
-    "x": 16,
-    "y": 6
-   }
-  },
-  {
-   "symbol": "f",
-   "cell": {
-    "x": 20,
-    "y": 6
-   }
-  },
-  {
-   "symbol": "D",
-   "cell": {
-    "x": 5,
-    "y": 7
+    "x": 27,
+    "y": 2
    }
   },
   {
    "symbol": "L",
    "cell": {
-    "x": 17,
-    "y": 7
+    "x": 30,
+    "y": 2
    }
   },
   {
-   "symbol": "D",
-   "cell": {
-    "x": 23,
-    "y": 7
-   }
-  },
-  {
-   "symbol": "d",
-   "cell": {
-    "x": 26,
-    "y": 7
-   }
-  },
-  {
-   "symbol": "L",
-   "cell": {
-    "x": 2,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "H",
-   "cell": {
-    "x": 8,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "x",
-   "cell": {
-    "x": 14,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "c",
-   "cell": {
-    "x": 25,
-    "y": 8
-   }
-  },
-  {
-   "symbol": "v",
-   "cell": {
-    "x": 1,
-    "y": 9
-   }
-  },
-  {
-   "symbol": "w",
-   "cell": {
-    "x": 7,
-    "y": 9
-   }
-  },
-  {
-   "symbol": "D",
+   "symbol": "e",
    "cell": {
     "x": 10,
-    "y": 10
+    "y": 3
    }
   },
   {
-   "symbol": "h",
+   "symbol": "o",
    "cell": {
-    "x": 3,
-    "y": 11
+    "x": 14,
+    "y": 3
    }
   },
   {
-   "symbol": "C",
+   "symbol": "k",
    "cell": {
-    "x": 5,
-    "y": 11
-   }
-  },
-  {
-   "symbol": "g",
-   "cell": {
-    "x": 11,
-    "y": 11
-   }
-  },
-  {
-   "symbol": "Z",
-   "cell": {
-    "x": 22,
-    "y": 11
+    "x": 16,
+    "y": 3
    }
   },
   {
    "symbol": "P",
    "cell": {
-    "x": 26,
-    "y": 11
+    "x": 28,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "V",
+   "cell": {
+    "x": 1,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 18,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 21,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 24,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 27,
+    "y": 4
    }
   },
   {
    "symbol": "N",
    "cell": {
-    "x": 29,
+    "x": 6,
+    "y": 5
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 10,
+    "y": 5
+   }
+  },
+  {
+   "symbol": "2",
+   "cell": {
+    "x": 30,
+    "y": 5
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 2,
+    "y": 6
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 8,
+    "y": 6
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 18,
+    "y": 6
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 21,
+    "y": 6
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 24,
+    "y": 6
+   }
+  },
+  {
+   "symbol": "r",
+   "cell": {
+    "x": 27,
+    "y": 6
+   }
+  },
+  {
+   "symbol": "P",
+   "cell": {
+    "x": 10,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 15,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "g",
+   "cell": {
+    "x": 30,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "F",
+   "cell": {
+    "x": 4,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 18,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "3",
+   "cell": {
+    "x": 22,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 6,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 13,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 20,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 26,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "b",
+   "cell": {
+    "x": 1,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "f",
+   "cell": {
+    "x": 14,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "m",
+   "cell": {
+    "x": 24,
     "y": 11
    }
   },
@@ -725,223 +517,64 @@
    }
   },
   {
-   "symbol": "k",
-   "cell": {
-    "x": 4,
-    "y": 12
-   }
-  },
-  {
-   "symbol": "s",
-   "cell": {
-    "x": 1,
-    "y": 13
-   }
-  },
-  {
-   "symbol": "V",
-   "cell": {
-    "x": 4,
-    "y": 13
-   }
-  },
-  {
-   "symbol": "Y",
-   "cell": {
-    "x": 2,
-    "y": 14
-   }
-  },
-  {
-   "symbol": "Q",
-   "cell": {
-    "x": 28,
-    "y": 14
-   }
-  },
-  {
-   "symbol": "i",
-   "cell": {
-    "x": 3,
-    "y": 15
-   }
-  },
-  {
-   "symbol": "j",
-   "cell": {
-    "x": 7,
-    "y": 15
-   }
-  },
-  {
-   "symbol": "l",
-   "cell": {
-    "x": 11,
-    "y": 15
-   }
-  },
-  {
    "symbol": "L",
    "cell": {
-    "x": 23,
-    "y": 15
-   }
-  },
-  {
-   "symbol": "y",
-   "cell": {
-    "x": 11,
-    "y": 16
-   }
-  },
-  {
-   "symbol": "t",
-   "cell": {
-    "x": 16,
-    "y": 16
-   }
-  },
-  {
-   "symbol": "a",
-   "cell": {
-    "x": 19,
-    "y": 16
-   }
-  },
-  {
-   "symbol": "o",
-   "cell": {
-    "x": 22,
-    "y": 16
-   }
-  },
-  {
-   "symbol": "b",
-   "cell": {
-    "x": 25,
-    "y": 16
-   }
-  },
-  {
-   "symbol": "e",
-   "cell": {
-    "x": 28,
-    "y": 16
+    "x": 3,
+    "y": 12
    }
   },
   {
    "symbol": "H",
    "cell": {
-    "x": 1,
-    "y": 17
+    "x": 7,
+    "y": 12
    }
   },
   {
    "symbol": "L",
-   "cell": {
-    "x": 8,
-    "y": 17
-   }
-  },
-  {
-   "symbol": "p",
-   "cell": {
-    "x": 19,
-    "y": 17
-   }
-  },
-  {
-   "symbol": "O",
-   "cell": {
-    "x": 8,
-    "y": 18
-   }
-  },
-  {
-   "symbol": "c",
-   "cell": {
-    "x": 3,
-    "y": 19
-   }
-  },
-  {
-   "symbol": "z",
-   "cell": {
-    "x": 12,
-    "y": 19
-   }
-  },
-  {
-   "symbol": "E",
-   "cell": {
-    "x": 7,
-    "y": 20
-   }
-  },
-  {
-   "symbol": "A",
    "cell": {
     "x": 15,
-    "y": 20
+    "y": 12
    }
   },
   {
    "symbol": "L",
    "cell": {
-    "x": 3,
-    "y": 21
+    "x": 27,
+    "y": 12
    }
   },
   {
-   "symbol": "B",
+   "symbol": "H",
    "cell": {
-    "x": 6,
-    "y": 21
+    "x": 29,
+    "y": 12
    }
   }
  ],
  "props": {
-  "ai": "[{\"at\":\"Z\",\"if\":\"c8_loose\",\"mode\":\"patrol\"}]",
-  "amb_db": "-26",
+  "ai": "[{\"at\":\"P\",\"if\":\"c8_awake\",\"mode\":\"patrol\"}]",
+  "amb_db": "-24",
   "amb_loop": "hum",
   "face": "-90",
-  "music": "drone_c",
-  "pal": "lab"
+  "key": "20",
+  "music": "drone_b",
+  "pal": "relay"
  },
  "walkthrough": [
-  "m",
-  "1",
-  "[\"radio\",\"f\"]",
+  "o",
+  "[\"radio\",\"e\"]",
   "T",
-  "n",
-  "d",
-  "C",
   "k",
-  "s",
-  "Y",
-  "i",
-  "i",
-  "j",
-  "l",
-  "l",
-  "l",
-  "[\"radio\",\"y\"]",
-  "t",
-  "O",
-  "z",
-  "A",
-  "B",
-  "[\"crate\",\"x\",\"w\"]",
-  "K",
-  "Q",
-  "p",
-  "a",
+  "[\"radio\",\"f\"]",
   "b",
-  "b",
-  "b",
-  "e",
-  "e",
-  "N",
+  "[\"choice\",2]",
+  "u",
+  "[\"choice\",0]",
+  "1",
+  "2",
+  "3",
+  "m",
   "M"
  ],
  "sequences": [
@@ -951,97 +584,63 @@
      "command": "line",
      "args": [
       "DANIEL",
-      "Research. Everything's white down here. White's the colour of a place that wants you to think it's clean."
+      "The relay gallery. Every word the uplink carries comes through these racks."
      ],
-     "vo": "daniel_72e885fb37"
-    },
-    {
-     "command": "obj",
-     "args": [
-      "Find out what HELIX-9 was for. Then find a way through to the transport line."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "sfx",
-     "args": [
-      "power_up",
-      "2",
-      "0.8"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "PA",
-      "Annex power restored. Directorate personnel only."
-     ],
-     "vo": "pa_90c91dd15c"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "'Directorate personnel only.' Nobody told it the Directorate never came back."
-     ],
-     "vo": "daniel_0993a34108"
-    },
-    {
-     "command": "obj",
-     "args": [
-      "The annex's inner door has power."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "sfx",
-     "args": [
-      "power_up",
-      "0",
-      "1.4"
-     ]
-    },
-    {
-     "command": "shake",
-     "args": [
-      "0.3"
-     ]
+     "vo": "daniel_40c8145f74"
     },
     {
      "command": "radio_on",
      "args": [
       "true",
-      "101.3"
+      "98.5"
      ]
     },
     {
      "command": "sfx",
      "args": [
-      "glitch",
-      "-6"
+      "static",
+      "-10"
      ]
     },
     {
      "command": "line",
      "args": [
-      "DANIEL? (101.3 MHz)",
-      "Don't open it. Don't just close it. Answer it. And don't do it alone."
+      "KESSLER (98.5 MHz)",
+      "Danny? Danny, you cut out. Talk to me."
      ],
-     "vo": "daniel_d2bf550d27"
+     "vo": "kessler_632b86359d"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "Danny? Danny, you cut out. Talk to me."
+     ],
+     "vo": "kessler_632b86359d"
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "That's me. Me, later. Telling me something I haven't worked out yet."
+      "...Pete?"
      ],
-     "vo": "daniel_00f8d5e8a3"
+     "vo": "daniel_9182c9abbb"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "I'm here. Why is there an echo on this line?"
+     ],
+     "vo": "kessler_e65c6298c3"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "Four hours, Danny. Check in on the hour."
+     ],
+     "vo": "kessler_9ea0912f2e"
     },
     {
      "command": "radio_on",
@@ -1050,16 +649,17 @@
      ]
     },
     {
-     "command": "journal",
+     "command": "line",
      "args": [
-      "The prototype",
-      "The 1:20 prototype Aperture received one message, on 101.3, in my voice:\n\n'Don't open it. Don't just close it. Answer it. And don't do it alone.'"
-     ]
+      "DANIEL",
+      "Two of him. One of them's Pete. The other one went up the line with me, out of the Signal Room."
+     ],
+     "vo": "daniel_77a6e8d422"
     },
     {
-     "command": "flag",
+     "command": "obj",
      "args": [
-      "c8_proto"
+      "Two Kesslers on one line. Find out which is real: the Directorate's line-tap room is next door."
      ]
     }
    ]
@@ -1067,11 +667,151 @@
   {
    "steps": [
     {
+     "command": "cine",
+     "args": [
+      "true"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "power_down",
+      "0"
+     ]
+    },
+    {
+     "command": "shake",
+     "args": [
+      "0.35"
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1"
+     ]
+    },
+    {
      "command": "radio_on",
      "args": [
       "true",
-      "101.3"
+      "98.5"
      ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "static",
+      "-12"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "Danny? ...It's gone quiet. No echo. It's just me on here."
+     ],
+     "vo": "kessler_16cd973c8a"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "Me and the night crew. Three of them, right here, looking at me like I've lost it."
+     ],
+     "vo": "kessler_bf708ecde2"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Keep them there. Nobody listens alone, Pete. Not tonight. Not ever."
+     ],
+     "vo": "daniel_63c012770e"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "It's day ten out here, Danny. Come home."
+     ],
+     "vo": "kessler_62c9f95dd2"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Not yet. There's somebody down here who's waited twenty-eight years for anyone to answer. I'm not leaving her on her own."
+     ],
+     "vo": "daniel_2be2a7ddae"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "...Then check in on the hour. And every time you call, I'll ask you something only you would know."
+     ],
+     "vo": "kessler_4207981c7b"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Good. Every time."
+     ],
+     "vo": "daniel_9ee4ac6d3d"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "96.1"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "glitch",
+      "-10"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Daniel. Whoever that was — you just told him not to listen alone."
+     ],
+     "vo": "mira_57bf1edb0d"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Hale's rule."
+     ],
+     "vo": "daniel_3c50a2240d"
+    },
+    {
+     "command": "line",
+     "args": [
+      "MIRA (96.1 MHz)",
+      "Lind's first. Then Hale's. We said it to each other like a prayer. And then, one by one, every one of us did it anyway."
+     ],
+     "vo": "mira_de39a63b6f"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "PA",
+      "Dish path offline."
+     ],
+     "vo": "pa_97d75d0ecb"
     },
     {
      "command": "sfx",
@@ -1083,83 +823,47 @@
     {
      "command": "line",
      "args": [
-      "DANIEL? (101.3 MHz)",
-      "In twenty seconds it comes through the south door. Get in a locker. Don't look at it."
+      "KESSLER? (PA)",
+      "Four hours, Danny."
      ],
-     "vo": "daniel_8c71cc1234"
+     "vo": "kessler_29ea1a0aeb"
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "That's me again. My voice. Telling me what happens next."
+      "And you're still in here with me. Fine. Better in here than out there."
      ],
-     "vo": "daniel_0b7f3e993e"
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "false"
-     ]
-    },
-    {
-     "command": "toast",
-     "args": [
-      "101.3 MHz — FORECAST. What it tells you will happen, happens."
-     ]
-    },
-    {
-     "command": "obj",
-     "args": [
-      "Hide. Now."
-     ]
-    },
-    {
-     "command": "wait",
-     "args": [
-      "14"
-     ]
-    },
-    {
-     "command": "sfx",
-     "args": [
-      "door",
-      "0",
-      "0.7",
-      "Z"
-     ]
+     "vo": "daniel_bc498499cc"
     },
     {
      "command": "flag",
      "args": [
-      "c8_loose"
+      "c8_clean"
      ]
     },
     {
-     "command": "listener",
+     "command": "checkpoint",
      "args": [
-      "spawn",
-      "Z",
-      "patrol"
-     ]
-    },
-    {
-     "command": "listener",
-     "args": [
-      "seek",
-      "1"
-     ]
-    },
-    {
-     "command": "wait",
-     "args": [
-      "8"
+      "V"
      ]
     },
     {
      "command": "obj",
      "args": [
-      "Find a way out: the transport exit needs a research keycard, and the lab lockdown lifted at the release console."
+      "The research labs are through the east door of the lower gallery."
+     ]
+    },
+    {
+     "command": "listener",
+     "args": [
+      "stalk"
+     ]
+    },
+    {
+     "command": "cine",
+     "args": [
+      "false"
      ]
     }
    ]
@@ -1167,33 +871,33 @@
   {
    "steps": [
     {
-     "command": "line",
+     "command": "if",
      "args": [
-      "DANIEL (88.0 MHz)",
-      "Peter Kessler was twenty-nine in nineteen ninety-eight. Directorate liaison to HELIX-9."
+      "c8_f1"
      ],
-     "vo": "daniel_ffeabc7eb0"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL (88.0 MHz)",
-      "He drove up the mountain at six that morning to collect Subject D. He found the blast door rusted shut, and a gate guard who would not tell him where the baby had gone."
-     ],
-     "vo": "daniel_b3193d3a5f"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL (88.0 MHz)",
-      "He never stopped looking. He just stopped looking for Subject D, and started looking for me."
-     ],
-     "vo": "daniel_f6f051d229"
-    },
+     "then": 3,
+     "else": -1
+    }
+   ]
+  },
+  {
+   "steps": [
     {
      "command": "if",
      "args": [
-      "ss1"
+      "c8_f2"
+     ],
+     "then": 4,
+     "else": -1
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "if",
+     "args": [
+      "c8_f3"
      ],
      "then": 5,
      "else": -1
@@ -1203,166 +907,75 @@
   {
    "steps": [
     {
-     "command": "if",
+     "command": "group",
      "args": [
-      "ss2"
-     ],
-     "then": 6,
-     "else": -1
+      "clean"
+     ]
     }
    ]
   },
   {
    "steps": [
     {
-     "command": "if",
+     "command": "sfx",
      "args": [
-      "ss3"
+      "glitch",
+      "-6"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK B",
+      "Four hours, Danny. Check in on the hour."
+     ],
+     "vo": "kessler_ade9345914"
+    },
+    {
+     "command": "ifnot",
+     "args": [
+      "c8_awake"
      ],
      "then": 7,
      "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
+    },
     {
-     "command": "if",
+     "command": "listener",
      "args": [
-      "ss4"
-     ],
-     "then": 8,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "ss5"
-     ],
-     "then": 9,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "ss6"
-     ],
-     "then": 10,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "ach",
-     "args": [
-      "static_between"
+      "seek",
+      "u"
      ]
     },
-    {
-     "command": "toast",
-     "args": [
-      "88.0 is quiet now. Every message is in the journal."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "COLONEL (TAPE, 1998)",
-      "Long Ear, status. The Director is resisting transfer. I've reminded her that the boy is a Directorate asset the moment he can hear a carrier without a set."
-     ],
-     "vo": "colonel_f5c9ad3709"
-    },
-    {
-     "command": "line",
-     "args": [
-      "COLONEL (TAPE, 1998)",
-      "When Run Nineteen completes, we take him up the mountain at six. My liaison will handle it. Young man. Very keen."
-     ],
-     "vo": "colonel_202d8df1b8"
-    },
-    {
-     "command": "line",
-     "args": [
-      "COLONEL (TAPE, 1998)",
-      "If the boy is half of what Voss says he is, we'll never need a receiver again. We'll just need him."
-     ],
-     "vo": "colonel_16536f6741"
-    }
-   ]
-  },
-  {
-   "steps": [
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "'No toys. Toys are noise.' That cot was for me."
+      "Something that's never been on a radio. Something he only ever said to my face."
      ],
-     "vo": "daniel_ec7a27e850"
+     "vo": "daniel_836dc78dd5"
     }
    ]
   },
   {
    "steps": [
     {
-     "command": "pulse",
-     "args": []
-    },
-    {
-     "command": "sfx",
+     "command": "flag",
      "args": [
-      "clicks",
-      "2",
-      "0.6",
-      "O"
+      "c8_awake"
      ]
     },
     {
      "command": "listener",
      "args": [
       "spawn",
-      "j",
-      "stalk"
+      "P",
+      "patrol"
      ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "It's in the relay room. Between me and the only way out."
-     ],
-     "vo": "daniel_723a82734f"
     },
     {
      "command": "toast",
      "args": [
-      "Watch it. It won't move while you're looking at it."
-     ]
-    },
-    {
-     "command": "wait",
-     "args": [
-      "6"
-     ]
-    },
-    {
-     "command": "lights",
-     "args": [
-      "true"
+      "Every question goes out on the line. Something else heard it too."
      ]
     }
    ]
@@ -1372,56 +985,20 @@
     {
      "command": "sfx",
      "args": [
-      "power_up",
-      "-2",
-      "1.2"
+      "power_down",
+      "-8"
      ]
     },
     {
-     "command": "flag",
+     "command": "toast",
      "args": [
-      "c8_lockdown"
+      "Rack B fuse pulled."
      ]
     },
     {
-     "command": "listener",
+     "command": "group",
      "args": [
-      "seek",
-      "K"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "PA",
-      "Laboratory lockdown lifted. Transport airlock released."
-     ],
-     "vo": "pa_0287b22402"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "One man, two keys. Hale would hate this."
-     ],
-     "vo": "daniel_e5ecca9f16"
-    },
-    {
-     "command": "if",
-     "args": [
-      "u:c8_k1"
-     ],
-     "then": 15,
-     "else": 16
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "obj",
-     "args": [
-      "Lockdown's lifted and you have the keycard. The transport line is at the east end of the south corridor."
+      "fuses"
      ]
     }
    ]
@@ -1429,9 +1006,45 @@
   {
    "steps": [
     {
-     "command": "obj",
+     "command": "sfx",
      "args": [
-      "Lockdown's lifted. Now the research keycard — try the cold room off the south corridor."
+      "power_down",
+      "-8"
+     ]
+    },
+    {
+     "command": "toast",
+     "args": [
+      "Rack B fuse pulled."
+     ]
+    },
+    {
+     "command": "group",
+     "args": [
+      "fuses"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "sfx",
+     "args": [
+      "power_down",
+      "-8"
+     ]
+    },
+    {
+     "command": "toast",
+     "args": [
+      "Rack B fuse pulled."
+     ]
+    },
+    {
+     "command": "group",
+     "args": [
+      "fuses"
      ]
     }
    ]
@@ -1448,9 +1061,9 @@
      "command": "line",
      "args": [
       "DANIEL",
-      "Rails, going down into the dark. Of course they are."
+      "Labs. Whatever they were really doing down here, it's through this door."
      ],
-     "vo": "daniel_ed3f709021"
+     "vo": "daniel_d629a35575"
     },
     {
      "command": "fade",
@@ -1470,58 +1083,10 @@
     {
      "command": "line",
      "args": [
-      "EVELYN (TAPE)",
-      "Run nineteen is tomorrow night. Tonight. It's past midnight. Tonight."
+      "DANIEL",
+      "They cut every call home at the first word that mattered. No wonder nobody down here said anything real on a line."
      ],
-     "vo": "evelyn_a67af479a1"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Marcus wants me to stop. Sara wants Danny off the mountain. Mira won't look at me."
-     ],
-     "vo": "evelyn_bb3cb506e6"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Here is what I know. The correspondent isn't on the other side of the Aperture. It's in the line itself. It's made of the line."
-     ],
-     "vo": "evelyn_44b825ed06"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Every voice that ever went out and never came back — it's that. It's what's left of them. And it is so hungry to be heard."
-     ],
-     "vo": "evelyn_04307b8a04"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Open the Aperture all the way and it comes through. Close it all the way and the echo stops for ever — everything that's left of them goes silent, and we never hear any of it again."
-     ],
-     "vo": "evelyn_40e810e4b4"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "I keep thinking there's a third way. A way to answer it. To give it what it wants without letting it out."
-     ],
-     "vo": "evelyn_48f5001373"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "I'm going to try. God help me. I'm going to try."
-     ],
-     "vo": "evelyn_5159eede90"
+     "vo": "daniel_650d4533fc"
     }
    ]
   },
@@ -1530,51 +1095,102 @@
     {
      "command": "line",
      "args": [
-      "DANIEL",
-      "Subject D. 'It wants him. It's been listening for him.'"
+      "OPERATOR (TAPE, 1998)",
+      "Line tap, sixteenth October. Order Eleven: every call in or out of HELIX-9 is recorded, and personal calls are cut at the first personal word."
      ],
-     "vo": "daniel_4da7c6b5ba"
+     "vo": "operator_e2a9ff105f"
     },
     {
      "command": "line",
      "args": [
-      "DANIEL",
-      "The beacon asked for me by name. Arlen, Daniel. Like it already knew where to look."
+      "OPERATOR (TAPE, 1998)",
+      "Twenty-one oh-two. Okafor to Halden. Terminated. The word was 'love'."
      ],
-     "vo": "daniel_6f4eafa7a0"
+     "vo": "operator_c9b2761d18"
+    },
+    {
+     "command": "line",
+     "args": [
+      "OPERATOR (TAPE, 1998)",
+      "Twenty-two fourteen. Hale to an outside number. Terminated. Personal content: 'Katie'."
+     ],
+     "vo": "operator_a1f3cbcbf8"
+    },
+    {
+     "command": "line",
+     "args": [
+      "OPERATOR (TAPE, 1998)",
+      "Twenty-three oh-four. The Director, from her quarters. No number dialled. She's singing to the dial tone. ...I let that one run. Log it how you like."
+     ],
+     "vo": "operator_5c996c8f98"
+    },
+    {
+     "command": "line",
+     "args": [
+      "OPERATOR (TAPE, 1998)",
+      "Twenty-three nineteen. Hale to an outside number, again. Except Chief Hale is standing behind my chair, reading this log. ...Terminating. Terminating."
+     ],
+     "vo": "operator_08889a5c94"
+    },
+    {
+     "command": "line",
+     "args": [
+      "HALE (TAPE, 1998)",
+      "Don't log it. Take the headset off. And don't you ever sit this desk on your own again."
+     ],
+     "vo": "hale_ba5c5875d8"
     }
    ]
   },
   {
    "steps": [
     {
-     "command": "wait",
+     "command": "line",
      "args": [
-      "30"
-     ]
+      "OKAFOR (1998)",
+      "Jonah. Your mother rang the switchboard again. Third time tonight."
+     ],
+     "vo": "okafor_da6bd2f4d4"
     },
     {
-     "command": "pulse",
-     "args": []
+     "command": "line",
+     "args": [
+      "PELL (1998)",
+      "My mother is two hundred miles away, Tunde. She doesn't know this number. Nobody knows this number."
+     ],
+     "vo": "pell_a20ded0b3f"
     },
     {
-     "command": "listener",
+     "command": "line",
      "args": [
-      "seek",
-      "1"
-     ]
+      "OKAFOR (1998)",
+      "Then ask her something. Not 'how are you'. Something she has only ever said to your face. In the kitchen, not on a telephone."
+     ],
+     "vo": "okafor_6d9fd34680"
     },
     {
-     "command": "wait",
+     "command": "line",
      "args": [
-      "20"
-     ]
+      "PELL (1998)",
+      "And if she can't answer?"
+     ],
+     "vo": "pell_b88cc7a138"
     },
     {
-     "command": "lights",
+     "command": "line",
      "args": [
-      "true"
-     ]
+      "OKAFOR (1998)",
+      "Then it isn't your mother. You hang up, and you come and sit with me for a while. Nobody listens alone."
+     ],
+     "vo": "okafor_11362e1665"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Something only ever said face to face. It can't say what it's never heard."
+     ],
+     "vo": "daniel_b448a3c339"
     }
    ]
   },
@@ -1584,17 +1200,118 @@
      "command": "line",
      "args": [
       "DANIEL? (101.3 MHz)",
-      "In thirty seconds the lights go out. It will be listening between the tanks. Walk. Don't run."
+      "—ask him what he told you in the depot yard. The day he hired you. Nothing else works."
      ],
-     "vo": "daniel_47d1c8979f"
+     "vo": "daniel_c58fbbec37"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL? (101.3 MHz)",
+      "And don't stay at the headset after. Everything you ask goes out on the line, and it listens back."
+     ],
+     "vo": "daniel_85fb61ce0e"
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "Walk, don't run. Okay. Okay."
+      "My voice. Telling me what I'm about to do."
      ],
-     "vo": "daniel_e9f006bd06"
+     "vo": "daniel_6ce4747400"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "cine",
+     "args": [
+      "true"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "click",
+      "0"
+     ]
+    },
+    {
+     "command": "ifnot",
+     "args": [
+      "c8_headset"
+     ],
+     "then": 17,
+     "else": -1
+    },
+    {
+     "command": "choice",
+     "args": [
+      "Ask Northline:"
+     ],
+     "options": [
+      {
+       "label": "\"How long have I been gone?\"",
+       "sequence": 18
+      },
+      {
+       "label": "\"Where did you send me?\"",
+       "sequence": 19
+      },
+      {
+       "label": "\"What did you tell me the day you hired me?\"",
+       "sequence": 20
+      }
+     ]
+    },
+    {
+     "command": "cine",
+     "args": [
+      "false"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "flag",
+     "args": [
+      "c8_headset"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Directorate line tap. It splits the uplink by path: the buried hardline in the left ear, the dish path in the right."
+     ],
+     "vo": "daniel_439e9906df"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK A",
+      "Danny? You still there?"
+     ],
+     "vo": "kessler_9c9f3dbadf"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK B",
+      "Danny? You still there?"
+     ],
+     "vo": "kessler_54aa1cb558"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Both of them. Okay. One question. Make it count."
+     ],
+     "vo": "daniel_7f44ffbfc0"
     }
    ]
   },
@@ -1604,9 +1321,192 @@
      "command": "line",
      "args": [
       "DANIEL",
-      "Research keycard. 'E. VOSS — ALL AREAS.'"
+      "Pete. How long have I been gone?"
      ],
-     "vo": "daniel_5229ea4187"
+     "vo": "daniel_dd1268b871"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK A",
+      "Nine days. Ten, nearly. Danny, what is—"
+     ],
+     "vo": "kessler_85a1fd88a1"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK B",
+      "Danny, you've been gone nine days."
+     ],
+     "vo": "kessler_94e96aa4ad"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "They both know. He said it to me on the uplink, so it heard it too."
+     ],
+     "vo": "daniel_df778c7a01"
+    },
+    {
+     "command": "group",
+     "args": [
+      "wrong_q"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Pete. The job. Where did you send me?"
+     ],
+     "vo": "daniel_514ad4ce13"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK A",
+      "HELIX-9, the beacon job. Danny, you know where you are—"
+     ],
+     "vo": "kessler_3286bfc4ca"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK B",
+      "'Request communications technician. Arlen, Daniel.' Over and over. Your name, Danny."
+     ],
+     "vo": "kessler_ef3fa61b25"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Both again. Anything we ever said on a radio, it already has."
+     ],
+     "vo": "daniel_9e2bf1a5c1"
+    },
+    {
+     "command": "group",
+     "args": [
+      "wrong_q"
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Pete. The day you hired me. The depot yard. What did you say to me?"
+     ],
+     "vo": "daniel_7c4148e1fc"
+    },
+    {
+     "command": "wait",
+     "args": [
+      "1.2"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK A",
+      "...Everybody gets one bad night, Danny. You don't get to have it twice."
+     ],
+     "vo": "kessler_8af21224eb"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK B",
+      "Four hours, Danny. Four hours, Danny."
+     ],
+     "vo": "kessler_226c25daf5"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Rack A. The hardline. That's him."
+     ],
+     "vo": "daniel_1ba82c8b8c"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "He said that to my face, in the snow. Neither of us ever said it on a radio. It's never heard it, so it can't say it."
+     ],
+     "vo": "daniel_25d632e23f"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK A",
+      "Danny, who else is on this line?"
+     ],
+     "vo": "kessler_6af941dfce"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Pete, listen. Is anybody in the room with you?"
+     ],
+     "vo": "daniel_e7ca25ed1a"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK A",
+      "It's the middle of the night. It's me and the coffee machine."
+     ],
+     "vo": "kessler_894637a175"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Wake someone. Anyone. Don't sit alone with that set switched on. Not tonight."
+     ],
+     "vo": "daniel_c4c2783c8f"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER — RACK A",
+      "...Okay. I'm waking the night crew. Danny, what is this?"
+     ],
+     "vo": "kessler_75489aa987"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Something that only talks to people on their own. I'm cutting the dish path. Whatever's on B stays in the mountain with me."
+     ],
+     "vo": "daniel_e700e40b02"
+    },
+    {
+     "command": "journal",
+     "args": [
+      "Two Kesslers",
+      "Pete Kessler, twice, on one uplink, half a second apart. Rack A — the buried hardline — is Pete. Rack B — the dish path — is the thing that rode the uplink out of the Signal Room.\n\nI asked him what he said the day he hired me, in the depot yard, eight months after Harrow Pass: 'Everybody gets one bad night, Danny. You don't get to have it twice.'\n\nHe said it to my face. Neither of us ever said it on a radio. It couldn't answer."
+     ]
+    },
+    {
+     "command": "flag",
+     "args": [
+      "c8_verified"
+     ]
     },
     {
      "command": "checkpoint",
@@ -1615,290 +1515,42 @@
      ]
     },
     {
-     "command": "obj",
+     "command": "ifnot",
      "args": [
-      "The transport line is through the door at the east end of the south corridor."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "cine",
-     "args": [
-      "true"
-     ]
-    },
-    {
-     "command": "cam",
-     "args": [
-      "v",
-      "m",
-      "3",
-      "",
-      "1.5",
-      "1.2"
-     ]
-    },
-    {
-     "command": "monitor",
-     "args": [
-      "[\"DIRECTORATE OF SIGNAL RESEARCH\",\"PROJECT ECHO — BRIEFING 04/96\",\"CLASSIFICATION: HELIX\"]",
-      "1.2"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (BRIEFING, 1996)",
-      "Gentlemen. Every radio signal ever transmitted is still travelling. You know that. It thins, it scatters, but it doesn't stop."
+      "c8_awake"
      ],
-     "vo": "evelyn_24a0dc2452"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (BRIEFING, 1996)",
-      "What you don't know is that some of it comes back. Not reflected — returned, through a layer of the deep crust we're calling the echo shelf. Delayed by years. Sometimes decades."
-     ],
-     "vo": "evelyn_15a66f6173"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (BRIEFING, 1996)",
-      "And some of it arrives before it was sent."
-     ],
-     "vo": "evelyn_f0abcdb707"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (BRIEFING, 1996)",
-      "HELIX-9 sits on the thinnest point of that shelf on this continent. With the array, we hear the past. With the Aperture, we believe we can hear the future."
-     ],
-     "vo": "evelyn_49b979bf01"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DIRECTORATE (BRIEFING, 1996)",
-      "And transmit?"
-     ],
-     "vo": "directorate_9a6887af7c"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (BRIEFING, 1996)",
-      "In principle, both ways. The Aperture isn't a receiver, Colonel. It's a door."
-     ],
-     "vo": "evelyn_13c58c5710"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DIRECTORATE (BRIEFING, 1996)",
-      "Then what's on the other side of it, Doctor?"
-     ],
-     "vo": "directorate_8c9839784a"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (BRIEFING, 1996)",
-      "Everything anyone has ever said. Waiting to be heard."
-     ],
-     "vo": "evelyn_c33e8d427d"
-    },
-    {
-     "command": "monitor",
-     "args": [
-      "[\"PHASE III — THE APERTURE\",\"\\\"OPEN THE LINE BOTH WAYS\\\"\"]",
-      "1.8"
-     ]
-    },
-    {
-     "command": "camoff",
-     "args": []
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "They didn't build a listening post. They built a door."
-     ],
-     "vo": "daniel_3edebd640d"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "'Whatever happens, do not open the door.'"
-     ],
-     "vo": "daniel_5c786854e6"
-    },
-    {
-     "command": "flag",
-     "args": [
-      "c8_brief"
-     ]
-    },
-    {
-     "command": "cine",
-     "args": [
-      "false"
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "sfx",
-     "args": [
-      "metal",
-      "2",
-      "0.6"
-     ]
-    },
-    {
-     "command": "shake",
-     "args": [
-      "0.3"
-     ]
-    },
-    {
-     "command": "flag",
-     "args": [
-      "c8_annex_found"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "It's on rails. The whole shelf rolls back — and there's a door in the floor wall behind it."
-     ],
-     "vo": "daniel_0c51bcb5ee"
-    },
-    {
-     "command": "obj",
-     "args": [
-      "A hidden door under the cold room. Whatever the Directorate kept down here, it's behind it."
-     ]
+     "then": 21,
+     "else": -1
     },
     {
      "command": "listener",
      "args": [
       "seek",
-      "s"
+      "u"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "Cut the dish path: pull the three Rack B fuses in the relay gallery."
      ]
     }
    ]
   },
   {
    "steps": [
-    {
-     "command": "sfx",
-     "args": [
-      "metal",
-      "-2",
-      "0.7",
-      "w"
-     ]
-    },
-    {
-     "command": "toast",
-     "args": [
-      "The far pedal is held down."
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Pedal's down. Nobody works alone, Hale said. Fine. I've got a crate."
-     ],
-     "vo": "daniel_1e2894de34"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "DIRECTORATE (93.3 MHz)",
-      "Long Ear. Long Ear. Five. Two. Seven. Zero. Long Ear."
-     ],
-     "vo": "directorate_bf695bac66"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DIRECTORATE (93.3 MHz)",
-      "Long Ear. Five. Two. Seven. Zero."
-     ],
-     "vo": "directorate_067d184308"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Five-two-seven-zero. A numbers station with one listener."
-     ],
-     "vo": "daniel_2659dfdf28"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "cine",
-     "args": [
-      "true"
-     ]
-    },
-    {
-     "command": "monitor",
-     "args": [
-      "[\"DIRECTORATE OF SIGNAL RESEARCH\",\"PROJECT LONG EAR\",\"OBJECTIVE: A LISTENER WHO REQUIRES NO EQUIPMENT\",\"SUBJECT: D.  (14 MONTHS)\",\"TRANSFER: 17 OCT 1998 — 06:00\",\"LIAISON: P. K—\"]",
-      "2"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "'A listener who requires no equipment.' They didn't want the Door. They wanted the baby who could hear through it."
-     ],
-     "vo": "daniel_94196e768a"
-    },
-    {
-     "command": "journal",
-     "args": [
-      "Project Long Ear",
-      "The Directorate's own programme, run from a hidden annex under the research labs. Objective: a listener who requires no equipment. Subject: D., fourteen months. Transfer scheduled for 06:00 on 17 October 1998.\n\nThe liaison's name is cut off on the screen: P. K—"
-     ]
-    },
     {
      "command": "flag",
      "args": [
-      "c8_longear"
+      "c8_awake"
      ]
     },
     {
-     "command": "ach",
+     "command": "listener",
      "args": [
-      "long_ear"
-     ]
-    },
-    {
-     "command": "cine",
-     "args": [
-      "false"
+      "spawn",
+      "P",
+      "patrol"
      ]
     }
    ]

@@ -233,7 +233,32 @@ Legend: `K` Door · `M` Door · `N` Document — “Sticky note on the storeroom
 
 ---
 
-## CHAPTER 08 — THE ECHO PROJECT
+## CHAPTER 08 — NORTHLINE
+
+Palette: **relay** · ceiling height palette default · grid 32×14 cells (64×28 m)
+
+```
+################################
+#..L.#u...T....#.....1...R.....#
+#.S..D..L......D..r..r..r..r..L#
+#....#....e...o#k...........P..#
+#V...#.........#..r..r..r..r...#
+#....#N...L....#..............2#
+##D#####D#######..r..r..r..r...#
+#.........P....D..............g#
+#...F..........#..L...3........#
+######D######D######D#####D#####
+#.........#........#.....#.....#
+#b........#...f....#....m#.....M
+#..L...H..#....L...#.....#.L.H.#
+################################
+```
+Legend: `1` Interaction — “Pull a Rack B fuse” · `2` Interaction — “Pull a Rack B fuse” · `3` Interaction — “Pull a Rack B fuse” · `M` Door · `N` Document — “Line tap — liaison traffic” · `T` Tape — “Line tap — operator log, 16 Oct 1998” · `b` Pickup — Power cell · `e` Radio 89.1 MHz — “Okafor — 'something she only said to your face'” · `f` Radio 101.3 MHz — “Forecast — the depot yard” · `g` 107.9 writing · `k` Document — “Taped inside a rack door” · `m` Pickup — Medkit · `o` Document — “Standing Order 11” · `r` prop: rack · `u` Interaction — “Line-tap headset — ask Northline a question”
+
+
+---
+
+## CHAPTER 09 — THE ECHO PROJECT
 
 Palette: **lab** · ceiling height palette default · grid 32×23 cells (64×46 m)
 
@@ -267,7 +292,34 @@ Legend: `1` Trigger `1` · `8` Radio 88 MHz — “88.0 — the second signal (4
 
 ---
 
-## CHAPTER 09 — DEAD LINE
+## CHAPTER 10 — THE FORECAST DESK
+
+Palette: **bureau** · ceiling height palette default · grid 32×16 cells (64×32 m)
+
+```
+################################
+#..o...#...L..A...#.c..c..c..c.#
+#.S....D..........D...........L#
+#...L..#h....Y..P.#.c..c..c..c.#
+#V.....#....N.....#....k......H#
+###D#######D########D###########
+#..............L.........#.....#
+#.d..d..d..d..d..d.......#....O#
+#t...........F...........K.....#
+#.d..d..d..d..d..d..P....#....L#
+#..L...........f.........#T....#
+#.d..d..d..d..d..d.......#..x..#
+####D#############D#############
+#p........q#......L.....E......M
+#.L.....H..#...P..........H...m#
+################################
+```
+Legend: `A` Document — “Echo shelf — site survey” · `E` Document — “Order 14” · `K` Door · `M` Door · `N` Document — “The liaison's desk” · `O` Document — “Contingency Order 98/16” · `T` Tape — “The Colonel — Forecast Bureau, 16 Oct 1998” · `Y` marker (camera / spawn point) · `c` prop: cabinet · `d` prop: desk · `f` Radio 101.3 MHz — “Forecast — the bell” · `h` 107.9 writing · `k` Pickup — The Colonel's office key · `m` Pickup — Medkit · `o` Document — “Directorate floor — visitor log” · `p` Document — “Post censor — standing instruction” · `q` Pickup — Power cell · `t` Interaction — “Read the duty teletype” · `x` Document — “Forecast transcript — 17 Oct 1998, sheet 1”
+
+
+---
+
+## CHAPTER 11 — DEAD LINE
 
 Palette: **transport** · ceiling height palette default · grid 32×17 cells (64×34 m)
 
@@ -295,7 +347,7 @@ Legend: `O` Door · `Q` Document — “Mira's notebook — page 4 of 5” · `R
 
 ---
 
-## CHAPTER 10 — WHAT LISTENS
+## CHAPTER 12 — WHAT LISTENS
 
 Palette: **containment** · ceiling height palette default · grid 32×13 cells (64×26 m)
 
@@ -319,7 +371,7 @@ Legend: `1` Trigger `1` · `8` Radio 88 MHz — “88.0 — the second signal (5
 
 ---
 
-## CHAPTER 11 — EVERY VOICE EVER LOST
+## CHAPTER 13 — EVERY VOICE EVER LOST
 
 Palette: **archive** · ceiling height palette default · grid 32×15 cells (64×30 m)
 
@@ -345,7 +397,33 @@ Legend: `B` Interaction — “Search the shelf — Box 19” · `G` 107.9 writi
 
 ---
 
-## CHAPTER 12 — 02:43
+## CHAPTER 14 — UNDELIVERED
+
+Palette: **holding** · ceiling height palette default · grid 30×15 cells (60×30 m)
+
+```
+##############################
+#.....#N.T...p.....#......R..#
+#3.S..D..t..t..t...D....e....#
+M.....#.....L......#..L.....1#
+#V..L.#..t..t..t..r#.........#
+###D####D#######D#######D#####
+#.....#..............#.......#
+#b....#.s..s..s..s.s.#......2#
+#..L..#..............#..L....#
+#.....D.s..s..s..s.s.D.......#
+#.....#..............#..P....#
+#..P..#.s..s..s..s.s.#.......#
+#H....#.....P.......g#..m....#
+#.....#k...L......a..#.H.....#
+##############################
+```
+Legend: `1` Interaction — “Release the car brake” · `2` Interaction — “Pull the counterweight pin” · `3` Interaction — “Call the lift car” · `M` Door · `N` Document — “A birthday card, held” · `T` Tape — “Holding clerk — bag nine” · `a` Document — “Bag nine — A. Okafor to T. Okafor” · `b` Pickup — Power cell · `e` Radio 89.1 MHz — “Mira, 02:49 — stop B” · `g` 107.9 writing · `k` Document — “Bag four — K. Hale to M. Hale” · `m` Pickup — Medkit · `p` Document — “Bag seven — J. Pell to his mother” · `r` Document — “Holding — post register” · `s` prop: shelf · `t` prop: table
+
+
+---
+
+## CHAPTER 15 — 02:43
 
 Palette: **chamber** · ceiling height palette default · grid 32×17 cells (64×34 m)
 
@@ -373,7 +451,7 @@ Legend: `8` Radio 88 MHz — “88.0 — the second signal (6 of 6)” · `G` Do
 
 ---
 
-## CHAPTER 13 — THE LAST TRANSMISSION
+## CHAPTER 16 — THE LAST TRANSMISSION
 
 Palette: **chamber** · ceiling height 7.5 · grid 24×14 cells (48×28 m)
 

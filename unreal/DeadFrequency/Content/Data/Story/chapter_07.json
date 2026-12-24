@@ -23,7 +23,7 @@
    "symbol": "M",
    "kind": "door",
    "props": {
-    "msg": "Research labs. Locked down until comms report in. Fine. Comms will report in.",
+    "msg": "Relay gallery, then the labs. Locked down until comms report in. Fine. Comms will report in.",
     "needflag": "c7_uplink"
    },
    "sequence": 2,
@@ -502,6 +502,7 @@
   "amb_db": "-22",
   "amb_loop": "hum",
   "face": "180",
+  "key": "7",
   "music": "drone_c",
   "pal": "comms"
  },
@@ -588,9 +589,9 @@
      "command": "line",
      "args": [
       "DANIEL",
-      "Labs. Whatever they were really doing down here, it's through this door."
+      "The relay gallery. Every word on the uplink goes through those racks. Including the ones that aren't Kessler's."
      ],
-     "vo": "daniel_d629a35575"
+     "vo": "daniel_df3da592c7"
     },
     {
      "command": "fade",
@@ -1030,7 +1031,7 @@
     {
      "command": "obj",
      "args": [
-      "The research labs are through the door at the east end of the corridor."
+      "The relay gallery — and the labs past it — are through the door at the east end of the corridor."
      ]
     },
     {

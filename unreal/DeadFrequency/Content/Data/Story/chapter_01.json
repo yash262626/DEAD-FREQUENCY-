@@ -670,6 +670,7 @@
   "ext_mode": "storm",
   "exterior": "true",
   "face": "-90",
+  "key": "1",
   "music": "drone_a",
   "pal": "entrance"
  },

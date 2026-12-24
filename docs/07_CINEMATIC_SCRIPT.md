@@ -435,8 +435,66 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 **DANIEL** — No way back up. And she's down there. So: down.
 *(story flag `c7_uplink`)*
 *CHECKPOINT — game saved*
-*OBJECTIVE — The research labs are through the door at the east end of the corridor.*
+*OBJECTIVE — The relay gallery — and the labs past it — are through the door at the east end of the corridor.*
 *THE LISTENER — ambush*
+*— control returns to the player —*
+
+### Door
+
+*— cinematic begins (player control locked, subtitles, skip enabled) —*
+**DANIEL** — The relay gallery. Every word on the uplink goes through those racks. Including the ones that aren't Kessler's.
+*FADE TO BLACK (1.5s)*
+*→ NEXT CHAPTER*
+
+
+---
+
+## CHAPTER 08 — NORTHLINE
+
+### Interaction — “Line-tap headset — ask Northline a question”
+
+*— cinematic begins (player control locked, subtitles, skip enabled) —*
+*SFX — click*
+*[unless `c8_headset`:]*
+  *(story flag `c8_headset`)*
+  **DANIEL** — Directorate line tap. It splits the uplink by path: the buried hardline in the left ear, the dish path in the right.
+  **KESSLER — RACK A** — Danny? You still there?
+  **KESSLER — RACK B** — Danny? You still there?
+  **DANIEL** — Both of them. Okay. One question. Make it count.
+*[PLAYER CHOICE — "Ask Northline:"]*
+- **"How long have I been gone?"**
+  **DANIEL** — Pete. How long have I been gone?
+  **KESSLER — RACK A** — Nine days. Ten, nearly. Danny, what is—
+  **KESSLER — RACK B** — Danny, you've been gone nine days.
+  **DANIEL** — They both know. He said it to me on the uplink, so it heard it too.
+  *[group wrong_q]*
+- **"Where did you send me?"**
+  **DANIEL** — Pete. The job. Where did you send me?
+  **KESSLER — RACK A** — HELIX-9, the beacon job. Danny, you know where you are—
+  **KESSLER — RACK B** — 'Request communications technician. Arlen, Daniel.' Over and over. Your name, Danny.
+  **DANIEL** — Both again. Anything we ever said on a radio, it already has.
+  *[group wrong_q]*
+- **"What did you tell me the day you hired me?"**
+  **DANIEL** — Pete. The day you hired me. The depot yard. What did you say to me?
+  *(beat — 1.2s)*
+  **KESSLER — RACK A** — ...Everybody gets one bad night, Danny. You don't get to have it twice.
+  **KESSLER — RACK B** — Four hours, Danny. Four hours, Danny.
+  **DANIEL** — Rack A. The hardline. That's him.
+  **DANIEL** — He said that to my face, in the snow. Neither of us ever said it on a radio. It's never heard it, so it can't say it.
+  **KESSLER — RACK A** — Danny, who else is on this line?
+  **DANIEL** — Pete, listen. Is anybody in the room with you?
+  **KESSLER — RACK A** — It's the middle of the night. It's me and the coffee machine.
+  **DANIEL** — Wake someone. Anyone. Don't sit alone with that set switched on. Not tonight.
+  **KESSLER — RACK A** — ...Okay. I'm waking the night crew. Danny, what is this?
+  **DANIEL** — Something that only talks to people on their own. I'm cutting the dish path. Whatever's on B stays in the mountain with me.
+  *JOURNAL — "Two Kesslers"*
+  *(story flag `c8_verified`)*
+  *CHECKPOINT — game saved*
+  *[unless `c8_awake`:]*
+    *(story flag `c8_awake`)*
+    *THE LISTENER — spawn at `P` (patrol)*
+  *THE LISTENER — seek at `u`*
+  *OBJECTIVE — Cut the dish path: pull the three Rack B fuses in the relay gallery.*
 *— control returns to the player —*
 
 ### Door
@@ -446,10 +504,41 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 *FADE TO BLACK (1.5s)*
 *→ NEXT CHAPTER*
 
+### Puzzle solved — clean
+
+*— cinematic begins (player control locked, subtitles, skip enabled) —*
+*SFX — power_down*
+*CAMERA SHAKE*
+*(beat — 1s)*
+*RADIO — the receiver switches itself on, 98.5 MHz*
+*SFX — static*
+**KESSLER (98.5 MHz)** — Danny? ...It's gone quiet. No echo. It's just me on here.
+**KESSLER (98.5 MHz)** — Me and the night crew. Three of them, right here, looking at me like I've lost it.
+**DANIEL** — Keep them there. Nobody listens alone, Pete. Not tonight. Not ever.
+**KESSLER (98.5 MHz)** — It's day ten out here, Danny. Come home.
+**DANIEL** — Not yet. There's somebody down here who's waited twenty-eight years for anyone to answer. I'm not leaving her on her own.
+**KESSLER (98.5 MHz)** — ...Then check in on the hour. And every time you call, I'll ask you something only you would know.
+**DANIEL** — Good. Every time.
+*RADIO — the receiver switches itself on, 96.1 MHz*
+*SFX — glitch*
+**MIRA (96.1 MHz)** — Daniel. Whoever that was — you just told him not to listen alone.
+**DANIEL** — Hale's rule.
+**MIRA (96.1 MHz)** — Lind's first. Then Hale's. We said it to each other like a prayer. And then, one by one, every one of us did it anyway.
+*RADIO — off*
+**PA** — Dish path offline.
+*SFX — glitch*
+**KESSLER? (PA)** — Four hours, Danny.
+**DANIEL** — And you're still in here with me. Fine. Better in here than out there.
+*(story flag `c8_clean`)*
+*CHECKPOINT — game saved*
+*OBJECTIVE — The research labs are through the east door of the lower gallery.*
+*THE LISTENER — stalk*
+*— control returns to the player —*
+
 
 ---
 
-## CHAPTER 08 — THE ECHO PROJECT
+## CHAPTER 09 — THE ECHO PROJECT
 
 ### Interaction — “Play the briefing reel”
 
@@ -484,14 +573,43 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 ### Door
 
 *— cinematic begins (player control locked, subtitles, skip enabled) —*
-**DANIEL** — Rails, going down into the dark. Of course they are.
+**DANIEL** — The way down to the rails goes through the Directorate's own floor. Of course it does. They'd want to log everyone who came and went.
 *FADE TO BLACK (1.5s)*
 *→ NEXT CHAPTER*
 
 
 ---
 
-## CHAPTER 09 — DEAD LINE
+## CHAPTER 10 — THE FORECAST DESK
+
+### Interaction — “Read the duty teletype”
+
+*MONITOR — types out: FORECAST DESK — 101.3 MHz / 17 OCT 1998 — SHEET 1 / REMOVED FOR REVIEW: THE COLONEL / CONTENT: ARLEN*
+**DANIEL** — Today's first sheet went to the Colonel, because of what's on it. 'Content: Arlen.'
+**DANIEL** — ...Of course it did.
+*(story flag `c10_sheet`)*
+*OBJECTIVE — The Colonel took today's transcript. His office is off the east side of the pool. Find his key.*
+
+### Door
+
+*— cinematic begins (player control locked, subtitles, skip enabled) —*
+*RADIO — the receiver switches itself on, 98.5 MHz*
+*SFX — static*
+**DANIEL** — Northline, check-in. I'm on the Directorate floor. Transit code's four-one-nine-six. I'm reading it off their teletype.
+**KESSLER (98.5 MHz)** — Copy, Danny. Hang on — first: what bit you at the Harrow depot, the winter you started?
+**DANIEL** — Nothing bit me, Pete. It was a goose. It chased me.
+**KESSLER (98.5 MHz)** — ...It's you. Check in on the hour.
+*RADIO — off*
+**DANIEL** — Twenty-eight years ago somebody typed that up, so that tonight I'd read it, so that I'd say it, so that they could type it up.
+**DANIEL** — Nobody ever chose those numbers. They just are.
+**DANIEL** — Stairs down to the transport line. Rails, going down into the dark. Of course they are.
+*FADE TO BLACK (1.5s)*
+*→ NEXT CHAPTER*
+
+
+---
+
+## CHAPTER 11 — DEAD LINE
 
 ### Trigger `R`
 
@@ -583,7 +701,7 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 
 ---
 
-## CHAPTER 10 — WHAT LISTENS
+## CHAPTER 12 — WHAT LISTENS
 
 ### Interaction — “Bulkhead intercom”
 
@@ -666,7 +784,7 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 
 ---
 
-## CHAPTER 11 — EVERY VOICE EVER LOST
+## CHAPTER 13 — EVERY VOICE EVER LOST
 
 ### Door
 
@@ -681,7 +799,56 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 
 ---
 
-## CHAPTER 12 — 02:43
+## CHAPTER 14 — UNDELIVERED
+
+### Door
+
+*— cinematic begins (player control locked, subtitles, skip enabled) —*
+*SFX — door*
+**DANIEL** — Stop B. Holding. A year of post that never went anywhere.
+*[if `c14_kept`:]*
+  **DANIEL** — One letter's leaving. In my pocket.
+**DANIEL** — Next stop's the bottom. For real this time.
+*FADE TO BLACK (1.5s)*
+*→ NEXT CHAPTER*
+
+### Puzzle solved — post
+
+*— cinematic begins (player control locked, subtitles, skip enabled) —*
+*RADIO — the receiver switches itself on, 96.1 MHz*
+*SFX — glitch*
+**MIRA (96.1 MHz)** — Danny. Did you find bag nine?
+**DANIEL** — There's a letter from Adaeze. Corner House, Halden. The fourth of October.
+**MIRA (96.1 MHz)** — ...She wrote. Oh, she wrote. Read it to me. I'll tell him — I always reach him before the bulkhead. Eleven thousand times I've told him no.
+**DANIEL** — Anything I say on the air, it keeps. Mira, if I read this out—
+**MIRA (96.1 MHz)** — I know what it does. I'm asking anyway.
+*[PLAYER CHOICE — "Adaeze's letter:"]*
+- **Read it to Mira, on the air**
+  *(story flag `c14_aired`)*
+  **DANIEL** — 'Tunde. No letter again this week. I have decided not to mind.'
+  **DANIEL** — 'Chidi has started a stamp album of his own. He says he is saving the best page for yours.'
+  **DANIEL** — 'I painted the door blue again. Come home and count us. There are only two of us. It is an easy count.'
+  *(beat — 1.5s)*
+  **MIRA (96.1 MHz)** — (barely) An easy count. ...I'll tell him. Thank you, Danny.
+  *SFX — whisper*
+  **LISTENER (DANIEL'S VOICE)** — ...an easy count...
+  **DANIEL** — And now it has that too. I knew it would.
+- **Keep it off the air and carry it out**
+  *(story flag `c14_kept`)*
+  **DANIEL** — Not on the radio, Mira. It's the one thing in this mountain it's never heard. I'm not giving it this.
+  **DANIEL** — I'll take it to her. By hand. I grew up three streets from that door.
+  **MIRA (96.1 MHz)** — ...You grew up in Halden?
+  **DANIEL** — Ruth and Tom Arlen. Mill Street.
+  **MIRA (96.1 MHz)** — (a laugh that breaks) Then I'll tell Tunde the post came. And that a man from Halden is bringing it home.
+*RADIO — off*
+*(story flag `c14_post_done`)*
+*OBJECTIVE — The lift is waiting at the landing, west.*
+*— control returns to the player —*
+
+
+---
+
+## CHAPTER 15 — 02:43
 
 ### Interaction — “Operator's log terminal”
 
@@ -703,6 +870,8 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 **KESSLER? (THE LISTENER)** — Four hours, Danny.
 **MIRA? (THE LISTENER)** — Little light, little light, hold the line through the night—
 **LISTENER (DANIEL'S VOICE)** — Hold them. Don't send them up yet.
+*[if `c14_aired`:]*
+  **LISTENER (DANIEL'S VOICE)** — Come home and count us. It is an easy count.
 **LISTENER (DANIEL'S VOICE)** — Daniel. Whatever happens. Do not open the door.
 **DANIEL** — That too? The warning? Was that you as well?
 **LISTENER (DANIEL'S VOICE)** — Daniel. Whatever happens. Do not open the door.
@@ -730,7 +899,7 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 
 ---
 
-## CHAPTER 13 — THE LAST TRANSMISSION
+## CHAPTER 16 — THE LAST TRANSMISSION
 
 ### Opening sequence
 
@@ -809,6 +978,8 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 *CAMERA — from `@behind` looking at `@gate`, dolly to `@truck` over 14s*
 **DANIEL (LATER)** — They found the blast door rusted shut from the outside, the way Kessler said. They found me sitting in the truck. Day eleven.
 **DANIEL (LATER)** — I told them the site was empty. It is now.
+*[if `c14_kept`:]*
+  **DANIEL (LATER)** — In the spring I drove to Halden. Corner House. The door is still blue. I put a letter through it, twenty-eight years late, and I didn't knock.
 **DANIEL (LATER)** — I don't listen to the radio any more. Some nights the house is so quiet I can hear my own heart, and I tell myself that's what silence sounds like.
 **DANIEL (LATER)** — I tell myself it's enough.
 *(beat — 2s)*
@@ -962,6 +1133,15 @@ Shared presentation rules: 55° cinematic FOV; filmic tonemapping, glow, SSAO (H
 *CAMERA — from `@behind` looking at `@gate`, dolly to `@truck` over 12s*
 **DANIEL (LATER)** — The blast door was standing open when I came out. The snow had stopped. It was morning.
 **DANIEL (LATER)** — Forty-one names went on a stone in Halden the next spring. Mira's is the last one. I asked them to leave room under it.
+*[if `c14_kept`:]*
+  **DANIEL (LATER)** — I took a letter to Corner House, the blue door. Adaeze Okafor read it on the step. Then she asked me in, and counted us.
+*[if `c14_aired`:]*
+  **DANIEL (LATER)** — Mira told Tunde the post came. Once, on 89.1, I heard him laugh.
+*[if `c14_kate`:]*
+  *[if `u:c4_h1`:]*
+    **DANIEL (LATER)** — I found Kate Hale, too. I gave her the letter her father never sent, and the one she wrote him that he never got. She read them both standing up.
+  *[otherwise:]*
+    **DANIEL (LATER)** — I found Kate Hale, too, and gave her back the letter she wrote her father in 1998. She read it standing up.
 **DANIEL (LATER)** — I still drive with the radio on. Mostly it's static.
 **MIRA (RADIO, VERY FAINT)** — (humming)
 **MIRA (RADIO, VERY FAINT)** — Signal, Danny.

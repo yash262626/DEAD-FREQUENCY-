@@ -1,41 +1,39 @@
 {
  "number": 10,
- "title": "WHAT LISTENS",
- "subtitle": "SUBLEVEL 6 — CONTAINMENT",
+ "title": "THE FORECAST DESK",
+ "subtitle": "SUBLEVEL 5 — DIRECTORATE FLOOR",
  "preSequence": -1,
  "startSequence": 0,
  "resumeSequence": -1,
  "groups": {},
  "legend": [
   {
-   "symbol": "1",
-   "kind": "trig",
+   "symbol": "A",
+   "kind": "note",
    "props": {
-    "r": "2"
+    "flag": "c10n_sites",
+    "text": "ECHO SHELF — SITE SURVEY (DIRECTORATE COPY)\n\nHELIX-1 to HELIX-8: built 1984–1990 along the shelf. Listening only. No return. Decommissioned.\nHELIX-9: Varn Range, Mountain District 4. Thinnest point on this continent. First return: Run 7, 1996.\n\nForeign equivalents: suspected, two. See Annex K.\n\n(Someone has ringed HELIX-9 in red pen and written beside it: 'Ninth time lucky.')",
+    "title": "Echo shelf — site survey"
    },
    "sequence": 1,
    "lines": -1
   },
   {
-   "symbol": "8",
-   "kind": "radio",
+   "symbol": "E",
+   "kind": "note",
    "props": {
-    "f": "88",
-    "flag": "ss5",
-    "ngp": "true",
-    "r": "14",
-    "title": "88.0 — the second signal (5 of 6)"
+    "text": "DIRECTORATE FLOOR — TRANSIT DOOR\nORDER 14\n\nThe transit code changes daily. Each day's code is the first four digits spoken on the forecast band after 00:00, as taken down by the Forecast Desk.\n\nNobody can sell a code that nobody knows in advance.\n\nCollect the day's code from the duty transcriber. Do not write it on the wall.\n\n— by order of the Colonel\n\n(Underneath, in pencil: 'and who picks the digits, Colonel?')",
+    "title": "Order 14"
    },
    "sequence": -1,
-   "lines": 2
+   "lines": -1
   },
   {
    "symbol": "K",
    "kind": "door",
    "props": {
-    "c": "0.35,0.12,0.1,1",
-    "msg": "The containment bulkhead. Sealed from this side. The release is on the console.",
-    "sealed": "true"
+    "lock": "colonel_key",
+    "msg": "'THE COLONEL.' Locked. Of course it's locked."
    },
    "sequence": -1,
    "lines": -1
@@ -43,158 +41,228 @@
   {
    "symbol": "M",
    "kind": "door",
-   "props": {},
-   "sequence": 9,
+   "props": {
+    "code": "4196",
+    "label": "TRANSIT — DAILY CODE (ORDER 14)"
+   },
+   "sequence": 2,
    "lines": -1
   },
   {
    "symbol": "N",
-   "kind": "door",
+   "kind": "note",
    "props": {
-    "lock": "hale_badge",
-    "msg": "Badge reader. 'CONTAINMENT RECORDS — SECURITY CHIEF ONLY.'"
+    "ngp": "true",
+    "text": "A nameplate, face down in the drawer:\n\nP. KESSLER — LIAISON\n\nUnder it, a photograph of the gate at the bottom of the mountain road. On the back, in the same hand as the Northline dispatch slip:\n\n'Six o'clock. Just a baby. Just a transfer.'",
+    "title": "The liaison's desk"
    },
    "sequence": -1,
    "lines": -1
   },
   {
-   "symbol": "Q",
-   "kind": "use",
+   "symbol": "O",
+   "kind": "note",
    "props": {
-    "fail": "The release. Not yet — talk to them first.",
-    "if": "c10_dilemma",
-    "p": "switch",
-    "prompt": "Bulkhead release"
+    "flag": "c10_order",
+    "text": "DIRECTORATE OF SIGNAL RESEARCH — FORECAST BUREAU\nCONTINGENCY ORDER 98/16 — 16 OCT 1998\n\nRe: SUBJECT D (14 months).\n\nShould Subject D leave HELIX-9 by any route other than Directorate transfer:\n\n1. The statement of whoever receives him is to be sealed on receipt.\n2. He is to be placed with a family named ARLEN. Find one. If none exists, make one.\n3. He is never to be told.\n\nThe forecast must be satisfied.\n\n— the Colonel",
+    "title": "Contingency Order 98/16"
    },
-   "sequence": 10,
+   "sequence": 3,
    "lines": -1
   },
   {
    "symbol": "T",
    "kind": "tape",
    "props": {
-    "flag": "tape_ev6",
-    "title": "Dr. Voss — the rule"
+    "flag": "tape_colonel2",
+    "title": "The Colonel — Forecast Bureau, 16 Oct 1998"
    },
    "sequence": -1,
-   "lines": 14
+   "lines": 4
   },
   {
-   "symbol": "U",
-   "kind": "use",
-   "props": {
-    "p": "console",
-    "prompt": "Bulkhead intercom"
-   },
-   "sequence": 15,
-   "lines": -1
-  },
-  {
-   "symbol": "W",
-   "kind": "door",
-   "props": {
-    "msg": "Archive lift corridor. Interlocked until the bulkhead cycle completes.",
-    "needflag": "c10_choice"
-   },
-   "sequence": -1,
-   "lines": -1
-  },
-  {
-   "symbol": "Z",
+   "symbol": "Y",
    "kind": "mark",
    "props": {},
    "sequence": -1,
    "lines": -1
   },
   {
-   "symbol": "b",
-   "kind": "item",
-   "props": {
-    "id": "hale_badge"
-   },
-   "sequence": 18,
-   "lines": -1
-  },
-  {
-   "symbol": "g",
+   "symbol": "c",
    "kind": "prop",
    "props": {
-    "block": "true",
-    "p": "glass",
-    "rot": "90"
+    "p": "cabinet"
    },
    "sequence": -1,
    "lines": -1
+  },
+  {
+   "symbol": "d",
+   "kind": "prop",
+   "props": {
+    "p": "desk"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "f",
+   "kind": "radio",
+   "props": {
+    "f": "101.3",
+    "flag": "c10n_forecast",
+    "r": "12",
+    "title": "Forecast — the bell"
+   },
+   "sequence": -1,
+   "lines": 5
   },
   {
    "symbol": "h",
    "kind": "ghost",
    "props": {
-    "p": "shade",
-    "r": "10"
+    "r": "8",
+    "text": "THEY CHOSE\nYOUR NAME"
    },
    "sequence": -1,
    "lines": -1
   },
   {
-   "symbol": "n",
-   "kind": "note",
+   "symbol": "k",
+   "kind": "item",
    "props": {
-    "text": "CONTAINMENT BULKHEAD — LOG\n17 OCT 1998\n\n02:47  Containment order issued (Hale).\n02:48:40  Solace, M. through, from the lift. Twenty seconds.\n02:49  Bulkhead closed. Manual. Hale.\n        Persons inside per headcount: 23.\n\n(Hale's hand, pressed hard enough to tear the paper:)\nShe looked at me through the glass. I did it anyway.\nGod forgive me.\n\nTo anyone who ever opens this from out here, for any voice — any voice — you are killing everyone above you.",
-    "title": "Bulkhead log"
+    "id": "colonel_key"
+   },
+   "sequence": 6,
+   "lines": -1
+  },
+  {
+   "symbol": "m",
+   "kind": "item",
+   "props": {
+    "id": "medkit"
    },
    "sequence": -1,
    "lines": -1
   },
   {
    "symbol": "o",
-   "kind": "prop",
+   "kind": "note",
    "props": {
-    "p": "coat"
+    "text": "DIRECTORATE FLOOR — VISITOR LOG — 16 OCT 1998\n\n19:02  Dr. E. Voss — 'Directorate call' — 41 min\n21:30  Chief M. Hale — 'to see the Colonel' — REFUSED\n23:58  Liaison — 'transfer paperwork' — signature illegible\n\nHELIX-9 staff are reminded that the Directorate floor is not part of HELIX-9.",
+    "title": "Directorate floor — visitor log"
    },
    "sequence": -1,
    "lines": -1
   },
   {
-   "symbol": "r",
+   "symbol": "p",
    "kind": "note",
    "props": {
-    "flag": "c10_rollcall",
-    "text": "CONTAINMENT — ROLL CALL — 17 OCT 1998 — 02:49\nPersons inside the bulkhead: 23\n\nVoss, E.        Solace, M.      Okafor, T.\nKowalczyk, J.   Mensah, A.      Ferreira, L.\nVarga, P.       Ito, K.         Nyberg, H.\nAchterberg, R.  Fofanah, K.     Quist, D.\nRomano, G.      Abiodun, F.     Park, S.\nLaine, T.       Moreau, C.      Haugen, I.\nDube, N.        Silva, R.       Kerr, A.\nTanaka, M.      Rowe, B.\n\nCounted by M. Hale, through the glass.\n\n(Below, in a different hand:)\nWhoever finds this — don't count them on the last channel. They count back.",
-    "title": "Containment roll call — 02:49"
+    "flag": "c10_post",
+    "text": "POST CENSOR — FORECAST REVIEW\n\nAll post into or out of HELIX-9 is held for forecast review.\nA letter heard on the forecast band before it is posted is evidence, and evidence is not delivered.\n\nHeld post is bagged weekly and sent down to HOLDING (deep lift, stop B).\n\nBags held: 9. Oldest: September 1997.\n\n(Pinned beneath it, a staff petition, thirty-four signatures: 'WHERE IS OUR POST?')",
+    "title": "Post censor — standing instruction"
    },
-   "sequence": 19,
+   "sequence": 7,
+   "lines": -1
+  },
+  {
+   "symbol": "q",
+   "kind": "item",
+   "props": {
+    "id": "battery"
+   },
+   "sequence": -1,
+   "lines": -1
+  },
+  {
+   "symbol": "t",
+   "kind": "use",
+   "props": {
+    "p": "terminal",
+    "prompt": "Read the duty teletype"
+   },
+   "sequence": 8,
    "lines": -1
   },
   {
    "symbol": "x",
-   "kind": "mark",
-   "props": {},
-   "sequence": -1,
+   "kind": "note",
+   "props": {
+    "flag": "c10_code",
+    "text": "FORECAST DESK — 101.3 MHz — 17 OCT 1998 — SHEET 1\nFOR THE COLONEL. ARLEN CONTENT. DO NOT CIRCULATE.\n\n00:00:09  ARLEN: Northline, check-in. I'm on the Directorate floor. Transit code's four-one-nine-six. I'm reading it off their teletype.\n00:00:40  [carrier only]\n00:43:12  ARLEN: Whatever happens. Do not open the door.\n01:58:03  ARLEN: Nobody listens alone, Pete. Not tonight. Not ever.\n02:43:00  [sheet ends — power failure]\n\nTRANSIT CODE, 17 OCT (Order 14):  4 1 9 6",
+    "title": "Forecast transcript — 17 Oct 1998, sheet 1"
+   },
+   "sequence": 9,
    "lines": -1
   }
  ],
  "map": [
   "################################",
-  "#.....#......#.........g.......#",
-  "#.S...D.o.o..D.1.L.....K...x...#",
-  "#..L8.#o..o..#.........g..o....#",
-  "#.....##D#####..Q.U....#.......#",
-  "#######......#.........#....R..#",
-  "#######..T...#......R..#...o...#",
-  "#######.L..H.#.........#.......#",
-  "#######......#####D#############",
-  "#########N####b.......n#########",
-  "##.h.h.h.L..##V...Z....W.......M",
-  "##.r.h.h.h..##.....L...#########",
+  "#..o...#...L..A...#.c..c..c..c.#",
+  "#.S....D..........D...........L#",
+  "#...L..#h....Y..P.#.c..c..c..c.#",
+  "#V.....#....N.....#....k......H#",
+  "###D#######D########D###########",
+  "#..............L.........#.....#",
+  "#.d..d..d..d..d..d.......#....O#",
+  "#t...........F...........K.....#",
+  "#.d..d..d..d..d..d..P....#....L#",
+  "#..L...........f.........#T....#",
+  "#.d..d..d..d..d..d.......#..x..#",
+  "####D#############D#############",
+  "#p........q#......L.....E......M",
+  "#.L.....H..#...P..........H...m#",
   "################################"
  ],
  "cellSize": 200.0,
  "placements": [
   {
-   "symbol": "g",
+   "symbol": "o",
+   "cell": {
+    "x": 3,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 11,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "A",
+   "cell": {
+    "x": 14,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "c",
+   "cell": {
+    "x": 20,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "c",
    "cell": {
     "x": 23,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "c",
+   "cell": {
+    "x": 26,
+    "y": 1
+   }
+  },
+  {
+   "symbol": "c",
+   "cell": {
+    "x": 29,
     "y": 1
    }
   },
@@ -208,303 +276,440 @@
   {
    "symbol": "D",
    "cell": {
-    "x": 6,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "o",
-   "cell": {
-    "x": 8,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "o",
-   "cell": {
-    "x": 10,
+    "x": 7,
     "y": 2
    }
   },
   {
    "symbol": "D",
    "cell": {
-    "x": 13,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "1",
-   "cell": {
-    "x": 15,
+    "x": 18,
     "y": 2
    }
   },
   {
    "symbol": "L",
    "cell": {
-    "x": 17,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "K",
-   "cell": {
-    "x": 23,
-    "y": 2
-   }
-  },
-  {
-   "symbol": "x",
-   "cell": {
-    "x": 27,
+    "x": 30,
     "y": 2
    }
   },
   {
    "symbol": "L",
-   "cell": {
-    "x": 3,
-    "y": 3
-   }
-  },
-  {
-   "symbol": "8",
    "cell": {
     "x": 4,
     "y": 3
    }
   },
   {
-   "symbol": "o",
+   "symbol": "h",
    "cell": {
-    "x": 7,
+    "x": 8,
     "y": 3
    }
   },
   {
-   "symbol": "o",
+   "symbol": "Y",
    "cell": {
-    "x": 10,
+    "x": 13,
     "y": 3
    }
   },
   {
-   "symbol": "g",
+   "symbol": "P",
+   "cell": {
+    "x": 16,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "c",
+   "cell": {
+    "x": 20,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "c",
    "cell": {
     "x": 23,
     "y": 3
    }
   },
   {
-   "symbol": "o",
+   "symbol": "c",
    "cell": {
     "x": 26,
     "y": 3
    }
   },
   {
+   "symbol": "c",
+   "cell": {
+    "x": 29,
+    "y": 3
+   }
+  },
+  {
+   "symbol": "V",
+   "cell": {
+    "x": 1,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "N",
+   "cell": {
+    "x": 12,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "k",
+   "cell": {
+    "x": 23,
+    "y": 4
+   }
+  },
+  {
+   "symbol": "H",
+   "cell": {
+    "x": 30,
+    "y": 4
+   }
+  },
+  {
    "symbol": "D",
    "cell": {
-    "x": 8,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "Q",
-   "cell": {
-    "x": 16,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "U",
-   "cell": {
-    "x": 18,
-    "y": 4
-   }
-  },
-  {
-   "symbol": "R",
-   "cell": {
-    "x": 28,
+    "x": 3,
     "y": 5
    }
   },
   {
-   "symbol": "T",
+   "symbol": "D",
    "cell": {
-    "x": 9,
-    "y": 6
+    "x": 11,
+    "y": 5
    }
   },
   {
-   "symbol": "R",
+   "symbol": "D",
    "cell": {
     "x": 20,
-    "y": 6
-   }
-  },
-  {
-   "symbol": "o",
-   "cell": {
-    "x": 27,
-    "y": 6
+    "y": 5
    }
   },
   {
    "symbol": "L",
+   "cell": {
+    "x": 15,
+    "y": 6
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 2,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 5,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "d",
    "cell": {
     "x": 8,
     "y": 7
    }
   },
   {
-   "symbol": "H",
+   "symbol": "d",
    "cell": {
     "x": 11,
     "y": 7
    }
   },
   {
-   "symbol": "D",
+   "symbol": "d",
    "cell": {
-    "x": 18,
+    "x": 14,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 17,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "O",
+   "cell": {
+    "x": 30,
+    "y": 7
+   }
+  },
+  {
+   "symbol": "t",
+   "cell": {
+    "x": 1,
     "y": 8
    }
   },
   {
-   "symbol": "N",
+   "symbol": "F",
    "cell": {
-    "x": 9,
+    "x": 13,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "K",
+   "cell": {
+    "x": 25,
+    "y": 8
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 2,
     "y": 9
    }
   },
   {
-   "symbol": "b",
+   "symbol": "d",
+   "cell": {
+    "x": 5,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 8,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 11,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "d",
    "cell": {
     "x": 14,
     "y": 9
    }
   },
   {
-   "symbol": "n",
+   "symbol": "d",
    "cell": {
-    "x": 22,
+    "x": 17,
     "y": 9
    }
   },
   {
-   "symbol": "h",
+   "symbol": "P",
+   "cell": {
+    "x": 20,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "L",
+   "cell": {
+    "x": 30,
+    "y": 9
+   }
+  },
+  {
+   "symbol": "L",
    "cell": {
     "x": 3,
     "y": 10
    }
   },
   {
-   "symbol": "h",
+   "symbol": "f",
    "cell": {
-    "x": 5,
+    "x": 15,
     "y": 10
    }
   },
   {
-   "symbol": "h",
+   "symbol": "T",
    "cell": {
-    "x": 7,
+    "x": 26,
     "y": 10
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 2,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 5,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 8,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 11,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 14,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "d",
+   "cell": {
+    "x": 17,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "x",
+   "cell": {
+    "x": 28,
+    "y": 11
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 4,
+    "y": 12
+   }
+  },
+  {
+   "symbol": "D",
+   "cell": {
+    "x": 18,
+    "y": 12
+   }
+  },
+  {
+   "symbol": "p",
+   "cell": {
+    "x": 1,
+    "y": 13
+   }
+  },
+  {
+   "symbol": "q",
+   "cell": {
+    "x": 10,
+    "y": 13
    }
   },
   {
    "symbol": "L",
    "cell": {
-    "x": 9,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "V",
-   "cell": {
-    "x": 14,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "Z",
-   "cell": {
     "x": 18,
-    "y": 10
+    "y": 13
    }
   },
   {
-   "symbol": "W",
+   "symbol": "E",
    "cell": {
-    "x": 23,
-    "y": 10
+    "x": 24,
+    "y": 13
    }
   },
   {
    "symbol": "M",
    "cell": {
     "x": 31,
-    "y": 10
-   }
-  },
-  {
-   "symbol": "r",
-   "cell": {
-    "x": 3,
-    "y": 11
-   }
-  },
-  {
-   "symbol": "h",
-   "cell": {
-    "x": 5,
-    "y": 11
-   }
-  },
-  {
-   "symbol": "h",
-   "cell": {
-    "x": 7,
-    "y": 11
-   }
-  },
-  {
-   "symbol": "h",
-   "cell": {
-    "x": 9,
-    "y": 11
+    "y": 13
    }
   },
   {
    "symbol": "L",
    "cell": {
-    "x": 19,
-    "y": 11
+    "x": 2,
+    "y": 14
+   }
+  },
+  {
+   "symbol": "H",
+   "cell": {
+    "x": 8,
+    "y": 14
+   }
+  },
+  {
+   "symbol": "P",
+   "cell": {
+    "x": 15,
+    "y": 14
+   }
+  },
+  {
+   "symbol": "H",
+   "cell": {
+    "x": 26,
+    "y": 14
+   }
+  },
+  {
+   "symbol": "m",
+   "cell": {
+    "x": 30,
+    "y": 14
    }
   }
  ],
  "props": {
-  "ai": "[{\"at\":\"Z\",\"if\":\"c10_choice\",\"mode\":\"patrol\"}]",
-  "amb_db": "-26",
+  "ai": "[{\"at\":\"Y\",\"if\":\"c10_loose\",\"mode\":\"patrol\"}]",
+  "amb_db": "-28",
   "amb_loop": "hum",
-  "cloaked": "true",
   "face": "-90",
-  "music": "drone_d",
-  "pal": "containment"
+  "key": "21",
+  "music": "drone_a",
+  "pal": "bureau"
  },
  "walkthrough": [
+  "o",
+  "A",
+  "[\"radio\",\"f\"]",
+  "t",
+  "p",
+  "q",
+  "m",
+  "k",
+  "K",
   "T",
-  "1",
-  "U",
-  "[\"choice\",1]",
-  "Q",
-  "b",
-  "N",
-  "r",
-  "W",
+  "O",
+  "x",
+  "E",
   "M"
  ],
  "sequences": [
@@ -514,592 +719,9 @@
      "command": "line",
      "args": [
       "DANIEL",
-      "Containment. Everything painted red, as if red ever kept anything in."
+      "Carpet. Wood panelling. A water cooler. After everything else in this mountain, it's the normal that's frightening."
      ],
-     "vo": "daniel_e2e73c41fd"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Coats on the floor. Shoes. Somebody's glasses. Like twenty people just stepped out of themselves."
-     ],
-     "vo": "daniel_5e8de86520"
-    },
-    {
-     "command": "toast",
-     "args": [
-      "Down here it cannot be seen at all — except on 107.9, or close enough to touch."
-     ]
-    },
-    {
-     "command": "obj",
-     "args": [
-      "Find the containment bulkhead."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "listener",
-     "args": [
-      "spawn",
-      "x",
-      "watch"
-     ]
-    },
-    {
-     "command": "loop3d",
-     "args": [
-      "knock",
-      "knock",
-      "K",
-      "4"
-     ]
-    },
-    {
-     "command": "wait",
-     "args": [
-      "1.5"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA? (BEHIND THE BULKHEAD)",
-      "Danny? Danny, it's me. I'm right here. Open it. Please, it's coming up behind me."
-     ],
-     "vo": "mira_8f92798bb4"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Mira?"
-     ],
-     "vo": "daniel_c82b6a395f"
-    },
-    {
-     "command": "obj",
-     "args": [
-      "The bulkhead. Someone is behind it. The console is in the middle of the hall."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "DANIEL (88.0 MHz)",
-      "Twenty-eight years he waited for something to say my name. The beacon said it. He sent me."
-     ],
-     "vo": "daniel_469724b7f2"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL (88.0 MHz)",
-      "I don't know whether he wanted me to save them, or to bring it out to him. I asked him once. Last time. He didn't answer."
-     ],
-     "vo": "daniel_16abd8d235"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL (88.0 MHz)",
-      "Don't open the bulkhead. Whatever it sounds like. You know that. I'm saying it anyway."
-     ],
-     "vo": "daniel_6dbeccd15c"
-    },
-    {
-     "command": "if",
-     "args": [
-      "ss1"
-     ],
-     "then": 3,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "ss2"
-     ],
-     "then": 4,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "ss3"
-     ],
-     "then": 5,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "ss4"
-     ],
-     "then": 6,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "ss5"
-     ],
-     "then": 7,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "if",
-     "args": [
-      "ss6"
-     ],
-     "then": 8,
-     "else": -1
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "ach",
-     "args": [
-      "static_between"
-     ]
-    },
-    {
-     "command": "toast",
-     "args": [
-      "88.0 is quiet now. Every message is in the journal."
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "cine",
-     "args": [
-      "true"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Archive lift. Down to where they kept everything they couldn't throw away."
-     ],
-     "vo": "daniel_e0b54b4c9e"
-    },
-    {
-     "command": "fade",
-     "args": [
-      "true",
-      "1.5"
-     ]
-    },
-    {
-     "command": "next",
-     "args": []
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "cine",
-     "args": [
-      "true"
-     ]
-    },
-    {
-     "command": "choice",
-     "args": [
-      "The bulkhead release is under your hand."
-     ],
-     "options": [
-      {
-       "label": "Open the bulkhead.",
-       "sequence": 11
-      },
-      {
-       "label": "Keep it sealed.",
-       "sequence": 12
-      }
-     ]
-    },
-    {
-     "command": "wait",
-     "args": [
-      "1"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "LISTENER (DANIEL'S VOICE)",
-      "Hold them. Don't send them up yet."
-     ],
-     "vo": "listener_76b9e1779c"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "...What did you say?"
-     ],
-     "vo": "daniel_eccb34a5a4"
-    },
-    {
-     "command": "line",
-     "args": [
-      "LISTENER (DANIEL'S VOICE)",
-      "Hold them. Don't send them up yet. Hold them. Don't send them up yet."
-     ],
-     "vo": "listener_938fd50bcc"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Harrow Pass. That's Harrow Pass. The dead channel. My voice. That was — that was YOU."
-     ],
-     "vo": "daniel_e25388c598"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "You sat on my channel and you wore my voice and four people froze on that mountain waiting for me."
-     ],
-     "vo": "daniel_41de9ef11f"
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "true",
-      "103.7"
-     ]
-    },
-    {
-     "command": "sfx",
-     "args": [
-      "glitch",
-      "-2"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "HALE? (103.7 MHz)",
-      "Hold them. Don't send them up yet."
-     ],
-     "vo": "hale_c842e3b7de"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "...Hale. That came out of your channel, Hale."
-     ],
-     "vo": "daniel_1294ca8054"
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "false"
-     ]
-    },
-    {
-     "command": "journal",
-     "args": [
-      "Harrow Pass",
-      "Three years ago, on a dead channel, my own voice told me to hold the rescue team: 'Hold them. Don't send them up yet.' I held them. Four people died.\n\nTonight it said it again, word for word, from behind the bulkhead. Then it said it on Hale's channel.\n\nIt has been talking to me my whole life."
-     ]
-    },
-    {
-     "command": "flag",
-     "args": [
-      "c10_choice"
-     ]
-    },
-    {
-     "command": "ifnot",
-     "args": [
-      "c10_opened"
-     ],
-     "then": 13,
-     "else": -1
-    },
-    {
-     "command": "checkpoint",
-     "args": [
-      "V"
-     ]
-    },
-    {
-     "command": "obj",
-     "args": [
-      "The archive lift is past the security post, south of the hall."
-     ]
-    },
-    {
-     "command": "cine",
-     "args": [
-      "false"
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "flag",
-     "args": [
-      "c10_opened"
-     ]
-    },
-    {
-     "command": "sfx",
-     "args": [
-      "alarm",
-      "-6"
-     ]
-    },
-    {
-     "command": "unlock",
-     "args": [
-      "K",
-      "true"
-     ]
-    },
-    {
-     "command": "wait",
-     "args": [
-      "1.2"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA? (BEHIND THE BULKHEAD)",
-      "Thank you, Danny."
-     ],
-     "vo": "mira_93522e9009"
-    },
-    {
-     "command": "listener",
-     "args": [
-      "hunt"
-     ]
-    },
-    {
-     "command": "sfx",
-     "args": [
-      "screech",
-      "6"
-     ]
-    },
-    {
-     "command": "shake",
-     "args": [
-      "0.8"
-     ]
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "true",
-      "96.1"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA (96.1 MHz)",
-      "It's through. Danny, it's through — run. Just keep moving. It's all right. Just keep moving."
-     ],
-     "vo": "mira_d3d8437a63"
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "false"
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "flag",
-     "args": [
-      "trust_mira"
-     ]
-    },
-    {
-     "command": "flag",
-     "args": [
-      "c10_sealed"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "No. I heard you, Mira. The real one. It stays shut."
-     ],
-     "vo": "daniel_a7d05fdf58"
-    },
-    {
-     "command": "wait",
-     "args": [
-      "1.2"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA? (BEHIND THE BULKHEAD)",
-      "Danny, please—"
-     ],
-     "vo": "mira_0e13fcce65"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "listener",
-     "args": [
-      "spawn",
-      "Z",
-      "stalk"
-     ]
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Observation deck. Run nineteen minus six hours. I'm putting the rule on tape, because I've finally understood it."
-     ],
-     "vo": "evelyn_b6aed2ff45"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "It can't exist without a listener. It's made of being heard. Two people in a room, talking, checking each other — it's thin. It's weather. It's nothing."
-     ],
-     "vo": "evelyn_d6c7bf2aa8"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "But one person alone, listening hard — that's a door it can walk through. That's why it knows when someone is alone. Loneliness is the only shape it can wear."
-     ],
-     "vo": "evelyn_79427a2070"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "Marcus's rule was right. Nobody listens alone."
-     ],
-     "vo": "evelyn_0d9688a5ac"
-    },
-    {
-     "command": "line",
-     "args": [
-      "EVELYN (TAPE)",
-      "And I've been listening to it alone for four years."
-     ],
-     "vo": "evelyn_4d2e885bce"
-    }
-   ]
-  },
-  {
-   "steps": [
-    {
-     "command": "cine",
-     "args": [
-      "true"
-     ]
-    },
-    {
-     "command": "unloop3d",
-     "args": [
-      "knock"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA? (BEHIND THE BULKHEAD)",
-      "Danny, open it. Please. I can hear it on the stairs."
-     ],
-     "vo": "mira_c9df545b24"
-    },
-    {
-     "command": "if",
-     "args": [
-      "ngp"
-     ],
-     "then": 16,
-     "else": -1
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "true",
-      "96.1"
-     ]
-    },
-    {
-     "command": "sfx",
-     "args": [
-      "glitch",
-      "-10"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA (96.1 MHz)",
-      "Danny, that isn't me. I'm not at the bulkhead. I'm in the chamber, with your mother. Whatever is at that door — keep it shut."
-     ],
-     "vo": "mira_5df9fac442"
+     "vo": "daniel_0b2ee206d2"
     },
     {
      "command": "radio_on",
@@ -1119,99 +741,20 @@
      "command": "line",
      "args": [
       "HALE (103.7 MHz)",
-      "Arlen, that's her at the door. That's Mira. The thing on the radio is wearing her. Open the bulkhead and get her out."
+      "Arlen. You're on the Directorate floor. Don't read anything. Don't open anything. Straight through to the transport line."
      ],
-     "vo": "hale_b9309c1cde"
-    },
-    {
-     "command": "if",
-     "args": [
-      "c6_told"
-     ],
-     "then": 17,
-     "else": -1
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "false"
-     ]
+     "vo": "hale_4526df045e"
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "Two Miras. Hale says open it. Mira says keep it shut."
+      "Funny. That's exactly what makes me want to read everything."
      ],
-     "vo": "daniel_470a4f9721"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Mira. Sing it. Sing me the song."
-     ],
-     "vo": "daniel_d9b20003e9"
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA? (BEHIND THE BULKHEAD)",
-      "(singing) Little light, little light, hold the line through the night..."
-     ],
-     "vo": "mira_39d9de5197"
+     "vo": "daniel_d5e6d6ae19"
     },
     {
      "command": "radio_on",
-     "args": [
-      "true",
-      "96.1"
-     ]
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA (96.1 MHz)",
-      "(singing) Little light, little light, hold the line through the night..."
-     ],
-     "vo": "mira_c34f2d9240"
-    },
-    {
-     "command": "line",
-     "args": [
-      "DANIEL",
-      "Both. They both know it."
-     ],
-     "vo": "daniel_2b6620cdff"
-    },
-    {
-     "command": "line",
-     "args": [
-      "MIRA (96.1 MHz)",
-      "I sang it on the air. On the platform. I'm sorry, Danny. I sang it on the air, and now it has it."
-     ],
-     "vo": "mira_311286b363"
-    },
-    {
-     "command": "radio_on",
-     "args": [
-      "false"
-     ]
-    },
-    {
-     "command": "toast",
-     "args": [
-      "Look before you choose. 107.9 shows what hides."
-     ]
-    },
-    {
-     "command": "flag",
-     "args": [
-      "c10_dilemma"
-     ]
-    },
-    {
-     "command": "cine",
      "args": [
       "false"
      ]
@@ -1219,7 +762,7 @@
     {
      "command": "obj",
      "args": [
-      "Decide. The bulkhead release is beside the intercom."
+      "Get through the Directorate floor to the transport line. The transit door is at the end of the south corridor."
      ]
     }
    ]
@@ -1229,49 +772,337 @@
     {
      "command": "line",
      "args": [
-      "EVELYN? (BEHIND THE BULKHEAD)",
-      "Danny, it's Mum. Open it, sweetheart. Let me see how tall you got."
+      "DANIEL",
+      "Eight listening posts before this one, and none of them ever heard a thing. Then this mountain answered."
      ],
-     "vo": "evelyn_295c2a8faa"
+     "vo": "daniel_f4b1751a90"
     }
    ]
   },
   {
    "steps": [
     {
-     "command": "line",
+     "command": "cine",
      "args": [
-      "HALE (103.7 MHz)",
-      "Twenty-three is a smaller number than forty-one. Isn't that what she told you, Arlen? You told me so yourself."
-     ],
-     "vo": "hale_f08d9fa2fc"
+      "true"
+     ]
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "98.5"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "static",
+      "-12"
+     ]
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "I said that on the air. I handed it that."
+      "Northline, check-in. I'm on the Directorate floor. Transit code's four-one-nine-six. I'm reading it off their teletype."
      ],
-     "vo": "daniel_9c020df0f0"
+     "vo": "daniel_36e61962f9"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "Copy, Danny. Hang on — first: what bit you at the Harrow depot, the winter you started?"
+     ],
+     "vo": "kessler_56769e78b5"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Nothing bit me, Pete. It was a goose. It chased me."
+     ],
+     "vo": "daniel_2a0adebade"
+    },
+    {
+     "command": "line",
+     "args": [
+      "KESSLER (98.5 MHz)",
+      "...It's you. Check in on the hour."
+     ],
+     "vo": "kessler_918fecc66f"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Twenty-eight years ago somebody typed that up, so that tonight I'd read it, so that I'd say it, so that they could type it up."
+     ],
+     "vo": "daniel_777b55adc6"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Nobody ever chose those numbers. They just are."
+     ],
+     "vo": "daniel_f257cb0eb4"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Stairs down to the transport line. Rails, going down into the dark. Of course they are."
+     ],
+     "vo": "daniel_227e7d5b75"
+    },
+    {
+     "command": "fade",
+     "args": [
+      "true",
+      "1.5"
+     ]
+    },
+    {
+     "command": "next",
+     "args": []
     }
    ]
   },
   {
    "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "'A family named Arlen. Find one. If none exists, make one.'"
+     ],
+     "vo": "daniel_ee54f090ff"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Ruth and Tom Arlen. Halden. A baby found at the bottom of this mountain in a guard's truck, October nineteen ninety-eight, a card on his blanket. That's the story. That's always been my story."
+     ],
+     "vo": "daniel_824b660d9b"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "...Lots of babies get left places. Lots of people are called Daniel."
+     ],
+     "vo": "daniel_70c9ca49bb"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Not yet. One thing at a time."
+     ],
+     "vo": "daniel_e88cb6a2d0"
+    },
     {
      "command": "journal",
      "args": [
-      "Hale's badge",
-      "Security chief's badge. M. HALE. Number 5119. The photo has been rubbed almost blank by a thumb."
+      "Contingency Order 98/16",
+      "The Directorate's own order, typed the day before Run 19: if Subject D ever left HELIX-9 by any route but theirs, whoever received him would have their statement sealed, and he would be placed with a family named Arlen. 'Find one. If none exists, make one. He is never to be told. The forecast must be satisfied.'\n\nDuarte asked for his name to be changed. She was told the family was called Arlen.\n\nThe Colonel's forecast voice called himself Arlen. They didn't predict him. They made sure of him."
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "COLONEL (TAPE, 1998)",
+      "Forecast Bureau, sixteenth October. For the file."
+     ],
+     "vo": "colonel_f5003467c6"
+    },
+    {
+     "command": "line",
+     "args": [
+      "COLONEL (TAPE, 1998)",
+      "Dr. Voss thinks the forecast band is a curiosity. It is not a curiosity. It is the only intelligence product on earth with no source to protect."
+     ],
+     "vo": "colonel_6f9fc8b448"
+    },
+    {
+     "command": "line",
+     "args": [
+      "COLONEL (TAPE, 1998)",
+      "Two years of transcripts. Markets. Elections. Weather in places we had not thought to look. Every forecast that comes true is filed. Every forecast that fails is noise, and noise is not funded."
+     ],
+     "vo": "colonel_36fa07857a"
+    },
+    {
+     "command": "line",
+     "args": [
+      "COLONEL (TAPE, 1998)",
+      "So we do not let them fail."
+     ],
+     "vo": "colonel_516d673565"
+    },
+    {
+     "command": "line",
+     "args": [
+      "COLONEL (TAPE, 1998)",
+      "Item. The recurring voice. Male. Tired. Calls himself Arlen. He will stand in this facility, and he will be asked to open the Aperture."
+     ],
+     "vo": "colonel_e7764f87b8"
+    },
+    {
+     "command": "line",
+     "args": [
+      "COLONEL (TAPE, 1998)",
+      "Subject D is called Daniel. The forecast's man is called Daniel. I do not believe in coincidence, and I do not intend to leave the future to chance."
+     ],
+     "vo": "colonel_4ae6a42c42"
+    },
+    {
+     "command": "line",
+     "args": [
+      "COLONEL (TAPE, 1998)",
+      "Contingency order attached. If the boy ever leaves us, he leaves as an Arlen."
+     ],
+     "vo": "colonel_1b80773200"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL? (101.3 MHz)",
+      "The key in the filing room has a bell on it. It'll hear the bell. Before you pick it up, know where you're going to hide."
+     ],
+     "vo": "daniel_34505b1a37"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "...I hate this band."
+     ],
+     "vo": "daniel_34c67ebce6"
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "sfx",
+     "args": [
+      "beep_hi",
+      "-14"
      ]
     },
     {
      "command": "line",
      "args": [
       "DANIEL",
-      "Five-one-one-nine. Hale's badge. Left on the desk, like he took it off on purpose."
+      "'COL. — OFFICE.' On a ring with a little brass bell. Who puts a bell on a key?"
      ],
-     "vo": "daniel_e5e9490786"
+     "vo": "daniel_6d2221cfbd"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "true",
+      "101.3"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "glitch",
+      "-4"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL? (101.3 MHz)",
+      "It heard the bell. Ten seconds. It comes out of the map room. Get out of sight — now."
+     ],
+     "vo": "daniel_cde89b9fc7"
+    },
+    {
+     "command": "radio_on",
+     "args": [
+      "false"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "Hide."
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "9"
+     ]
+    },
+    {
+     "command": "sfx",
+     "args": [
+      "door",
+      "0",
+      "0.7",
+      "Y"
+     ]
+    },
+    {
+     "command": "flag",
+     "args": [
+      "c10_loose"
+     ]
+    },
+    {
+     "command": "listener",
+     "args": [
+      "spawn",
+      "Y",
+      "patrol"
+     ]
+    },
+    {
+     "command": "listener",
+     "args": [
+      "seek",
+      "k"
+     ]
+    },
+    {
+     "command": "checkpoint",
+     "args": [
+      "V"
+     ]
+    },
+    {
+     "command": "wait",
+     "args": [
+      "8"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "The Colonel's office is off the east side of the transcription pool."
+     ]
     }
    ]
   },
@@ -1281,9 +1112,81 @@
      "command": "line",
      "args": [
       "DANIEL",
-      "Twenty-three names. He counted them through the glass before he shut it."
+      "They held the post. A year of letters, in and out. Everyone down here wrote home, and nobody ever got an answer, because the answers are in a bag somewhere under the Archive."
      ],
-     "vo": "daniel_5d1e8cbbba"
+     "vo": "daniel_6e181c81f9"
+    },
+    {
+     "command": "journal",
+     "args": [
+      "Held post",
+      "The Directorate held every letter into or out of HELIX-9 'for forecast review': nine bags, the oldest from September 1997, sent down to Holding — the deep lift's stop B.\n\nThe staff wrote home. Their families wrote back. Neither side ever knew."
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "monitor",
+     "args": [
+      "[\"FORECAST DESK — 101.3 MHz\",\"17 OCT 1998 — SHEET 1\",\"REMOVED FOR REVIEW: THE COLONEL\",\"CONTENT: ARLEN\"]",
+      "2.4"
+     ]
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "Today's first sheet went to the Colonel, because of what's on it. 'Content: Arlen.'"
+     ],
+     "vo": "daniel_b38ff6305b"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "...Of course it did."
+     ],
+     "vo": "daniel_c888ae1e6e"
+    },
+    {
+     "command": "flag",
+     "args": [
+      "c10_sheet"
+     ]
+    },
+    {
+     "command": "obj",
+     "args": [
+      "The Colonel took today's transcript. His office is off the east side of the pool. Find his key."
+     ]
+    }
+   ]
+  },
+  {
+   "steps": [
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "'Nobody listens alone, Pete.' I said that on the uplink. They typed it up in nineteen ninety-eight."
+     ],
+     "vo": "daniel_51a6c0d7af"
+    },
+    {
+     "command": "line",
+     "args": [
+      "DANIEL",
+      "And the code. 'I'm reading it off their teletype.' I haven't said that yet. I'm going to. Because I read it here."
+     ],
+     "vo": "daniel_950564abfd"
+    },
+    {
+     "command": "obj",
+     "args": [
+      "Transit door: 4196. It's at the end of the south corridor."
+     ]
     }
    ]
   }

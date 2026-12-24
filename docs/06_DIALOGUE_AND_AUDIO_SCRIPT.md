@@ -971,7 +971,7 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ### Door
 
-**DANIEL** — Labs. Whatever they were really doing down here, it's through this door.
+**DANIEL** — The relay gallery. Every word on the uplink goes through those racks. Including the ones that aren't Kessler's.
 
 ### Document — “Taped to Haddad's monitor”
 
@@ -1003,7 +1003,143 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ---
 
-## CHAPTER 08 — THE ECHO PROJECT
+## CHAPTER 08 — NORTHLINE
+
+### Opening
+
+**DANIEL** — The relay gallery. Every word the uplink carries comes through these racks.
+**KESSLER (98.5 MHz)** — Danny? Danny, you cut out. Talk to me.
+**KESSLER (98.5 MHz)** — Danny? Danny, you cut out. Talk to me.
+**DANIEL** — ...Pete?
+**KESSLER (98.5 MHz)** — I'm here. Why is there an echo on this line?
+**KESSLER (98.5 MHz)** — Four hours, Danny. Check in on the hour.
+**DANIEL** — Two of him. One of them's Pete. The other one went up the line with me, out of the Signal Room.
+
+### Document — “Standing Order 11”
+
+> DIRECTORATE OF SIGNAL RESEARCH — LINE TAP
+> STANDING ORDER 11
+> 
+> 1. Every call into or out of HELIX-9 is recorded on this desk.
+> 2. Personal calls are terminated at the first personal word.
+>    Personal content is noise.
+> 3. Two operators per headset at all times.
+> 4. A caller who repeats himself word for word is not a caller.
+>    Hang up. Log it. Do not answer it.
+> 
+> — by order of the Colonel
+
+### Radio 89.1 MHz — “Okafor — 'something she only said to your face'”
+
+**OKAFOR (1998)** — Jonah. Your mother rang the switchboard again. Third time tonight.
+**PELL (1998)** — My mother is two hundred miles away, Tunde. She doesn't know this number. Nobody knows this number.
+**OKAFOR (1998)** — Then ask her something. Not 'how are you'. Something she has only ever said to your face. In the kitchen, not on a telephone.
+**PELL (1998)** — And if she can't answer?
+**OKAFOR (1998)** — Then it isn't your mother. You hang up, and you come and sit with me for a while. Nobody listens alone.
+**DANIEL** — Something only ever said face to face. It can't say what it's never heard.
+
+### Tape — “Line tap — operator log, 16 Oct 1998”
+
+**OPERATOR (TAPE, 1998)** — Line tap, sixteenth October. Order Eleven: every call in or out of HELIX-9 is recorded, and personal calls are cut at the first personal word.
+**OPERATOR (TAPE, 1998)** — Twenty-one oh-two. Okafor to Halden. Terminated. The word was 'love'.
+**OPERATOR (TAPE, 1998)** — Twenty-two fourteen. Hale to an outside number. Terminated. Personal content: 'Katie'.
+**OPERATOR (TAPE, 1998)** — Twenty-three oh-four. The Director, from her quarters. No number dialled. She's singing to the dial tone. ...I let that one run. Log it how you like.
+**OPERATOR (TAPE, 1998)** — Twenty-three nineteen. Hale to an outside number, again. Except Chief Hale is standing behind my chair, reading this log. ...Terminating. Terminating.
+**HALE (TAPE, 1998)** — Don't log it. Take the headset off. And don't you ever sit this desk on your own again.
+**DANIEL** — They cut every call home at the first word that mattered. No wonder nobody down here said anything real on a line.
+
+### Document — “Taped inside a rack door”
+
+> RELAY GALLERY — RACK GUIDE
+> 
+> RACK A — HARDLINE. Buried cable, 14 km, down the mountain to the valley exchange.
+> RACK B — DISH PATH. Surface arrays, relay, valley exchange.
+> 
+> If the uplink ever doubles — every caller twice, half a second apart — one path is picking up the shelf.
+> Find out WHICH before you pull anything. Pull the wrong path and you hang up on the only real voice you've got.
+> 
+> Rack B fuses: one by the north wall, one on the east wall, one by the south wall. Because whoever wired this hated us.
+> 
+> — R.H.
+
+### Radio 101.3 MHz — “Forecast — the depot yard”
+
+**DANIEL? (101.3 MHz)** — —ask him what he told you in the depot yard. The day he hired you. Nothing else works.
+**DANIEL? (101.3 MHz)** — And don't stay at the headset after. Everything you ask goes out on the line, and it listens back.
+**DANIEL** — My voice. Telling me what I'm about to do.
+
+### Interaction — “Line-tap headset — ask Northline a question”
+
+*[unless `c8_headset`:]*
+  **DANIEL** — Directorate line tap. It splits the uplink by path: the buried hardline in the left ear, the dish path in the right.
+  **KESSLER — RACK A** — Danny? You still there?
+  **KESSLER — RACK B** — Danny? You still there?
+  **DANIEL** — Both of them. Okay. One question. Make it count.
+*[PLAYER CHOICE — "Ask Northline:"]*
+- **"How long have I been gone?"**
+  **DANIEL** — Pete. How long have I been gone?
+  **KESSLER — RACK A** — Nine days. Ten, nearly. Danny, what is—
+  **KESSLER — RACK B** — Danny, you've been gone nine days.
+  **DANIEL** — They both know. He said it to me on the uplink, so it heard it too.
+- **"Where did you send me?"**
+  **DANIEL** — Pete. The job. Where did you send me?
+  **KESSLER — RACK A** — HELIX-9, the beacon job. Danny, you know where you are—
+  **KESSLER — RACK B** — 'Request communications technician. Arlen, Daniel.' Over and over. Your name, Danny.
+  **DANIEL** — Both again. Anything we ever said on a radio, it already has.
+- **"What did you tell me the day you hired me?"**
+  **DANIEL** — Pete. The day you hired me. The depot yard. What did you say to me?
+  **KESSLER — RACK A** — ...Everybody gets one bad night, Danny. You don't get to have it twice.
+  **KESSLER — RACK B** — Four hours, Danny. Four hours, Danny.
+  **DANIEL** — Rack A. The hardline. That's him.
+  **DANIEL** — He said that to my face, in the snow. Neither of us ever said it on a radio. It's never heard it, so it can't say it.
+  **KESSLER — RACK A** — Danny, who else is on this line?
+  **DANIEL** — Pete, listen. Is anybody in the room with you?
+  **KESSLER — RACK A** — It's the middle of the night. It's me and the coffee machine.
+  **DANIEL** — Wake someone. Anyone. Don't sit alone with that set switched on. Not tonight.
+  **KESSLER — RACK A** — ...Okay. I'm waking the night crew. Danny, what is this?
+  **DANIEL** — Something that only talks to people on their own. I'm cutting the dish path. Whatever's on B stays in the mountain with me.
+
+### Door
+
+**DANIEL** — Labs. Whatever they were really doing down here, it's through this door.
+
+### Document — “Line tap — liaison traffic”
+
+> LINE TAP — DIRECTORATE TRAFFIC — 16 OCT 1998
+> 
+> 20:40  Liaison to Directorate. Transfer of Subject D confirmed for 06:00.
+> 21:55  Liaison to Directorate. Asks that the boy be moved while the Director is in the chamber.
+>        Request granted.
+> 23:30  Liaison to Directorate. Asks whether the boy will be 'all right'.
+>        Terminated: personal content.
+> 
+> Liaison call sign: P.K.
+
+### Puzzle solved — `clean`
+
+**KESSLER (98.5 MHz)** — Danny? ...It's gone quiet. No echo. It's just me on here.
+**KESSLER (98.5 MHz)** — Me and the night crew. Three of them, right here, looking at me like I've lost it.
+**DANIEL** — Keep them there. Nobody listens alone, Pete. Not tonight. Not ever.
+**KESSLER (98.5 MHz)** — It's day ten out here, Danny. Come home.
+**DANIEL** — Not yet. There's somebody down here who's waited twenty-eight years for anyone to answer. I'm not leaving her on her own.
+**KESSLER (98.5 MHz)** — ...Then check in on the hour. And every time you call, I'll ask you something only you would know.
+**DANIEL** — Good. Every time.
+**MIRA (96.1 MHz)** — Daniel. Whoever that was — you just told him not to listen alone.
+**DANIEL** — Hale's rule.
+**MIRA (96.1 MHz)** — Lind's first. Then Hale's. We said it to each other like a prayer. And then, one by one, every one of us did it anyway.
+**PA** — Dish path offline.
+**KESSLER? (PA)** — Four hours, Danny.
+**DANIEL** — And you're still in here with me. Fine. Better in here than out there.
+
+### Puzzle solved — `wrong_q`
+
+**KESSLER — RACK B** — Four hours, Danny. Check in on the hour.
+**DANIEL** — Something that's never been on a radio. Something he only ever said to my face.
+
+
+---
+
+## CHAPTER 09 — THE ECHO PROJECT
 
 ### Opening
 
@@ -1136,7 +1272,7 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ### Door
 
-**DANIEL** — Rails, going down into the dark. Of course they are.
+**DANIEL** — The way down to the rails goes through the Directorate's own floor. Of course it does. They'd want to log everyone who came and went.
 
 ### Radio 88 MHz — “88.0 — the second signal (4 of 6)”
 
@@ -1165,7 +1301,150 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ---
 
-## CHAPTER 09 — DEAD LINE
+## CHAPTER 10 — THE FORECAST DESK
+
+### Opening
+
+**DANIEL** — Carpet. Wood panelling. A water cooler. After everything else in this mountain, it's the normal that's frightening.
+**HALE (103.7 MHz)** — Arlen. You're on the Directorate floor. Don't read anything. Don't open anything. Straight through to the transport line.
+**DANIEL** — Funny. That's exactly what makes me want to read everything.
+
+### Document — “Directorate floor — visitor log”
+
+> DIRECTORATE FLOOR — VISITOR LOG — 16 OCT 1998
+> 
+> 19:02  Dr. E. Voss — 'Directorate call' — 41 min
+> 21:30  Chief M. Hale — 'to see the Colonel' — REFUSED
+> 23:58  Liaison — 'transfer paperwork' — signature illegible
+> 
+> HELIX-9 staff are reminded that the Directorate floor is not part of HELIX-9.
+
+### Document — “Echo shelf — site survey”
+
+> ECHO SHELF — SITE SURVEY (DIRECTORATE COPY)
+> 
+> HELIX-1 to HELIX-8: built 1984–1990 along the shelf. Listening only. No return. Decommissioned.
+> HELIX-9: Varn Range, Mountain District 4. Thinnest point on this continent. First return: Run 7, 1996.
+> 
+> Foreign equivalents: suspected, two. See Annex K.
+> 
+> (Someone has ringed HELIX-9 in red pen and written beside it: 'Ninth time lucky.')
+**DANIEL** — Eight listening posts before this one, and none of them ever heard a thing. Then this mountain answered.
+
+### Radio 101.3 MHz — “Forecast — the bell”
+
+**DANIEL? (101.3 MHz)** — The key in the filing room has a bell on it. It'll hear the bell. Before you pick it up, know where you're going to hide.
+**DANIEL** — ...I hate this band.
+
+### Interaction — “Read the duty teletype”
+
+**DANIEL** — Today's first sheet went to the Colonel, because of what's on it. 'Content: Arlen.'
+**DANIEL** — ...Of course it did.
+
+### Document — “Post censor — standing instruction”
+
+> POST CENSOR — FORECAST REVIEW
+> 
+> All post into or out of HELIX-9 is held for forecast review.
+> A letter heard on the forecast band before it is posted is evidence, and evidence is not delivered.
+> 
+> Held post is bagged weekly and sent down to HOLDING (deep lift, stop B).
+> 
+> Bags held: 9. Oldest: September 1997.
+> 
+> (Pinned beneath it, a staff petition, thirty-four signatures: 'WHERE IS OUR POST?')
+**DANIEL** — They held the post. A year of letters, in and out. Everyone down here wrote home, and nobody ever got an answer, because the answers are in a bag somewhere under the Archive.
+
+### Pickup — The Colonel's office key
+
+**DANIEL** — 'COL. — OFFICE.' On a ring with a little brass bell. Who puts a bell on a key?
+**DANIEL? (101.3 MHz)** — It heard the bell. Ten seconds. It comes out of the map room. Get out of sight — now.
+
+### Tape — “The Colonel — Forecast Bureau, 16 Oct 1998”
+
+**COLONEL (TAPE, 1998)** — Forecast Bureau, sixteenth October. For the file.
+**COLONEL (TAPE, 1998)** — Dr. Voss thinks the forecast band is a curiosity. It is not a curiosity. It is the only intelligence product on earth with no source to protect.
+**COLONEL (TAPE, 1998)** — Two years of transcripts. Markets. Elections. Weather in places we had not thought to look. Every forecast that comes true is filed. Every forecast that fails is noise, and noise is not funded.
+**COLONEL (TAPE, 1998)** — So we do not let them fail.
+**COLONEL (TAPE, 1998)** — Item. The recurring voice. Male. Tired. Calls himself Arlen. He will stand in this facility, and he will be asked to open the Aperture.
+**COLONEL (TAPE, 1998)** — Subject D is called Daniel. The forecast's man is called Daniel. I do not believe in coincidence, and I do not intend to leave the future to chance.
+**COLONEL (TAPE, 1998)** — Contingency order attached. If the boy ever leaves us, he leaves as an Arlen.
+
+### Document — “Contingency Order 98/16”
+
+> DIRECTORATE OF SIGNAL RESEARCH — FORECAST BUREAU
+> CONTINGENCY ORDER 98/16 — 16 OCT 1998
+> 
+> Re: SUBJECT D (14 months).
+> 
+> Should Subject D leave HELIX-9 by any route other than Directorate transfer:
+> 
+> 1. The statement of whoever receives him is to be sealed on receipt.
+> 2. He is to be placed with a family named ARLEN. Find one. If none exists, make one.
+> 3. He is never to be told.
+> 
+> The forecast must be satisfied.
+> 
+> — the Colonel
+**DANIEL** — 'A family named Arlen. Find one. If none exists, make one.'
+**DANIEL** — Ruth and Tom Arlen. Halden. A baby found at the bottom of this mountain in a guard's truck, October nineteen ninety-eight, a card on his blanket. That's the story. That's always been my story.
+**DANIEL** — ...Lots of babies get left places. Lots of people are called Daniel.
+**DANIEL** — Not yet. One thing at a time.
+
+### Document — “Forecast transcript — 17 Oct 1998, sheet 1”
+
+> FORECAST DESK — 101.3 MHz — 17 OCT 1998 — SHEET 1
+> FOR THE COLONEL. ARLEN CONTENT. DO NOT CIRCULATE.
+> 
+> 00:00:09  ARLEN: Northline, check-in. I'm on the Directorate floor. Transit code's four-one-nine-six. I'm reading it off their teletype.
+> 00:00:40  [carrier only]
+> 00:43:12  ARLEN: Whatever happens. Do not open the door.
+> 01:58:03  ARLEN: Nobody listens alone, Pete. Not tonight. Not ever.
+> 02:43:00  [sheet ends — power failure]
+> 
+> TRANSIT CODE, 17 OCT (Order 14):  4 1 9 6
+**DANIEL** — 'Nobody listens alone, Pete.' I said that on the uplink. They typed it up in nineteen ninety-eight.
+**DANIEL** — And the code. 'I'm reading it off their teletype.' I haven't said that yet. I'm going to. Because I read it here.
+
+### Document — “Order 14”
+
+> DIRECTORATE FLOOR — TRANSIT DOOR
+> ORDER 14
+> 
+> The transit code changes daily. Each day's code is the first four digits spoken on the forecast band after 00:00, as taken down by the Forecast Desk.
+> 
+> Nobody can sell a code that nobody knows in advance.
+> 
+> Collect the day's code from the duty transcriber. Do not write it on the wall.
+> 
+> — by order of the Colonel
+> 
+> (Underneath, in pencil: 'and who picks the digits, Colonel?')
+
+### Door
+
+**DANIEL** — Northline, check-in. I'm on the Directorate floor. Transit code's four-one-nine-six. I'm reading it off their teletype.
+**KESSLER (98.5 MHz)** — Copy, Danny. Hang on — first: what bit you at the Harrow depot, the winter you started?
+**DANIEL** — Nothing bit me, Pete. It was a goose. It chased me.
+**KESSLER (98.5 MHz)** — ...It's you. Check in on the hour.
+**DANIEL** — Twenty-eight years ago somebody typed that up, so that tonight I'd read it, so that I'd say it, so that they could type it up.
+**DANIEL** — Nobody ever chose those numbers. They just are.
+**DANIEL** — Stairs down to the transport line. Rails, going down into the dark. Of course they are.
+
+### Document — “The liaison's desk”
+
+> A nameplate, face down in the drawer:
+> 
+> P. KESSLER — LIAISON
+> 
+> Under it, a photograph of the gate at the bottom of the mountain road. On the back, in the same hand as the Northline dispatch slip:
+> 
+> 'Six o'clock. Just a baby. Just a transfer.'
+
+
+---
+
+## CHAPTER 11 — DEAD LINE
 
 ### Opening
 
@@ -1295,7 +1574,7 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ---
 
-## CHAPTER 10 — WHAT LISTENS
+## CHAPTER 12 — WHAT LISTENS
 
 ### Opening
 
@@ -1402,7 +1681,7 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ---
 
-## CHAPTER 11 — EVERY VOICE EVER LOST
+## CHAPTER 13 — EVERY VOICE EVER LOST
 
 ### Opening
 
@@ -1543,7 +1822,149 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ---
 
-## CHAPTER 12 — 02:43
+## CHAPTER 14 — UNDELIVERED
+
+### Opening
+
+**PA** — Deep lift. Stop B. Holding.
+**DANIEL** — This isn't the bottom.
+**DANIEL** — Brake's on. The car's dead at the landing. Somebody built it to stop here.
+**MIRA (96.1 MHz)** — Danny? The lift stopped, didn't it. Stop B. It stops at B every time. Every single time.
+**DANIEL** — How do I get it going again?
+**MIRA (96.1 MHz)** — I say it out loud, every loop, so I won't forget. And every loop I forget anyway. It's in the machine room. Listen for me.
+
+### Tape — “Holding clerk — bag nine”
+
+**CLERK (TAPE, 1998)** — Holding, post room. Bag nine. Logging in.
+**CLERK (TAPE, 1998)** — I'm not supposed to read them. Forecast review happens upstairs. I just sort. ...I read them.
+**CLERK (TAPE, 1998)** — There's a woman in Halden who writes to a signals supervisor every Sunday. Has done since last September. She's stopped asking why he never writes back. She just tells him what the boy did that week.
+**CLERK (TAPE, 1998)** — There's a girl who writes to the security chief. 'Dad.' Just 'Dad', and then a page.
+**CLERK (TAPE, 1998)** — And their letters going the other way, which never left either. Same room. Same shelves. Six feet apart, and they'll never meet.
+**CLERK (TAPE, 1998)** — If anybody ever finds this: I sorted them. That's all I did. I sorted them.
+
+### Document — “Bag seven — J. Pell to his mother”
+
+> Mum —
+> 
+> If you ever ring the switchboard here, they won't put you through. I know that now. So if I ever hear you on a line down here, I'll know it isn't you, and I won't answer.
+> 
+> I'm telling you so you don't feel bad when I don't.
+> 
+> Tunde says it's nothing. Tunde says to come and sit with him when it happens. I do.
+> 
+> Your loving son,
+> Jonah
+**DANIEL** — Jonah Pell. He worked it out on his own. He just never got to tell her.
+
+### Document — “Holding — post register”
+
+> HOLDING — POST REGISTER (DIRECTORATE)
+> 
+> Bags 1–3 ..... Sept–Dec 1997, general
+> Bag 4 ........ HALE, M. — in: 14 — out: 0
+> Bags 5–8 ..... general
+> Bag 9 ........ OKAFOR, T. — in: 54 — out: 6
+> 
+> Status, all bags: HOLD PENDING FORECAST REVIEW.
+> Review outcome, all bags: not to be delivered.
+> Reason: personal content is noise.
+> 
+> (In pencil, at the bottom of the page: 'Fifty-four. She wrote fifty-four times.')
+
+### Radio 89.1 MHz — “Mira, 02:49 — stop B”
+
+**MIRA (02:49, 1998)** — No. No, no, not now — stop B. Why does it always stop at B?
+**MIRA (02:49, 1998)** — Okay. Okay. Like Rami showed me. The car brake first. Then the counterweight pin, down in the pit. Then call it from the landing. Brake. Pin. Call.
+**MIRA (02:49, 1998)** — Evelyn, I'm coming. Hold on. I'm coming.
+**DANIEL** — Brake. Pin. Call. Thank you, Mira.
+
+### Document — “Bag four — K. Hale to M. Hale”
+
+> Dad —
+> 
+> They said you'd be able to write. You haven't, so either you can't or you're being noble about something, which is worse.
+> 
+> I got the job. The hospital one. You'd have liked the interview: I told them about the time you carried Mrs. Pratt's dog four miles home because it 'had a look about it'.
+> 
+> I'm not asking where you are. I'm asking you to promise me something easy, for once. Come home for Christmas. That's all. You always keep your word, so give me one I can hold you to.
+> 
+> — Katie
+**DANIEL** — 'You always keep your word.' He did, Katie. Right up to two fifty-one.
+
+### Document — “Bag nine — A. Okafor to T. Okafor”
+
+> Corner House, Halden
+> 4 October 1998
+> 
+> Tunde —
+> 
+> No letter again this week. I have decided not to mind. I have decided you are writing them and a man in a grey suit is keeping them in a drawer, and one day he will be sorry and post them all at once, and the postman will need a wheelbarrow.
+> 
+> Chidi has started a stamp album of his own. He says he is saving the best page for yours. He is using the stamps off the electric bill until then.
+> 
+> I painted the door blue again. You said you would always find it from the road.
+> 
+> Come home and count us. There are only two of us. It is an easy count.
+> 
+> — Ada
+**DANIEL** — Corner House. The blue door.
+**DANIEL** — ...Halden. I grew up in Halden. Mill Street. I used to cut through the garden of a house with a blue door.
+
+### Door
+
+**DANIEL** — Stop B. Holding. A year of post that never went anywhere.
+*[if `c14_kept`:]*
+  **DANIEL** — One letter's leaving. In my pocket.
+**DANIEL** — Next stop's the bottom. For real this time.
+
+### Document — “A birthday card, held”
+
+> A birthday card, never delivered. Inside, in careful block capitals:
+> 
+> TO THE LITTLE ONE IN THE MOUNTAIN.
+> HAPPY FIRST BIRTHDAY.
+> SOMEONE OUT HERE IS THINKING OF YOU.
+> — P.
+> 
+> The envelope is stamped HOLD — LIAISON CORRESPONDENCE. It is postmarked 14 August 1998.
+
+### Puzzle solved — `lift`
+
+**PA** — Deep lift. Car at stop B.
+*[otherwise:]*
+  **MIRA (96.1 MHz)** — That's it — that's the sound. You did it.
+  **MIRA (96.1 MHz)** — Danny... while you're in Holding. Is there anything for Tunde? Bag nine. Okafor. Every loop, at two forty-five, he asks me if the post came.
+
+### Puzzle solved — `lift_fail`
+
+**DANIEL** — Wrong order. Everything's reset — and that was loud.
+
+### Puzzle solved — `post`
+
+**MIRA (96.1 MHz)** — Danny. Did you find bag nine?
+**DANIEL** — There's a letter from Adaeze. Corner House, Halden. The fourth of October.
+**MIRA (96.1 MHz)** — ...She wrote. Oh, she wrote. Read it to me. I'll tell him — I always reach him before the bulkhead. Eleven thousand times I've told him no.
+**DANIEL** — Anything I say on the air, it keeps. Mira, if I read this out—
+**MIRA (96.1 MHz)** — I know what it does. I'm asking anyway.
+*[PLAYER CHOICE — "Adaeze's letter:"]*
+- **Read it to Mira, on the air**
+  **DANIEL** — 'Tunde. No letter again this week. I have decided not to mind.'
+  **DANIEL** — 'Chidi has started a stamp album of his own. He says he is saving the best page for yours.'
+  **DANIEL** — 'I painted the door blue again. Come home and count us. There are only two of us. It is an easy count.'
+  **MIRA (96.1 MHz)** — (barely) An easy count. ...I'll tell him. Thank you, Danny.
+  **LISTENER (DANIEL'S VOICE)** — ...an easy count...
+  **DANIEL** — And now it has that too. I knew it would.
+- **Keep it off the air and carry it out**
+  **DANIEL** — Not on the radio, Mira. It's the one thing in this mountain it's never heard. I'm not giving it this.
+  **DANIEL** — I'll take it to her. By hand. I grew up three streets from that door.
+  **MIRA (96.1 MHz)** — ...You grew up in Halden?
+  **DANIEL** — Ruth and Tom Arlen. Mill Street.
+  **MIRA (96.1 MHz)** — (a laugh that breaks) Then I'll tell Tunde the post came. And that a man from Halden is bringing it home.
+
+
+---
+
+## CHAPTER 15 — 02:43
 
 ### Opening
 
@@ -1586,6 +2007,8 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 **KESSLER? (THE LISTENER)** — Four hours, Danny.
 **MIRA? (THE LISTENER)** — Little light, little light, hold the line through the night—
 **LISTENER (DANIEL'S VOICE)** — Hold them. Don't send them up yet.
+*[if `c14_aired`:]*
+  **LISTENER (DANIEL'S VOICE)** — Come home and count us. It is an easy count.
 **LISTENER (DANIEL'S VOICE)** — Daniel. Whatever happens. Do not open the door.
 **DANIEL** — That too? The warning? Was that you as well?
 **LISTENER (DANIEL'S VOICE)** — Daniel. Whatever happens. Do not open the door.
@@ -1619,7 +2042,7 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 
 ---
 
-## CHAPTER 13 — THE LAST TRANSMISSION
+## CHAPTER 16 — THE LAST TRANSMISSION
 
 ### Opening
 
@@ -1672,6 +2095,8 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 **MIRA (96.1 MHz)** — Danny — thank you for coming back for me. Nobody ever came back for—
 **DANIEL (LATER)** — They found the blast door rusted shut from the outside, the way Kessler said. They found me sitting in the truck. Day eleven.
 **DANIEL (LATER)** — I told them the site was empty. It is now.
+*[if `c14_kept`:]*
+  **DANIEL (LATER)** — In the spring I drove to Halden. Corner House. The door is still blue. I put a letter through it, twenty-eight years late, and I didn't knock.
 **DANIEL (LATER)** — I don't listen to the radio any more. Some nights the house is so quiet I can hear my own heart, and I tell myself that's what silence sounds like.
 **DANIEL (LATER)** — I tell myself it's enough.
 *[if `ngp`:]*
@@ -1752,6 +2177,15 @@ Speaker tags: `NAME (1998)` = 89.1 echo of the past · `NAME (96.1 MHz)` etc. = 
 **MIRA (96.1 MHz)** — Signal and answer. Go home.
 **DANIEL (LATER)** — The blast door was standing open when I came out. The snow had stopped. It was morning.
 **DANIEL (LATER)** — Forty-one names went on a stone in Halden the next spring. Mira's is the last one. I asked them to leave room under it.
+*[if `c14_kept`:]*
+  **DANIEL (LATER)** — I took a letter to Corner House, the blue door. Adaeze Okafor read it on the step. Then she asked me in, and counted us.
+*[if `c14_aired`:]*
+  **DANIEL (LATER)** — Mira told Tunde the post came. Once, on 89.1, I heard him laugh.
+*[if `c14_kate`:]*
+  *[if `u:c4_h1`:]*
+    **DANIEL (LATER)** — I found Kate Hale, too. I gave her the letter her father never sent, and the one she wrote him that he never got. She read them both standing up.
+  *[otherwise:]*
+    **DANIEL (LATER)** — I found Kate Hale, too, and gave her back the letter she wrote her father in 1998. She read it standing up.
 **DANIEL (LATER)** — I still drive with the radio on. Mostly it's static.
 **MIRA (RADIO, VERY FAINT)** — (humming)
 **MIRA (RADIO, VERY FAINT)** — Signal, Danny.

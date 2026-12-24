@@ -37,9 +37,9 @@ def direction(who, text, chapter, scene):
     caps = [x for x in re.findall(r"\b[A-Z]{3,}\b", text) if x not in ("HELIX", "ECHO", "NORTHLINE", "LIAISON", "LONG", "EAR", "STATUS", "SUBJECT", "SIGNAL", "DANIEL", "ARLEN")]
     if caps and not w.startswith(("PA", "DIRECTORATE")): d.append("rising, urgent on: " + ", ".join(caps))
     if text.count("?") >= 1 and not d: d.append("asking, uncertain")
-    if w.startswith("DANIEL") and chapter in (12, 13, 14): d.append("exhausted, steady")
-    if w.startswith("MIRA") and chapter >= 9: d.append("tender; she knows who he is now")
-    if w.startswith("EVELYN") and "(TAPE" in w and chapter >= 11: d.append("a goodbye; holding it together")
+    if w.startswith("DANIEL") and chapter in (15, 16, 17): d.append("exhausted, steady")
+    if w.startswith("MIRA") and chapter >= 11: d.append("tender; she knows who he is now")
+    if w.startswith("EVELYN") and "(TAPE" in w and chapter >= 13: d.append("a goodbye; holding it together")
     if w.startswith("HALE (TAPE"): d.append("weary, clipped, guilt under control")
     if not d: d.append("natural, grounded")
     return "; ".join(d)
@@ -59,7 +59,7 @@ def lines_of(evs, scene, chapter, acc):
 
 rows = []
 for ch in D["chapters"]:
-    chap = 14 if "ending" in ch else ch["n"]
+    chap = 17 if "ending" in ch else ch["n"]
     title = ("ENDING " + ch["ending"]) if "ending" in ch else ("PROLOGUE" if ch["n"] == 0 else "CH%02d %s" % (ch["n"], ch["title"]))
     acc = []
     lines_of(ch.get("pre_ev", []) + ch.get("start_ev", []), "opening", chap, acc)

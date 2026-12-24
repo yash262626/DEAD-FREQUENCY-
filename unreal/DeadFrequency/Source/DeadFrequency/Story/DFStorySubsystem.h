@@ -105,7 +105,7 @@ class DEADFREQUENCY_API UDFStorySubsystem : public UGameInstanceSubsystem
 public:
 	virtual void Initialize(FSubsystemCollectionBase& Collection) override;
 
-	/** chapter_00 .. chapter_13, ending_A .. ending_D, slice. */
+	/** chapter_00 .. chapter_16, ending_A .. ending_D, slice. */
 	const FDFChapterData* GetChapter(const FString& Key) const { return Chapters.Find(Key); }
 	const FDFStorySequence* GetSequence(const FString& Key, int32 Index) const;
 	const FDFMimicData& GetMimicry() const { return Mimicry; }
