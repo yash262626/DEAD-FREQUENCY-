@@ -39,7 +39,7 @@ The campaign grows from 13 to 16 chapters. The new ones pick up the story's open
 |---|---|---|
 | 08 | **NORTHLINE** | The uplink relay gallery. Two Kesslers on one line — only one of them is real. Ask the question the other one can't answer, then cut the path it rides out on. |
 | 10 | **THE FORECAST DESK** | The Directorate's own floor. They didn't predict the future — they filed it, and made it come true. Who named Daniel "Arlen", and why. |
-| 14 | **UNDELIVERED** | The deep lift stops at Holding, where the Directorate kept a year of letters nobody ever received. |
+| 14 | **UNDELIVERED** | The deep lift stops at Holding, where the Directorate kept a year of letters nobody ever received. Restart the lift the way Mira did in 1998, and decide whether to read Adaeze Okafor's letter on the air — where the Listener keeps every word — or carry it out by hand. The choice echoes in chapter 15 and in the epilogues. |
 
 Later chapters moved up in number (old 8–13 are now 9, 11, 12, 13, 15, 16). Saves from older builds are converted automatically and resume in the same chapter.
 

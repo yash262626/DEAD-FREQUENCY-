@@ -80,6 +80,7 @@ const DATA = {
 			["KESSLER? (THE LISTENER)", "Four hours, Danny."],
 			["MIRA? (THE LISTENER)", "Little light, little light, hold the line through the night—"],
 			["LISTENER (DANIEL'S VOICE)", "Hold them. Don't send them up yet."],
+			["if", "c14_aired", [["LISTENER (DANIEL'S VOICE)", "Come home and count us. It is an easy count."]]],
 			["LISTENER (DANIEL'S VOICE)", "Daniel. Whatever happens. Do not open the door."],
 			["DANIEL", "That too? The warning? Was that you as well?"],
 			["LISTENER (DANIEL'S VOICE)", "Daniel. Whatever happens. Do not open the door."],
